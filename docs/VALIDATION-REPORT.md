@@ -4,7 +4,7 @@ Fecha: 2026-12-15.
 
 ## Pruebas automáticas
 
-`pnpm exec vitest run` → **126 pruebas en 9 archivos**, `pnpm exec tsc -b --noEmit` sin errores.
+`pnpm exec vitest run` → **148 pruebas en 9 archivos**, `pnpm exec tsc -b --noEmit` sin errores.
 
 **Cobertura** (`pnpm coverage`, v8, sobre `src/engine`, `src/store`, `src/ui` y `src/views`): sentencias **81,1 %**, funciones **80,2 %**, líneas **90,6 %**, ramas **74,5 %** (la rama queda por debajo del objetivo de 80 %).
 

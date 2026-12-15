@@ -74,6 +74,14 @@ describe('discovery mode never leaks hidden content', () => {
     expect(leaks(t)).toEqual([`diary "${heard.nameEs}"`]);
   });
 
+  describe.each(['discovery', 'completionist'] as const)('%s mode, game with one diary heard', (mode) => {
+    beforeEach(() => load(partial(mode)));
+    it.each(views)('%s leaks nothing except the diary already heard', (_n, make) => {
+      const heard = diaries.find((x) => x.phase === 1)!;
+      expect(leaks(text(make())).filter((l) => l !== `diary "${heard.nameEs}"`)).toEqual([]);
+    });
+  });
+
   describe.each(['discovery', 'completionist'] as const)('%s mode, fresh game', (mode) => {
     beforeEach(() => load(fresh(mode)));
     it.each(views)('%s exposes no diary name or twist text (text and attributes)', (_n, make) => {
