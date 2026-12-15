@@ -108,6 +108,8 @@ export interface Collectible extends Sourced {
   order?: number;
   /** Diario cuyo resumen propio todavía no está redactado. */
   summaryPending?: boolean;
+  /** Tónico obtenido como recompensa de investigación fotográfica (sin nivel fijo). */
+  researchReward?: boolean;
 }
 
 export interface DiaryInfo {
@@ -143,7 +145,12 @@ export const KNOWLEDGE_ORDER: readonly KnowledgeLevel[] = [
 
 export interface HistoricalEvent extends Sourced {
   id: string;
+  /** Título neutro, seguro al descubrir el evento. */
   title: string;
+  /** Título completo (con spoilers): solo al comprender el evento o en modo sin restricciones. */
+  fullTitle?: string;
+  /** Material de fuera de BioShock 1 / sin fuente en el juego: solo en modo sin restricciones. */
+  offGame?: boolean;
   date: { certainty: Certainty; from?: string; to?: string; display: string };
   /** Orden relativo global (para eventos sin fecha exacta). Menor = más antiguo. */
   chronoOrder: number;

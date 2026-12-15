@@ -1,6 +1,7 @@
 // Compila research/*.json → src/data/*.json (catálogo tipado). Ejecutar: node scripts/build-catalog.mjs
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { SAFE_EVENT_TITLE, EXTRA_REVEAL, OFF_GAME_EVENTS, SAFE_ROLE, SPOILER_FACTS, NEUTRAL_REVEAL_TEXT } from './safe-text.mjs';
 
 const R = (f) => JSON.parse(readFileSync(new URL(`../research/${f}`, import.meta.url), 'utf8'));
 const OUT = (f, d) => writeFileSync(new URL(`../src/data/${f}`, import.meta.url), JSON.stringify(d));
@@ -11,7 +12,7 @@ const ach = R('01-logros.json').achievements;
 const norm = (s) => (s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
 const slug = (s) => (s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const warnings = [];
-const warn = (m) => warnings.push(m);
+const warn = (m) => { if (!warnings.includes(m)) warnings.push(m); };
 
 // ---------- Fuentes ----------
 const sources = new Map();
@@ -54,6 +55,14 @@ for (const f of readdirSync(new URL('../research/', import.meta.url)).filter((x)
 const eventIds = new Set(his.eventos.map((e) => e.id));
 const charIds = new Set(his.personajes.map((p) => p.id));
 
+const LEVEL_IDS = new Set(col.niveles.map((n) => n.id));
+const fixLevel = (id, fallback, what) => {
+  if (LEVEL_IDS.has(id)) return id;
+  const first = String(id ?? '').split('/')[0];
+  if (LEVEL_IDS.has(first)) return first;
+  if (fallback) { warn(`nivel inválido '${id}' en ${what}; usando ${fallback}`); return fallback; }
+  warn(`nivel inválido '${id}' en ${what}`); return null;
+};
 const hints = (zone, hint, exact) => ({ zone: zone ?? '—', hint: hint ?? zone ?? '—', exact: exact ?? hint ?? zone ?? '—' });
 const lvlName = Object.fromEntries(col.niveles.map((n) => [n.id, n.name_es ?? n.name_en]));
 const collectibles = [];
@@ -82,9 +91,10 @@ const tonicCat = { combat: 'tonic-combat', engineering: 'tonic-engineering', phy
 for (const t of col.tonics) {
   collectibles.push({
     id: t.id, category: tonicCat[t.category] ?? 'tonic-physical', nameEs: t.name_es?.startsWith('[') ? t.name_en : t.name_es, nameEn: t.name_en,
-    levelId: t.level ?? 'medical-pavilion', phase: phaseOfLevel[t.level] ?? 2, method: t.method, prerequisites: [],
+    levelId: fixLevel(t.level, 'neptunes-bounty', t.id), phase: phaseOfLevel[fixLevel(t.level, 'neptunes-bounty', t.id)], method: t.method, prerequisites: [],
     missable: !/^no/i.test(String(t.missable ?? 'no')), recoverable: t.recoverable_on_return !== false, editions: ['original', 'remastered', 'legacy'],
-    hints: hints(lvlName[t.level], t.level_detail, t.level_detail), achievements: ['ACHIEVEMENT_131'], order: t.guia_steam_numero ?? 999,
+    researchReward: t.level === 'investigacion-multinivel' || undefined,
+    hints: hints(lvlName[fixLevel(t.level, 'neptunes-bounty', t.id)], t.level_detail, t.level_detail), achievements: ['ACHIEVEMENT_131'], order: t.guia_steam_numero ?? 999,
     reveals: [], sources: srcIds(t.sources), verification: t.verified_sources >= 2 ? 'verified' : 'probable',
     note: t.name_es?.startsWith('[') ? 'Nombre en español no verificado: se muestra el original.' : undefined,
   });
@@ -110,7 +120,7 @@ for (const u of col.power_to_the_people) {
 for (const l of col.little_sisters) {
   for (let i = 1; i <= (l.rescatables ?? 0); i++) {
     collectibles.push({
-      id: `little-sister-${l.level}-${i}`, category: 'little-sister', nameEs: `Little Sister ${i} — ${lvlName[l.level]}`, nameEn: `Little Sister ${i} — ${l.level}`,
+      id: `little-sister-${l.level}-${i}`, category: 'little-sister', nameEs: `Little Sister ${i} — ${lvlName[l.level]}`, nameEn: `Little Sister ${i} — ${col.niveles.find((n) => n.id === l.level).name_en}`,
       levelId: l.level, phase: phaseOfLevel[l.level], method: `Derrotar al Big Daddy asociado (${l.tipo_bd ?? l.big_daddy_asociado}) y rescatar o cosechar`,
       prerequisites: [], missable: false, recoverable: true, editions: ['original', 'remastered', 'legacy'],
       hints: hints(lvlName[l.level], l.big_daddy_asociado, l.nota ?? l.big_daddy_asociado), achievements: ['ACHIEVEMENT_134', 'ACHIEVEMENT_130'], order: 0, reveals: [],
@@ -121,7 +131,7 @@ for (const l of col.little_sisters) {
 for (const r of col.research) {
   collectibles.push({
     id: `research-${slug(r.sujeto)}`, category: 'research-photo', nameEs: `Investigación: ${r.sujeto}`, nameEn: `Research: ${r.sujeto}`,
-    levelId: 'medical-pavilion', phase: 3, method: 'Fotografiar con la Research Camera hasta completar los 5 niveles',
+    levelId: 'neptunes-bounty', phase: 3, method: 'Fotografiar con la Research Camera hasta completar los 5 niveles',
     prerequisites: ['Research Camera (Neptune\'s Bounty)'], missable: false, recoverable: true, editions: ['original', 'remastered', 'legacy'],
     hints: hints(r.donde, r.donde, `${r.donde}. Recompensas: ${r.niveles.map((n) => `Nv${n.nivel}: ${n.recompensa}`).join('; ')}`),
     achievements: ['ACHIEVEMENT_115', 'ACHIEVEMENT_114', 'ACHIEVEMENT_1116'], order: 0, reveals: [],
@@ -178,20 +188,23 @@ for (const rev of his.revelaciones) {
     revChain.set(evId, arr);
   }
 }
-const milestoneReveals = new Map(); // phase id → RevealLink[]
+const milestoneReveals = new Map();
+for (const [evId, x] of Object.entries(EXTRA_REVEAL)) milestoneReveals.set(x.phase, [...(milestoneReveals.get(x.phase) ?? []), { eventId: evId, level: x.level, text: NEUTRAL_REVEAL_TEXT }]); // phase id → RevealLink[]
 const events = his.eventos.map((e, idx) => {
   const srcs = (evSources.get(e.id) ?? []).sort((a, b) => phaseNum(a.fase) - phaseNum(b.fase));
   const interps = [];
   const base = srcs[0];
   if (base && base.lecturaInicial) {
-    const keys = srcs.flatMap((s) => nsKeys.get(s.id) ?? []);
+    const keys = nsKeys.get(base.id) ?? [];
     interps.push({ id: `i-base-${e.id}`, requiresAny: keys, title: 'Lo que sabes', text: base.lecturaInicial });
   }
   const chain = (revChain.get(e.id) ?? []).sort((a, b) => phaseNum(a.st.fase) - phaseNum(b.st.fase));
   for (const { rev, st } of chain) {
     const lvl = stateLevel[st.estado];
     if (!lvl) continue;
-    const link = { eventId: e.id, level: lvl, text: st.nota ?? rev.titulo };
+    const reinterpPhase = rev.estados.find((x) => x.estado === 'reinterpretado');
+    const titleSafe = !reinterpPhase || phaseNum(st.fase) >= phaseNum(reinterpPhase.fase);
+    const link = { eventId: e.id, level: lvl, text: st.nota ?? (titleSafe ? rev.titulo : NEUTRAL_REVEAL_TEXT) };
     milestoneReveals.set(st.fase, [...(milestoneReveals.get(st.fase) ?? []), link]);
     if (st.nota && ['interpretado', 'reinterpretado', 'confirmado'].includes(st.estado)) {
       const prev = interps.at(-1);
@@ -204,23 +217,25 @@ const events = his.eventos.map((e, idx) => {
   }
   const fecha = e.fecha;
   const certainty = { exacta: 'exact', exacta_anio: 'exact', aproximada: 'approximate', intervalo: 'interval', sin_fecha: 'unknown' }[fecha.tipo] ?? 'unknown';
-  const safePhase = srcs.length ? Math.min(...srcs.map((s) => phaseNum(s.fase))) : 99;
+  const extra = EXTRA_REVEAL[e.id];
+  const safePhase = srcs.length ? Math.min(...srcs.map((s) => phaseNum(s.fase))) : extra ? phaseNum(extra.phase) : 99;
   return {
-    id: e.id, title: e.titulo, date: { certainty, from: fecha.valor ?? undefined, display: fecha.texto }, chronoOrder: idx + 1,
+    id: e.id, title: SAFE_EVENT_TITLE[e.id] ?? e.titulo, fullTitle: SAFE_EVENT_TITLE[e.id] ? e.titulo : undefined, offGame: OFF_GAME_EVENTS.has(e.id) || undefined, date: { certainty, from: fecha.valor ?? undefined, display: fecha.texto }, chronoOrder: idx + 1,
     place: e.lugar, characters: (e.personajes ?? []).filter((c) => charIds.has(c)), safePhase,
-    baseSummary: e.notas ?? '', requiredSources: [], interpretations: interps,
-    sources: (e.fuentes ?? []).filter((s) => sources.has(s)), verification: verif(e.certeza), note: e.fueraDeBS1 ? 'Dato de fuera de BioShock 1 (novela/DLC/otros).' : undefined,
+    baseSummary: '', requiredSources: [], interpretations: interps,
+    sources: (e.fuentes ?? []).filter((s) => sources.has(s)), verification: verif(e.certeza), note: [e.fueraDeBS1 ? 'Dato de fuera de BioShock 1 (novela/DLC/otros).' : '', e.notas ?? ''].filter(Boolean).join(' ') || undefined,
   };
 });
-// Reveals de fuentes → eventos (primer = partial, siguientes = expanded)
+// Reveals de fuentes → eventos: una sola pasada (diarios y escenas) por fase; primero = partial, siguientes = expanded.
 const seenEv = new Set();
-const revealsOf = (ns) => (ns.revela ?? []).filter((x) => eventIds.has(x)).map((eventId) => {
-  const first = !seenEv.has(eventId); seenEv.add(eventId);
-  return { eventId, level: first ? 'partial' : 'expanded', text: ns.lecturaInicial ?? ns.titulo };
-});
+const revealsByNs = new Map();
 for (const ns of [...his.fuentesNarrativas].sort((a, b) => phaseNum(a.fase) - phaseNum(b.fase))) {
+  const reveals = (ns.revela ?? []).filter((x) => eventIds.has(x)).map((eventId) => {
+    const first = !seenEv.has(eventId); seenEv.add(eventId);
+    return { eventId, level: first ? 'partial' : 'expanded', text: ns.lecturaInicial ?? ns.titulo };
+  });
+  revealsByNs.set(ns.id, reveals);
   if (ns.tipo !== 'diario') continue;
-  const reveals = revealsOf(ns);
   for (const key of nsKeys.get(ns.id) ?? []) {
     const c = collectibles.find((x) => `diary-heard:${x.id}` === key);
     if (!c) continue;
@@ -228,6 +243,7 @@ for (const ns of [...his.fuentesNarrativas].sort((a, b) => phaseNum(a.fase) - ph
     if (!c.diary.interpretationAtDiscovery && ns.lecturaInicial) c.diary.interpretationAtDiscovery = ns.lecturaInicial;
   }
 }
+const revealsOf = (ns) => revealsByNs.get(ns.id) ?? [];
 
 // ---------- Objetivos ----------
 const objectives = [];
@@ -236,7 +252,7 @@ for (const f of his.fases) {
   const levelId = levelOfPhase[f.orden];
   (f.objetivos ?? []).forEach((t, i) => objectives.push({ id: `obj-${f.id}-${i + 1}`, levelId, order: ++ord, kind: 'main', title: t, detail: t, phase: f.orden, reveals: [], relatedAchievements: [] }));
   (f.secundarios ?? []).forEach((t, i) => objectives.push({ id: `side-${f.id}-${i + 1}`, levelId, order: ++ord, kind: 'side', title: t, detail: t, phase: f.orden, reveals: [], relatedAchievements: [] }));
-  if (f.noRetorno) objectives.push({ id: `warn-${f.id}`, levelId, order: ++ord, kind: 'warning', title: 'Punto de no retorno', detail: f.noRetorno, phase: f.orden, reveals: [], relatedAchievements: [], noReturn: !/se puede volver|recuperable/i.test(f.noRetorno) });
+  if (f.noRetorno && !/^(ninguno|sin no-retorno|-|\[no verificado)/i.test(f.noRetorno.trim())) objectives.push({ id: `warn-${f.id}`, levelId, order: ++ord, kind: 'warning', title: 'Punto de no retorno', detail: f.noRetorno, phase: f.orden, reveals: [], relatedAchievements: [], noReturn: /^(inaccesible|sin retorno|no se puede volver|no hay retorno)/i.test(f.noRetorno) || /sin retorno|no se puede volver/i.test(f.noRetorno) && !/se puede volver a/i.test(f.noRetorno) });
   objectives.push({ id: `milestone-${f.id}`, levelId, order: ++ord, kind: 'main', title: `Completar: ${f.nombre}`, detail: `Marca esto al terminar esta fase del juego (${f.nombre}).`, phase: f.orden, reveals: milestoneReveals.get(f.id) ?? [], relatedAchievements: [] });
 }
 for (const { oid, ns } of sceneObjectives) {
@@ -247,7 +263,9 @@ for (const { oid, ns } of sceneObjectives) {
   });
 }
 for (const o of col.encuentros_opcionales) {
-  objectives.push({ id: `enc-${o.id}`, levelId: o.nivel, order: ++ord, kind: 'side', title: o.nombre, detail: `${o.detalle}${o.perdible ? ` — Perdible: ${o.perdible}` : ''}`, phase: phaseOfLevel[o.nivel], reveals: [], relatedAchievements: [] });
+  const lvl = fixLevel(o.nivel, null, o.id);
+  if (!lvl) continue;
+  objectives.push({ id: `enc-${o.id}`, levelId: lvl, order: ++ord, kind: 'side', title: o.nombre, detail: `${o.detalle}${o.perdible ? ` — Perdible: ${o.perdible}` : ''}`, phase: phaseOfLevel[lvl], reveals: [], relatedAchievements: [] });
 }
 // Ajuste: los milestone deben revelar con 'objective:' y los reveals de escenas ya están. Reordenar por fase.
 objectives.sort((a, b) => a.phase - b.phase || a.order - b.order);
@@ -260,14 +278,15 @@ for (const ns of his.fuentesNarrativas) {
   if (ns.autor) involved.add(ns.autor);
   for (const c of involved) keysForChar.set(c, [...(keysForChar.get(c) ?? []), ...(nsKeys.get(ns.id) ?? [])]);
 }
-const characters = [...his.personajes].map((p) => {
+const characters = his.personajes.filter((p) => p.seguroDesde && !/NO aparece en BioShock 1/.test(p.rol)).map((p) => {
   const safe = phaseNum(p.seguroDesde);
   const keys = [...new Set(keysForChar.get(p.id) ?? [])];
-  const facts = [{ id: `${p.id}-role`, text: p.rol, requiresAny: keys.length ? keys : [milestoneKey(p.seguroDesde)] }];
-  for (const [k, ph] of Object.entries(p.spoilerDesde ?? {})) facts.push({ id: `${p.id}-spoiler-${k}`, text: `${k}: se revela en ${ph}`, requiresAny: [milestoneKey(ph)], spoiler: true });
+  const facts = [{ id: `${p.id}-role`, text: SAFE_ROLE[p.id] ?? p.rol.replace(/\s*\[(PROBABLE|NO VERIFICADO)[^\]]*\]/g, ''), requiresAny: keys.length ? keys : [milestoneKey(p.seguroDesde)] }];
+  for (const [ph, text] of SPOILER_FACTS[p.id] ?? []) facts.push({ id: `${p.id}-spoiler-${ph}`, text, requiresAny: [milestoneKey(ph)], spoiler: true });
   return { id: p.id, nameEs: p.nombre, nameEn: p.nombre, safePhase: safe, facts, sources: [], verification: verif(p.certeza), note: p.nota };
 });
-const relations = his.relaciones.map((r, i) => ({ id: `rel-${i + 1}`, from: r.de, to: r.a, label: r.tipo.replace(/_/g, ' '), requiresAny: [milestoneKey(r.seguroDesde)], safePhase: phaseNum(r.seguroDesde) }));
+const charSet = new Set(characters.map((c) => c.id));
+const relations = his.relaciones.filter((r) => charSet.has(r.de) && charSet.has(r.a) && r.seguroDesde).map((r, i) => ({ id: `rel-${i + 1}`, from: r.de, to: r.a, label: r.tipo.replace(/_/g, ' '), requiresAny: [milestoneKey(r.seguroDesde)], safePhase: phaseNum(r.seguroDesde) }));
 
 // ---------- Logros ----------
 const diaryAll = { type: 'count', collectibleCategory: 'audio-diary', target: 122, label: 'Escuchar los 122 diarios de audio' };
@@ -281,6 +300,10 @@ const reqFor = (a) => {
     case 'ACHIEVEMENT_134': case 'ACHIEVEMENT_130': return [{ type: 'count', collectibleCategory: 'little-sister', target: 21, label: 'Las 21 Little Sisters' }];
     case 'ACHIEVEMENT_1156': return [{ type: 'count', collectibleCategory: 'secret', target: 16, label: '16 periódicos y diarios (Legacy)' }];
     case 'ACHIEVEMENT_115': case 'ACHIEVEMENT_1116': case 'ACHIEVEMENT_114': return [{ type: 'count', collectibleCategory: 'research-photo', target: 11, label: 'Investigar a los 11 sujetos' }];
+    case 'ACHIEVEMENT_111': case 'ACHIEVEMENT_104': case 'ACHIEVEMENT_105': case 'ACHIEVEMENT_106': case 'ACHIEVEMENT_107': case 'ACHIEVEMENT_108': case 'ACHIEVEMENT_110': case 'ACHIEVEMENT_113': {
+      const subj = { ACHIEVEMENT_111: 'bouncer', ACHIEVEMENT_104: 'thuggish-splicer', ACHIEVEMENT_105: 'leadhead-splicer', ACHIEVEMENT_106: 'spider-splicer', ACHIEVEMENT_107: 'houdini-splicer', ACHIEVEMENT_108: 'nitro-splicer', ACHIEVEMENT_110: 'rosie', ACHIEVEMENT_113: 'little-sister' }[a.api_name];
+      return [{ type: 'action', id: `research-${subj}`, label: 'Investigar por completo a este sujeto' }];
+    }
     default: return [{ type: 'manual', label: 'Confirma manualmente al desbloquearlo en Steam / en el juego' }];
   }
 };
@@ -288,12 +311,17 @@ const restrictionsFor = (a) => {
   const r = [];
   const d = a.description_en;
   if (a.api_name === 'ACHIEVEMENT_141') r.push({ id: 'used-vita-chamber', label: 'No usar Vita-Cámaras', kind: 'vita' }, { id: 'diff-hard', label: 'Dificultad Hard', kind: 'difficulty', value: 'hard' });
-  if (a.api_name === 'ACHIEVEMENT_142') r.push({ id: 'used-vita-chamber', label: 'No usar Vita-Cámaras', kind: 'vita' });
+  if (a.api_name === 'ACHIEVEMENT_142') r.push({ id: 'used-vita-chamber', label: 'No usar Vita-Cámaras', kind: 'vita' }, { id: 'diff-survivor', label: 'Dificultad Survivor', kind: 'difficulty', value: 'survivor' });
+  if (a.api_name === 'ACHIEVEMENT_200') r.push({ id: 'diff-survivor', label: 'Dificultad Survivor', kind: 'difficulty', value: 'survivor' });
   if (a.api_name === 'ACHIEVEMENT_1155') r.push({ id: 'fired-weapon', label: 'Solo llave, plásmidos y torretas hackeadas', kind: 'loadout', value: 'wrench-only' });
   if (a.api_name === 'ACHIEVEMENT_130') r.push({ id: 'harvested-little-sister', label: 'No cosechar Little Sisters', kind: 'little-sister', value: 'rescue' });
   return r;
 };
 const catMap = { 'historia automática': 'story', acumulativo: 'cumulative', coleccionable: 'collection', dificultad: 'difficulty', 'investigación': 'research', hackeo: 'cumulative', 'combate/azar': 'combat', 'restricción mantenida': 'restriction', 'decisión (Little Sisters)': 'decision', 'secreto/historia (oculto)': 'secret' };
+// Incompatibilidad por dificultad (una partida tiene una sola). NO VERIFICADO: si Survivor sin Vita también otorga Brass Balls.
+const HARD_ONLY = ['ACHIEVEMENT_141'];
+const SURVIVOR = ['ACHIEVEMENT_142', 'ACHIEVEMENT_200'];
+const INCOMPAT = Object.fromEntries([...HARD_ONLY.map((h) => [h, SURVIVOR]), ...SURVIVOR.map((x) => [x, [...HARD_ONLY, ...SURVIVOR.filter((y) => y !== x)]])]);
 const achievements = ach.map((a) => {
   const isLegacy = /Legacy/.test(a.group);
   return {
@@ -301,8 +329,8 @@ const achievements = ach.map((a) => {
     category: isLegacy ? 'edition-exclusive' : (catMap[a.category] ?? (/Challenge/.test(a.category) ? 'cumulative' : 'story')),
     editions: isLegacy ? ['legacy'] : ['remastered', 'legacy'],
     iconLocked: a.icon_verificado ? a.icon_locked_url : undefined, iconUnlocked: a.icon_verificado ? a.icon_unlocked_url : undefined,
-    howTo: a.description_en, requirements: reqFor(a), restrictions: restrictionsFor(a), incompatibleWith: a.api_name === 'ACHIEVEMENT_141' ? ['ACHIEVEMENT_142', 'ACHIEVEMENT_200'] : a.api_name === 'ACHIEVEMENT_142' ? ['ACHIEVEMENT_141'] : [],
-    missable: !!a.missable && !/^no/i.test(String(a.missable)), bestMoment: a.recommended_timing ?? '', spoilerLevel: a.hidden || /Atlas|Ryan|Fontaine|Mind Control|Cohen/.test(a.name_en + a.description_en) ? 2 : 0,
+    howTo: a.description_en, requirements: reqFor(a), restrictions: restrictionsFor(a), incompatibleWith: INCOMPAT[a.api_name] ?? [],
+    missable: !!a.missable && !/^no|se repite/i.test(String(a.missable)), bestMoment: a.recommended_timing ?? '', spoilerLevel: a.hidden || /Atlas|Ryan|Fontaine|Mind Control|Cohen/.test(a.name_en + a.description_en) ? 2 : 0,
     globalPercent: a.percent_global ?? undefined, sources: srcIds(a.sources), verification: a.icon_verificado ? 'verified' : 'probable',
     note: a.name_es_nota,
   };

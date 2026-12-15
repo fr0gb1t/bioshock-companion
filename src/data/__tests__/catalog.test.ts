@@ -48,3 +48,38 @@ describe('achievement mapping', () => {
     expect(r.type === 'count' && r.target).toBe(53);
   });
 });
+
+describe('spoiler safety of visible-on-discovery text', () => {
+  const SPOILER = /would you kindly|es fontaine|hijo de ryan|madre biol[oó]gica|condicionamiento de jack|agente condicionado|vende el embri[oó]n|se revela como/i;
+
+  it('event titles and role facts at the first phase contain no twists', () => {
+    for (const e of catalog.events) {
+      if (e.safePhase < 9) expect(e.title, e.id).not.toMatch(SPOILER);
+    }
+    for (const c of catalog.characters) {
+      const first = c.facts.filter((f) => !f.spoiler);
+      for (const f of first) expect(f.text, c.id).not.toMatch(SPOILER);
+    }
+  });
+
+  it('every character spoiler fact is gated on a phase milestone', () => {
+    for (const c of catalog.characters) {
+      for (const f of c.facts.filter((x) => x.spoiler)) {
+        expect(f.requiresAny.every((k) => k.startsWith('objective:milestone-P'))).toBe(true);
+      }
+    }
+  });
+
+  it('reveal texts of early milestones do not contain twists', () => {
+    for (const o of catalog.objectives.filter((x) => x.id.startsWith('milestone-') && x.phase < 9)) {
+      for (const r of o.reveals) expect(r.text, o.id).not.toMatch(SPOILER);
+    }
+  });
+
+  it('Brass Balls is symmetric-incompatible with Survivor achievements', () => {
+    const id = (n: string) => catalog.achievements.find((a) => a.nameEn === n)!;
+    expect(id('Brass Balls').incompatibleWith).toContain(id('I Chose the Impossible').id);
+    expect(id('I Chose the Impossible').incompatibleWith).toContain(id('Brass Balls').id);
+    expect(id('A Man Chooses').incompatibleWith).toContain(id('Brass Balls').id);
+  });
+});
