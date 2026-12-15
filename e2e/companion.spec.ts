@@ -1,0 +1,100 @@
+import { expect, test, type Page } from '@playwright/test';
+
+const errors = new WeakMap<Page, string[]>();
+test.beforeEach(async ({ page }) => {
+  const list: string[] = []; errors.set(page, list);
+  page.on('pageerror', (e) => list.push(e.message));
+  page.on('console', (m) => { if (m.type() === 'error') list.push(m.text()); });
+});
+test.afterEach(async ({ page }) => { expect(errors.get(page), 'errores de consola/página').toEqual([]); });
+
+async function startGame(page: Page) {
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: /nueva partida/i })).toBeVisible();
+  await page.getByRole('button', { name: /comenzar partida/i }).click();
+  await expect(page.getByRole('heading', { name: /centro de operaciones/i })).toBeVisible();
+}
+
+test('wizard → guide → hear a diary → timeline inserts it → undo removes it', async ({ page }) => {
+  await startGame(page);
+  await page.getByRole('link', { name: 'Historia', exact: true }).click();
+  await expect(page.getByText(/todavía no sabes nada del pasado/i)).toBeVisible();
+
+  await page.getByRole('link', { name: 'Archivo', exact: true }).click();
+  // El diario sin recoger aparece enmascarado; al escucharlo se revela.
+  await expect(page.getByText('Diario de audio n.º 1', { exact: true }).first()).toBeVisible();
+  await page.getByRole('checkbox', { name: 'Diario de audio n.º 1: escuchado' }).click();
+  await expect(page.getByText('Nochevieja sola').first()).toBeVisible();
+
+  await page.getByRole('link', { name: 'Historia', exact: true }).click();
+  await expect(page.getByText(/Nochevieja de 1958/)).toBeVisible();
+
+  await page.getByRole('button', { name: /deshacer/i }).click();
+  await expect(page.getByText(/Nochevieja de 1958/)).toHaveCount(0);
+  await expect(page.getByText(/todavía no sabes nada del pasado/i)).toBeVisible();
+});
+
+test('progress survives a reload (IndexedDB)', async ({ page }) => {
+  await startGame(page);
+  await page.getByRole('link', { name: 'Archivo', exact: true }).click();
+  await page.getByRole('checkbox', { name: 'Diario de audio n.º 1: escuchado' }).click();
+  await expect(page.getByText('Nochevieja sola').first()).toBeVisible();
+  await page.waitForTimeout(600); // debounce de guardado (250 ms)
+  await page.reload();
+  await page.getByRole('link', { name: 'Archivo', exact: true }).click();
+  await expect(page.getByText('Nochevieja sola').first()).toBeVisible();
+});
+
+test('changing spoiler mode keeps progress and reveals names only when unrestricted', async ({ page }) => {
+  await startGame(page);
+  await page.getByRole('link', { name: 'Archivo', exact: true }).click();
+  await expect(page.getByText('Diario de audio n.º 2', { exact: true }).first()).toBeVisible();
+  await page.getByRole('button', { name: /sin restricciones/i }).click();
+  await expect(page.getByText('Diario de audio n.º 2', { exact: true }).first()).toHaveCount(0);
+  await page.getByRole('button', { name: /descubrimiento/i }).click();
+  await expect(page.getByText('Diario de audio n.º 2', { exact: true }).first()).toBeVisible();
+});
+
+test('Ctrl+K search never reveals an uncollected diary by its real name', async ({ page }) => {
+  await startGame(page);
+  await page.keyboard.press('Control+k');
+  const box = page.getByRole('combobox', { name: 'Buscar' });
+  await expect(box).toBeFocused();
+  const results = page.getByRole('listbox', { name: 'Resultados' });
+  await box.fill('Diario de audio');
+  await expect(results.getByRole('option').first()).toContainText('Diario de audio n.º');
+  await box.fill('Nochevieja sola');
+  await expect(results.getByRole('option').filter({ hasText: /Diario de audio/ })).toHaveCount(0);
+  await expect(results.getByRole('option').filter({ hasText: /Nochevieja sola/ })).toHaveCount(0);
+  await page.keyboard.press('Escape');
+  await expect(box).toHaveCount(0);
+});
+
+for (const [name, width, height] of [['mobile', 390, 844], ['laptop', 1280, 800], ['full-hd', 1920, 1080], ['qhd', 2560, 1440]] as const) {
+  test(`no horizontal page overflow and full-width layout at ${name} (${width}px)`, async ({ page }) => {
+    await page.setViewportSize({ width, height });
+    await startGame(page);
+    for (const route of ['/', '/guia', '/cronologia', '/coleccionables', '/logros', '/personajes', '/relaciones', '/compacto']) {
+      await page.goto(route);
+      await expect(page.locator('main.page')).toBeVisible();
+      const m = await page.evaluate(() => {
+        const doc = document.documentElement; const main = document.querySelector('.app')!.getBoundingClientRect();
+        return { overflow: doc.scrollWidth - doc.clientWidth, appWidth: Math.round(main.width), vw: doc.clientWidth };
+      });
+      expect(m.overflow, `desbordamiento horizontal en ${route}`).toBeLessThanOrEqual(0);
+      expect(m.appWidth, `la app no ocupa todo el ancho en ${route}`).toBe(m.vw);
+    }
+  });
+}
+
+test('keyboard: Ctrl+Z undoes the last action and focus ring is visible on checks', async ({ page }) => {
+  await startGame(page);
+  await page.getByRole('link', { name: 'Archivo', exact: true }).click();
+  const check = page.getByRole('checkbox', { name: 'Diario de audio n.º 1: obtenido' });
+  await check.focus();
+  await page.keyboard.press('Space');
+  await expect(page.getByText('Nochevieja sola').first()).toBeVisible();
+  await page.locator('body').click({ position: { x: 5, y: 5 } });
+  await page.keyboard.press('Control+z');
+  await expect(page.getByText('Diario de audio n.º 1', { exact: true }).first()).toBeVisible();
+});

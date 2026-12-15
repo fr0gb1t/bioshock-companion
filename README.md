@@ -20,6 +20,7 @@ pnpm install
 pnpm dev            # http://localhost:5173
 pnpm exec vitest run
 pnpm coverage       # informe de cobertura
+pnpm e2e            # Playwright (Chromium + Firefox); primera vez: pnpm exec playwright install chromium firefox
 pnpm exec tsc -b --noEmit
 pnpm build          # genera dist/
 pnpm catalog        # recompila src/data/*.json desde research/

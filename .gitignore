@@ -25,3 +25,5 @@ dist-ssr
 research/_raw
 .claude/settings.local.json
 coverage
+test-results
+playwright-report

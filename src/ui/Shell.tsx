@@ -1,5 +1,5 @@
 import { MotionConfig, motion } from 'motion/react';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, Suspense } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import { canRedo, canUndo } from '../engine/actions';
 import { useGame } from '../store/useGame';
@@ -63,7 +63,7 @@ export function Shell() {
           </header>
         )}
         {error && <div role="alert" className="banner-error"><span>{error}</span><button className="btn ghost" onClick={dismissError}>Cerrar</button></div>}
-        <main className="page"><Outlet /></main>
+        <main className="page"><Suspense fallback={<p className="dim" style={{ padding: '2rem' }} role="status">Cargando…</p>}><Outlet /></Suspense></main>
       </div>
       {save && !compact && <aside className="bitacora" aria-label="Bitácora"><Bitacora /></aside>}
       <Search open={search} onClose={() => setSearch(false)} />

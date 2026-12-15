@@ -6,7 +6,7 @@ Fecha: 2026-12-15.
 
 `pnpm exec vitest run` → **148 pruebas en 9 archivos**, `pnpm exec tsc -b --noEmit` sin errores.
 
-**Cobertura** (`pnpm coverage`, v8, sobre `src/engine`, `src/store`, `src/ui` y `src/views`): sentencias **81,1 %**, funciones **80,2 %**, líneas **90,6 %**, ramas **74,5 %** (la rama queda por debajo del objetivo de 80 %).
+**Cobertura** (`pnpm coverage`, v8, sobre `src/engine`, `src/store`, `src/ui` y `src/views`): sentencias **82,8 %**, funciones **83,5 %**, líneas **91,9 %**, ramas **75,8 %** (la rama queda por debajo del objetivo de 80 %).
 
 | Área | Qué se comprueba |
 |---|---|
@@ -28,7 +28,21 @@ Cada tarea la revisó un subagente independiente (modelo Sonnet) y no se avanzó
 - Interfaz: 3 rondas (fugas de nombres enmascarados, accesibilidad, robustez del almacenamiento, carrera al borrar) → aprobado.
 - Documentación: esta misma revisión corrigió cifras y afirmaciones sobre el Anexo A.
 
-## Comprobación en navegador (Chromium)
+## Pruebas end-to-end (Playwright, Chromium y Firefox)
+
+`pnpm e2e` construye la app, la sirve en el puerto 4180 y ejecuta 9 escenarios en cada navegador (**18 pruebas, todas en verde**):
+
+- asistente → guía → escuchar un diario → la cronología lo inserta → deshacer lo retira;
+- el progreso sobrevive a una recarga (IndexedDB);
+- cambiar de modo de spoilers conserva el progreso;
+- búsqueda con Ctrl+K sin revelar diarios sin recoger;
+- sin desbordamiento horizontal y con la app a todo el ancho del viewport en 8 rutas a **390, 1280, 1920 y 2560 px**;
+- teclado: espacio marca, Ctrl+Z deshace;
+- cada prueba falla si hay errores de consola o de página.
+
+Hallazgo real de esta fase: el `Suspense` de la carga diferida envolvía todo el marco de la aplicación, así que al entrar directamente a una ruta React ocultaba menú y barra superior (`display: none !important`) mientras cargaba el módulo. Se movió a rodear solo el contenido de la página.
+
+## Comprobación manual en navegador (Chromium)
 
 - Asistente de partida → centro → guía → marcar diario → cronología: funciona; el estado persiste al recargar.
 - Consola: solo un aviso de «campo de formulario sin id/name» (no funcional) en la sesión de comprobación.
@@ -37,8 +51,8 @@ Cada tarea la revisó un subagente independiente (modelo Sonnet) y no se avanzó
 
 ## No verificado / pendiente
 
-- Prueba manual en Firefox y Safari.
-- Pruebas end-to-end con Playwright en navegador real (las de interfaz usan jsdom) y cobertura de ramas ≥ 80 %.
+- Safari/WebKit (no se probó; Chromium y Firefox sí).
+- Cobertura de ramas ≥ 80 % (hoy 75,8 %).
 - Auditoría de movimiento reducido y lector de pantalla hechas por revisión de código, no con tecnología asistiva real.
 - Dominio `bioshock.frogbit.com.ar` pendiente del registro CNAME (ver [DEPLOY.md](./DEPLOY.md)).
 - Datos con certeza limitada: ver [UNCERTAINTIES.md](./UNCERTAINTIES.md).

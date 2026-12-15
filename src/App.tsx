@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect } from 'react';
+import { lazy, useEffect } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { useGame } from './store/useGame';
 import { Shell } from './ui/Shell';
@@ -30,7 +30,6 @@ export default function App() {
   useEffect(() => { void useGame.getState().init(); }, []);
   return (
     <BrowserRouter>
-      <Suspense fallback={<p className="dim" style={{ padding: '2rem' }} role="status">Cargando…</p>}>
       <Routes>
         <Route element={<Shell />}>
           <Route index element={<Gate><Home /></Gate>} />
@@ -46,7 +45,6 @@ export default function App() {
           <Route path="*" element={<Gate><Home /></Gate>} />
         </Route>
       </Routes>
-      </Suspense>
     </BrowserRouter>
   );
 }

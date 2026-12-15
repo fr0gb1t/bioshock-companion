@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "docs:gen": "node scripts/gen-docs.mjs",
     "catalog": "node scripts/build-catalog.mjs",
-    "coverage": "vitest run --coverage --coverage.provider=v8 --coverage.include='src/engine/**' --coverage.include='src/store/**' --coverage.include='src/ui/**' --coverage.include='src/views/**'"
+    "coverage": "vitest run --coverage --coverage.provider=v8 --coverage.include='src/engine/**' --coverage.include='src/store/**' --coverage.include='src/ui/**' --coverage.include='src/views/**'",
+    "e2e": "playwright test"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.1",
@@ -26,6 +27,7 @@
     "zustand": "^5.1.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.12",
