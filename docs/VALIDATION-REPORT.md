@@ -62,12 +62,14 @@ Otros pares medidos (sobre fondo de tarjeta ≈ `#0b2a36` o `--abyss-0`):
 | `paper-dim` (texto secundario, `.dim`, `.lede`, `.nav`) | 6,7–8,8 |
 | `brass` (`.eyebrow`) | 6,3–8,2 |
 | `brass-hi` | 10,6–13,8 |
-| `amber` / `verdigris` / `#f2b4ae` (chips) | 6,0–8,5 |
+| `amber` / `verdigris` / `#f2b4ae` (chips) | 5,9–8,5 |
 | `ink` sobre `brass` (botón en hover, selector activo) | 7,2 |
 | `--brass-lo` como texto | **2,6–3,4 (no usar para texto)**: solo se usa en bordes y relleno; el glifo del marcador de ícono pasó a `--brass` |
 | `--sea` como texto | 4,0 (no se usa para texto) |
+| `::placeholder` (gris por defecto del navegador, #757575) | 3,9–4,3 → ahora `paper-dim` con opacidad 1: 8,1 |
+| `::selection` | definido `ink` sobre `brass`: 7,2 |
 
-Pruebas permanentes (`e2e/contrast.spec.ts`, Chromium y Firefox): contraste en hover de todos los `.btn` habilitados (hasta 12) en `/`, `/guia`, `/coleccionables`, `/logros` y `/partidas`, y de los perfiles del asistente; y auditoría **axe `color-contrast`** en reposo en las 10 rutas. Comprobado por mutación: con el CSS y `Setup.tsx` originales las pruebas de hover fallan con 1,69:1 y 1,08:1.
+Pruebas permanentes (`e2e/contrast.spec.ts`, Chromium y Firefox): contraste en hover de todos los `.btn` habilitados (hasta 12) en `/`, `/guia`, `/coleccionables`, `/logros` y `/partidas`, y de los perfiles del asistente; y auditoría **axe `color-contrast`** en reposo en las 10 rutas, en el asistente (cada perfil seleccionado) y en el buscador abierto (con placeholder y con un resultado seleccionado). La medición de hover solo se acepta cuando `:hover` y el relleno están realmente aplicados; si el botón no tiene relleno propio usa el fondo opaco del ancestro. Comprobado por mutación: con el CSS y `Setup.tsx` originales las pruebas de hover fallan con 1,69:1 y 1,08:1.
 
 Alcance: axe y las pruebas de hover cubren texto en reposo y hover de botones. No cubren contraste de componentes no textuales (1.4.11) ni el estado de foco; el anillo de foco (`--brass-hi` sobre fondo oscuro, >10:1) se revisó a mano.
 
