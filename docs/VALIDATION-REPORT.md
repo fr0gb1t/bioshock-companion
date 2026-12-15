@@ -16,8 +16,6 @@ Fecha: 2026-12-15.
 
 ## Revisión independiente
 
-Cada tarea fue revisada por un agente revisor distinto del autor antes de continuar:
-
 Cada tarea la revisó un subagente independiente (modelo Sonnet) y no se avanzó hasta su aprobación. Los informes de revisión no se guardan en el repositorio; el historial de commits (`fix:`) refleja los cambios resultantes.
 
 - Motor y persistencia: 1 ronda de cambios → aprobado.
