@@ -1,6 +1,6 @@
 import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { catalog } from '../../data/catalog';
 import type { Save } from '../../domain/types';
 import { DEFAULT_CONFIG, useGame } from '../../store/useGame';
@@ -18,13 +18,14 @@ const load = (s: Save) => useGame.setState({ catalog, saves: [s], activeId: s.id
 const wrap = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
 
 describe('Ambient', () => {
+  afterEach(() => vi.restoreAllMocks());
   it.each(['full', 'low', 'off'] as const)('mounts and unmounts cleanly with fx=%s', (fx) => {
     const ctx = { clearRect() {}, beginPath() {}, arc() {}, fill() {}, setTransform() {}, scale() {}, fillStyle: '' };
     vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(ctx as never);
+    expect(HTMLCanvasElement.prototype.getContext).toBeDefined();
     const { container, unmount } = render(<Ambient fx={fx} />);
     expect(container.querySelector('canvas')).toBeInTheDocument();
     expect(() => unmount()).not.toThrow();
-    vi.restoreAllMocks();
   });
 });
 
@@ -37,7 +38,7 @@ describe('Setup form', () => {
     fireEvent.click(screen.getByRole('button', { name: /^legacy 2026$/i }));
     fireEvent.click(screen.getByRole('button', { name: /^fácil$/i }));
     const vita = screen.getByRole('switch', { name: /vita/i });
-    const vitaBefore = vita.getAttribute('aria-checked');
+    const vitaBefore = vita.getAttribute('aria-checked') === 'true';
     fireEvent.click(vita);
     fireEvent.click(screen.getByRole('button', { name: /cosechar/i }));
     fireEvent.click(screen.getByRole('button', { name: /ya iniciada/i }));
@@ -49,7 +50,7 @@ describe('Setup form', () => {
     expect(cfg.difficulty).toBe('easy');
     expect(cfg.littleSisters).toBe('harvest');
     expect(cfg.startedFresh).toBe(false);
-    expect(String(cfg.disableVitaChambers)).not.toBe(vitaBefore === 'true' ? 'true' : 'false');
+    expect(cfg.disableVitaChambers).toBe(!vitaBefore);
   });
 });
 
@@ -58,8 +59,12 @@ describe('Achievements view', () => {
     load(fresh({ spoilers: 'unrestricted' }));
     wrap(<Achievements />);
     const buttons = screen.getAllByRole('button', { expanded: false });
+    const label = buttons[0]!.textContent;
     act(() => { fireEvent.click(buttons[0]!); });
-    expect(screen.getAllByRole('button', { expanded: true }).length).toBeGreaterThan(0);
+    const opened = screen.getAllByRole('button', { expanded: true });
+    expect(opened).toHaveLength(1);
+    expect(opened[0]!.textContent).toBe(label);
+    expect(screen.getAllByRole('button', { expanded: false }).length).toBe(buttons.length - 1);
   });
 
   it('shows secret achievements as hidden in discovery mode', () => {
@@ -80,12 +85,14 @@ describe('Home and Saves', () => {
     fireEvent.change(select, { target: { value: options[0]!.getAttribute('value') } });
     const done = screen.getAllByRole('button', { name: /hecho/i })[0]!;
     act(() => { fireEvent.click(done); });
-    expect(useGame.getState().active()!.log.length).toBeGreaterThan(0);
+    const log = useGame.getState().active()!.log;
+    expect(log).toHaveLength(1);
+    expect(log[0]).toMatchObject({ kind: 'objective', op: 'set' });
   });
 
   it('Saves lists the active save and shows no error for an empty backup list', async () => {
-    load(fresh());
+    load({ ...fresh(), name: 'Mi partida de prueba' });
     wrap(<Saves />);
-    expect(await screen.findByText('T')).toBeInTheDocument();
+    expect(await screen.findByText('Mi partida de prueba')).toBeInTheDocument();
   });
 });

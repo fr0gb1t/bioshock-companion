@@ -30,8 +30,12 @@ const views: [string, () => React.ReactElement][] = [
   ['Collectibles', () => <Collectibles />], ['Achievements', () => <Achievements />], ['Characters', () => <Characters />],
   ['Network', () => <Network />], ['Compact', () => <Compact />], ['Saves', () => <Saves />], ['Bitacora', () => <Bitacora />],
 ];
-const text = (el: ReactElement) => { const { container, unmount } = render(<MemoryRouter>{el}</MemoryRouter>); const t = container.textContent ?? ''; unmount(); return t; };
-type ReactElement = React.ReactElement;
+/** Superficie completa que un usuario (o lector de pantalla) puede percibir: texto + valores de todos los atributos (aria-label, alt, title, href, value…). */
+const surface = (container: HTMLElement): string => {
+  const attrs = [...container.querySelectorAll('*')].flatMap((n) => [...n.attributes].map((a) => a.value));
+  return [container.textContent ?? '', ...attrs].join('\n');
+};
+const text = (el: React.ReactElement) => { const { container, unmount } = render(<MemoryRouter>{el}</MemoryRouter>); const t = surface(container); unmount(); return t; };
 
 describe('every view renders for each spoiler mode', () => {
   for (const mode of ['discovery', 'completionist', 'unrestricted'] as const) {
@@ -44,15 +48,38 @@ describe('every view renders for each spoiler mode', () => {
   }
 });
 
-describe('discovery mode never leaks hidden content on a fresh game', () => {
-  beforeEach(() => load(fresh('discovery')));
+describe('discovery mode never leaks hidden content', () => {
   const diaries = catalog.collectibles.filter((c) => c.category === 'audio-diary');
+  const leaks = (t: string) => [
+    ...diaries.filter((d) => t.includes(d.nameEs)).map((d) => `diary "${d.nameEs}"`),
+    ...catalog.events.filter((e) => e.fullTitle && t.includes(e.fullTitle)).map((e) => `fullTitle ${e.id}`),
+    ...(/would you kindly/i.test(t) ? ['would you kindly'] : []),
+  ];
+  const partial = (mode: Save['config']['spoilers']): Save => {
+    const s = fresh(mode); const d = diaries.find((x) => x.phase === 1)!;
+    return { ...s, log: [{ seq: 1, at: 0, kind: 'collectible', targetId: d.id, op: 'set' }, { seq: 2, at: 0, kind: 'diary-heard', targetId: d.id, op: 'set' }], cursor: 2 };
+  };
 
-  it.each(views.filter(([n]) => n !== 'Saves'))('%s hides real diary names, full event titles and twist text', (_n, make) => {
-    const t = text(make());
-    for (const d of diaries) expect(t, `${_n} leaks diary "${d.nameEs}"`).not.toContain(d.nameEs);
-    for (const e of catalog.events) if (e.fullTitle) expect(t, `${_n} leaks fullTitle of ${e.id}`).not.toContain(e.fullTitle);
-    expect(t).not.toMatch(/would you kindly/i);
+  it('positive control: the sweep DOES see real names when unrestricted', () => {
+    load(fresh('unrestricted'));
+    expect(leaks(text(<Collectibles />)).length).toBeGreaterThan(0);
+    expect(leaks(text(<Timeline />)).some((l) => l.startsWith('fullTitle'))).toBe(true);
+  });
+
+  it('positive control: a heard diary shows its real name, and ONLY that one', () => {
+    load(partial('discovery'));
+    const heard = diaries.find((x) => x.phase === 1)!;
+    const t = text(<Collectibles />);
+    expect(t).toContain(heard.nameEs);
+    expect(leaks(t)).toEqual([`diary "${heard.nameEs}"`]);
+  });
+
+  describe.each(['discovery', 'completionist'] as const)('%s mode, fresh game', (mode) => {
+    beforeEach(() => load(fresh(mode)));
+    it.each(views)('%s exposes no diary name or twist text (text and attributes)', (_n, make) => {
+      // En completista el nivel actual muestra nombres de elementos no-diario; los diarios siguen enmascarados.
+      expect(leaks(text(make()))).toEqual([]);
+    });
   });
 });
 
@@ -69,13 +96,19 @@ describe('Shell, search and onboarding', () => {
     await waitFor(() => expect(screen.queryByRole('combobox', { name: 'Buscar' })).toBeNull());
   });
 
-  it('search never returns an uncollected diary by its real name in discovery mode', async () => {
+  it('search finds diaries only by their masked name until they are heard', async () => {
     load(fresh());
-    const d = catalog.collectibles.find((c) => c.category === 'audio-diary')!;
+    const d = catalog.collectibles.find((c) => c.category === 'audio-diary' && c.phase === 1)!;
     render(<MemoryRouter><Search open onClose={() => {}} /></MemoryRouter>);
-    fireEvent.change(await screen.findByRole('combobox', { name: 'Buscar' }), { target: { value: d.nameEs.slice(0, 8) } });
-    await new Promise((r) => setTimeout(r, 300));
+    const box = await screen.findByRole('combobox', { name: 'Buscar' });
+    // Control positivo: la búsqueda sí funciona y devuelve diarios enmascarados.
+    fireEvent.change(box, { target: { value: 'Diario de audio' } });
+    await waitFor(() => expect(screen.getAllByRole('option').some((o) => /Diario de audio n\.º/.test(o.textContent ?? ''))).toBe(true));
+    // Buscar por el nombre real no debe encontrar nada ni mostrarlo.
+    fireEvent.change(box, { target: { value: d.nameEs } });
+    await waitFor(() => expect(screen.queryAllByRole('option').some((o) => /Diario de audio n\.º/.test(o.textContent ?? ''))).toBe(false));
     expect(screen.queryByText(d.nameEs)).toBeNull();
+    expect(screen.queryAllByRole('option').some((o) => (o.textContent ?? '').includes(d.nameEs))).toBe(false);
   });
 
   it('Setup creates a save and the planner reports runs needed', async () => {
@@ -84,13 +117,15 @@ describe('Shell, search and onboarding', () => {
     expect(screen.getByRole('heading', { level: 2, name: /partidas? para cubrir/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /comenzar partida/i }));
     await waitFor(() => expect(useGame.getState().saves.length).toBe(1));
+    expect(useGame.getState().saves[0]!.config).toMatchObject({ edition: 'legacy', difficulty: 'hard', spoilers: 'discovery' });
   });
 
-  it('SealLayer shows a pending unlock and dismisses it', async () => {
+  it('SealLayer renders the pending achievement seal', async () => {
     load(fresh('unrestricted'));
     const a = catalog.achievements.find((x) => x.nameEn === 'Completed Welcome')!;
     render(<MemoryRouter><SealLayer /></MemoryRouter>);
     act(() => useGame.getState().toggle('achievement-confirmed', a.id, true));
     await waitFor(() => expect(useGame.getState().unlockQueue.length).toBe(1));
+    expect(await screen.findByText(a.nameEn)).toBeInTheDocument();
   });
 });

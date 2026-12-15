@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { catalog } from '../../data/catalog';
 import { achievementRevealed, collectibleVisibility, configSummary, maskedName, visibleCharacters, visibleFacts, visibleRelations } from '../../engine/select';
 import { DEFAULT_CONFIG, buildViewCtx, useGame } from '../useGame';
@@ -10,6 +10,7 @@ const ctxOf = (s: Save) => buildViewCtx(s, catalog).ctx;
 
 describe('store actions', () => {
   beforeEach(reset);
+  afterEach(reset);
 
   it('creates, switches, configures and deletes saves', async () => {
     const g = useGame.getState();
@@ -76,7 +77,7 @@ describe('selectors across spoiler modes', () => {
     expect(collectibleVisibility(future, ctxOf(save('discovery')), false)).toBe('hidden');
     expect(collectibleVisibility(d, ctxOf(save('discovery')), false)).toBe('masked');
     expect(collectibleVisibility(d, ctxOf(save('discovery')), true)).toBe('full');
-    expect(['masked', 'hidden']).toContain(collectibleVisibility(future, ctxOf(save('completionist')), false));
+    expect(collectibleVisibility(future, ctxOf(save('completionist')), false)).toBe(future.missable ? 'masked' : 'hidden');
     expect(maskedName(d)).toMatch(/^Diario de audio/);
     expect(maskedName(future)).toBe('Elemento sin descubrir');
   });
@@ -93,12 +94,14 @@ describe('selectors across spoiler modes', () => {
     const chars = visibleCharacters(catalog.characters, fresh);
     const ids = new Set(chars.map((c) => c.id));
     expect(chars.length).toBeLessThan(catalog.characters.length);
-    expect(visibleRelations(catalog.relations, ids, fresh).length).toBeLessThanOrEqual(catalog.relations.length);
+    expect(visibleRelations(catalog.relations, ids, fresh).length).toBeLessThan(catalog.relations.length);
     const open = ctxOf(save('unrestricted'));
     expect(visibleCharacters(catalog.characters, open)).toHaveLength(catalog.characters.length);
     const c = catalog.characters[0]!;
     expect(visibleFacts(c, open)).toHaveLength(c.facts.length);
-    expect(visibleFacts(c, fresh).length).toBeLessThanOrEqual(c.facts.length);
+    const secretFacts = catalog.characters.flatMap((x) => x.facts).filter((f) => f.spoiler);
+    expect(secretFacts.length).toBeGreaterThan(0);
+    expect(catalog.characters.every((x) => visibleFacts(x, fresh).every((f) => !f.spoiler))).toBe(true);
   });
 
   it('summarizes the configuration in Spanish', () => {
