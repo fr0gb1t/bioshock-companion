@@ -21,9 +21,9 @@ npx wrangler pages deploy dist --project-name bioshock --branch main
 
 ## Dominio `bioshock.frogbit.com.ar`
 
-1. El dominio ya está asociado al proyecto en Pages.
-2. En el DNS de `frogbit.com.ar` crear un **CNAME** `bioshock` → `bioshock-dm3.pages.dev` con **proxy activado**.
-3. Pages valida el dominio y emite el certificado automáticamente (unos minutos). Comprobar con `curl -I https://bioshock.frogbit.com.ar`.
+1. El dominio está asociado al proyecto en Pages.
+2. En el DNS de `frogbit.com.ar` existe el **CNAME** `bioshock` → `bioshock-dm3.pages.dev` con **proxy activado** (creado el 2026-12-15).
+3. Pages valida el dominio y emite el certificado automáticamente. Comprobar con `curl -I https://bioshock.frogbit.com.ar`. Estado verificado: responde 200 con HTTPS válido y sirve la aplicación (el panel de Pages puede tardar más en pasar de «pending» a «active»).
 
 ## Despliegue automático desde GitHub (opcional)
 

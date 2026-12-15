@@ -57,5 +57,5 @@ Hallazgo real de esta fase: el `Suspense` de la carga diferida envolvía todo el
 - Safari/WebKit (no se probó; Chromium y Firefox sí).
 - Cobertura de ramas ≥ 80 % (hoy 75,8 %).
 - Auditoría de movimiento reducido y lector de pantalla hechas por revisión de código, no con tecnología asistiva real.
-- Dominio `bioshock.frogbit.com.ar` pendiente del registro CNAME (ver [DEPLOY.md](./DEPLOY.md)).
+- El estado del dominio en el panel de Pages seguía en «pending» aunque el sitio ya respondía por HTTPS (ver [DEPLOY.md](./DEPLOY.md)).
 - Datos con certeza limitada: ver [UNCERTAINTIES.md](./UNCERTAINTIES.md).
