@@ -1,0 +1,187 @@
+# Welcome to Rapture
+Plásmido: ElectrorRayo
+Entrada de diario 1: Nochevieja sola
+Entrada de diario 2: Agujero en la pared
+# Medical Pavilion
+Entrada de diario 3: Alta hoy
+Entrada de diario 4: Cambios de ADAM
+Entrada de diario 5: Mayor exigencia
+Entrada de diario 6: Límites de la imaginación
+Entrada de diario 7: Expectativas del parásito
+Entrada de diario 8: Pasión por la ciencia
+Entrada de diario 9: Vandalismo
+Entrada de diario 10: Cañerías congeladas
+Entrada de diario 11: El Picasso de la cirugía
+Tónico físico: Deleite de pirata
+Plásmido: ¡Incineración!
+Tónico de ingeniería: Segurata
+Entrada de diario 12: Ensayos de Enfurecer
+Tónico de combate: Rompecráneos
+Entrada de diario 13: Experimentos inútiles
+Entrada de diario 14: Ensayos de Telequinesis
+Plásmido: Telequinesis
+Entrada de diario 15: Los plásmidos son la pintura
+Tónico de ingeniería: Pirata veloz
+Entrada de diario 16: Simetría
+Tónico de combate: Descarga estática
+Entrada de diario 17: Afrodita camina
+Entrada de diario 18: No es lo que ella quería
+Entrada de diario 19: Invulnerabilidad
+# Neptune's Bounty
+Tónico físico: Experto médico
+Entrada de diario 20: Llaves de la batisfera
+Plásmido: Hipnotizar Big Daddy
+Entrada de diario 21: Interrogatorio de Timmy H.
+Entrada de diario 22: Hacerle desaparecer
+Entrada de diario 23: Descubrir la babosa marina
+Entrada de diario 24: Fuimos a por Timmy H.
+Entrada de diario 25: Masha vuelve a casa
+Entrada de diario 26: Vigila a Fontaine
+Entrada de diario 27: Quedarse con mi placa
+Plásmido: Diana de seguridad
+Entrada de diario 28: Descubrimiento de ADAM
+Entrada de diario 29: Edén se inunda
+Entrada de diario 30: Contrabandistas de Fontaine
+Entrada de diario 31: Pena de muerte
+Entrada de diario 32: Conocer a Ryan
+Entrada de diario 33: Red de contrabandistas
+Entrada de diario 34: Rapture está cambiando
+Entrada de diario 35: Otra vez trabajando tarde
+Entrada de diario 36: Arrestar a Fontaine
+Entrada de diario 37: Hoy hemos visto a Masha
+Tónico de ingeniería: Abreviar alarmas
+Tónico de combate: Golpeador furtivo
+Tónico de ingeniería: Pirata concentrado
+Terminal de mejora de armas 1
+Entrada de diario 38: Apretando las tuercas
+# Guarida de Contrabandistas
+Entrada de diario 39: Reunión con Fontaine
+Entrada de diario 40: Científica germana
+Entrada de diario 41: Ofrecido un trato
+# Arcadia
+Entrada de diario 42: Viendo fantasmas
+Entrada de diario 43: Una gran noche
+Entrada de diario 44: Producción de ADAM
+Entrada de diario 45: Arcadia cerrada
+Tónico de ingeniería: Desvalijador
+Entrada de diario 46: El mercado es paciente
+Entrada de diario 47: No debería haber venido
+Entrada de diario 48: Los saturninos
+Tónico físico: Escurridizo
+Entrada de diario 49: Héroes y criminales
+Entrada de diario 50: Un producto mejor
+Entrada de diario 51: Pruebas iniciales prometedoras
+Tónico de ingeniería: Experto pirata
+Entrada de diario 52: Robos
+Entrada de diario 53: Enseñar a un perro viejo
+Entrada de diario 54: El Vector Lázaro
+Entrada de diario 55: Fórmula del Vector Lázaro
+Entrada de diario 56: Arcadia y oxígeno
+Terminal de mejora de armas 2
+Entrada de diario 57: Instinto materno
+# Feria Agrícola
+Entrada de diario 58: Enzima de abeja
+Entrada de diario 59: Todos tiramos
+Tónico físico: Enlace EVE 2
+Entrada de diario 60: Primer encuentro
+Entrada de diario 61: Odio
+Entrada de diario 62: Tiempos desesperados
+Entrada de diario 63: Agua en vino
+Entrada de diario 64: ADAM explicado
+Entrada de diario 65: Niñas funcionales
+Terminal de mejora de armas 3
+Tónico de combate: Ojo de fotógrafo
+# Arcadia (vuelta)
+Entrada de diario 66: La gran cadena
+# Fort Frolic
+Entrada de diario 67: Ven a la tienda de discos
+Entrada de diario 68: El conejo salvaje
+Entrada de diario 69: Se la tienen jurada
+Terminal de mejora de armas 4
+Entrada de diario 70: Nico Time
+Entrada de diario 71: Otra vez plantón
+Entrada de diario 72: Los escépticos
+Entrada de diario 73: Insulto musical
+Tónico de ingeniería: Experto en alarmas
+Entrada de diario 74: Hombre de hielo
+Tónico de combate: Campo gélido
+Entrada de diario 75: El ejército de Fontaine
+Entrada de diario 76: Mozo de cuadra
+Entrada de diario 77: ¿Cargarse a Culpepper?
+Terminal de mejora de armas 5
+Tónico físico: Nutrición extra 2
+Entrada de diario 78: Llevárselos por delante
+Entrada de diario 79: Embarazo
+Entrada de diario 80: Todo es un timo
+Tónico físico: Experto médico 2
+Entrada de diario 81: Réquiem por Andrew Ryan
+Tónico de combate: Piel eléctrica
+Plásmido: Hipnotizar Big Daddy 2
+# Hephaestus
+Entrada de diario 82: Fontaine Futuristics
+Entrada de diario 83: Observando la puerta
+Entrada de diario 84: Detener a Ryan
+Entrada de diario 85: Ir al control
+Entrada de diario 86: Un hombre o un parásito
+Tónico de combate: Campo gélido 2
+Entrada de diario 87: El legado de Fontaine
+Entrada de diario 88: Escasos de R-34
+Terminal de mejora de armas 6
+Entrada de diario 89: Asesina
+Entrada de diario 90: En ningún otro lugar
+Entrada de diario 91: Día de Australia
+Entrada de diario 92: Carrera armamentística genética
+Entrada de diario 93: Conseguir un descanso
+Tónico físico: Escurridizo 2
+Entrada de diario 94: Artefacto casi terminado
+Entrada de diario 95: Feria agrícola
+Entrada de diario 96: Sangre en las calles
+Terminal de mejora de armas 7
+Entrada de diario 97: El sueño
+Entrada de diario 98: Montando la bomba
+Tónico de combate: Estudioso
+Tónico de ingeniería: Abreviar alarmas 2
+# Rapture Central Control
+Entrada de diario 99: La Vita-Cámara
+Entrada de diario 100: Prueba de control mental
+Entrada de diario 101: Estado infantil
+# Olympus Heights
+Tónico de combate: Casco blindado 2
+Entrada de diario 102: Mozart de la genética
+Terminal de mejora de armas 8
+Entrada de diario 103: La artista
+Entrada de diario 104: La gramola de Fontaine
+Entrada de diario 105: Antídoto de control mental
+Tónico de ingeniería: Inventor inteligente
+Entrada de diario 106: Ruptura de Fontaine
+Terminal de mejora de armas 9
+Entrada de diario 107: Pobres diablos
+Tónico de combate: Piel eléctrica 2
+# Apollo Square
+Entrada de diario 108: ¿Qué está pasando?
+Entrada de diario 109: Atlas vive
+Tónico de ingeniería: Inventor prolífico
+Tónico físico: Experto médico 3
+Entrada de diario 110: Vínculo de protección
+Entrada de diario 111: Conocer a Atlas
+Terminal de mejora de armas 10
+Entrada de diario 112: El timo más largo
+Tónico de ingeniería: Pirata concentrado 2
+Entrada de diario 113: La incursión de hoy
+# Point Prometheus
+Terminal de mejora de armas 11
+Tónico de ingeniería: Desvalijador 2
+Entrada de diario 114: ¿Por qué niñas?
+Entrada de diario 115: Cambio de patrón
+Tónico de ingeniería: Experto en alarmas 2
+Entrada de diario 116: Munición extra
+Terminal de mejora de armas 12
+Entrada de diario 117: Oro puro
+Tónico de combate: Estudioso 2
+Entrada de diario 118: Botas desaparecidas
+Entrada de diario 119: Tacaño hijo de puta
+Entrada de diario 120: Olor de los protectores,
+Entrada de diario 121: Errores
+Entrada de diario 122: Proteger a las pequeñas
+Tónico físico: Deleite de pirata 3
+Comprar tónicos en el Jardín de las recolectoras

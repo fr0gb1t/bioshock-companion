@@ -1,0 +1,50 @@
+import { describe, expect, it } from 'vitest';
+import { catalog } from '../catalog';
+import { validateCatalog } from '../../engine/validate';
+import { deriveAll } from '../../engine/derive';
+import { appendAction } from '../../engine/actions';
+import type { Save } from '../../domain/types';
+
+const save: Save = {
+  id: 't', name: 't', schemaVersion: 1, createdAt: 0, updatedAt: 0, log: [], cursor: 0, currentLevelId: null, achievementDates: {},
+  config: { edition: 'legacy', difficulty: 'hard', goal: 'max-efficiency', disableVitaChambers: true, wrenchOnly: true, noPlasmids: false, littleSisters: 'rescue', spoilers: 'discovery', startedFresh: true },
+};
+
+describe('real catalog', () => {
+  it('passes referential integrity', () => {
+    expect(validateCatalog(catalog)).toEqual([]);
+  });
+
+  it('matches verified totals', () => {
+    const by = (c: string) => catalog.collectibles.filter((x) => x.category === c);
+    expect(by('audio-diary')).toHaveLength(122);
+    expect(by('weapon-upgrade')).toHaveLength(12);
+    expect(by('little-sister')).toHaveLength(21);
+    expect(catalog.achievements).toHaveLength(68);
+    expect(catalog.achievements.filter((a) => a.editions.length === 1 && a.editions[0] === 'legacy')).toHaveLength(3);
+  });
+
+  it('hearing a diary reveals events and picking it up does not', () => {
+    const d = catalog.collectibles.find((c) => c.category === 'audio-diary' && c.reveals.length > 0)!;
+    expect(d).toBeTruthy();
+    const picked = appendAction(save, 'collectible', d.id, 'set');
+    expect(deriveAll(picked, catalog).timeline).toHaveLength(0);
+    const heard = appendAction(save, 'diary-heard', d.id, 'set');
+    expect(deriveAll(heard, catalog).timeline.length).toBeGreaterThan(0);
+  });
+
+  it('every spanish-visible diary has title and level in order', () => {
+    for (const d of catalog.collectibles.filter((c) => c.category === 'audio-diary')) {
+      expect(d.nameEs.length).toBeGreaterThan(0);
+      expect(catalog.levels.some((l) => l.id === d.levelId)).toBe(true);
+    }
+  });
+});
+
+describe('achievement mapping', () => {
+  it('Tonic Collector needs 53 across three tonic categories, not 58', () => {
+    const a = catalog.achievements.find((x) => x.nameEn === 'Tonic Collector')!;
+    const r = a.requirements[0]!;
+    expect(r.type === 'count' && r.target).toBe(53);
+  });
+});

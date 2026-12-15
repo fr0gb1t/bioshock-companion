@@ -156,7 +156,8 @@ export function deriveAchievement(
   const missing: string[] = [];
   for (const r of a.requirements) {
     if (r.type === 'count') {
-      const pool = cat.collectibles.filter((c) => c.category === r.collectibleCategory && c.editions.includes(cfg.edition));
+      const cats = Array.isArray(r.collectibleCategory) ? r.collectibleCategory : [r.collectibleCategory];
+      const pool = cat.collectibles.filter((c) => cats.includes(c.category) && c.editions.includes(cfg.edition));
       const need = Math.min(r.target, pool.length); // un pool menor que el objetivo no bloquea el logro
       const have = pool.filter((c) => done.has(sourceKeyOf(c)));
       target += need;

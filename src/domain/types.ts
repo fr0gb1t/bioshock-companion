@@ -104,6 +104,10 @@ export interface Collectible extends Sourced {
   diary?: DiaryInfo;
   /** Qué revela al marcarlo como obtenido (diarios: al escucharlo). */
   reveals: RevealLink[];
+  /** Orden dentro del nivel según la guía. */
+  order?: number;
+  /** Diario cuyo resumen propio todavía no está redactado. */
+  summaryPending?: boolean;
 }
 
 export interface DiaryInfo {
@@ -211,7 +215,7 @@ export interface Achievement extends Sourced {
 }
 
 export type Requirement =
-  | { type: 'count'; collectibleCategory: CollectibleCategory; target: number; label: string }
+  | { type: 'count'; collectibleCategory: CollectibleCategory | CollectibleCategory[]; target: number; label: string }
   | { type: 'all'; ids: string[]; label: string }
   | { type: 'action'; id: string; label: string }
   | { type: 'manual'; label: string };
