@@ -13,7 +13,7 @@ Producción: <https://bioshock.frogbit.com.ar> (alias: <https://bioshock-dm3.pag
 
 ## Desarrollo
 
-Requiere Node ≥ 22 y pnpm.
+Desarrollado con Node 24 y pnpm.
 
 ```bash
 pnpm install

@@ -6,12 +6,12 @@ Definiciones completas en `src/domain/types.ts`. Aquí, lo esencial.
 
 | Entidad | Cantidad | Notas |
 |---|---|---|
-| Acts / Levels | 14 niveles | `order` define la fase mínima |
-| Collectible | 261 | categorías: diario (122), plásmido, tónico, mejora (12), Little Sister (21), cámara, otros |
-| Objective | 123 | `main / side / warning / decision`; los `milestone-Pxx` disparan revelaciones |
+| Acts / Levels | 5 actos / 14 niveles | `order` define la fase mínima |
+| Collectible | 261 | `audio-diary` 122, `plasmid` 11, tónicos 58 (`tonic-combat` 20 / `tonic-engineering` 18 / `tonic-physical` 20), `weapon-upgrade` 12, `little-sister` 21, `research-photo` 11, `secret` 16, `other` 10 |
+| Objective | 111 | `main` 94 · `side` 10 · `warning` 7 (el tipo admite `decision`); los `milestone-Pxx` disparan revelaciones |
 | HistoricalEvent | 45 | `safePhase`, `fullTitle`, `offGame`, fecha en el mundo |
 | Character | 34 | rol seguro + hechos con puerta de fase |
-| Relation | — | aristas entre personajes, con puerta de fase |
+| Relation | 27 | aristas entre personajes, con puerta de fase |
 | Achievement | 68 | 65 base + 3 exclusivos de Legacy; requisitos (`all/any/count/restriction`) |
 | Source / Conflict | 41 / 13 | ver SOURCES.md, UNCERTAINTIES.md |
 
@@ -23,12 +23,12 @@ Campos relevantes de `Collectible`: `phase`, `missable`, `missableNote`, `hints`
 
 ```ts
 { id, name, schemaVersion: 1, createdAt, updatedAt,
-  config: { edition, difficulty, noVitaChambers, wrenchOnly, littleSisters, spoilers, startedFresh, profile },
+  config: { edition, difficulty, goal, disableVitaChambers, wrenchOnly, noPlasmids, littleSisters, spoilers, startedFresh },
   log: LogEntry[], cursor: number,
-  currentLevelId, achievementDates, hints }
+  currentLevelId, achievementDates, hints? }
 ```
 
-`LogEntry = { seq, at, kind, id, op }` con `kind ∈ collectible | diary-heard | objective | achievement-confirmed | violation | …`.
+`LogEntry = { seq, at, kind, targetId, op }` con `kind ∈ objective | collectible | diary-heard | photo | achievement-confirmed | phase | violation` y `op ∈ set | unset`.
 
 Clave canónica de un elemento hecho: `kind:id` (`key()` en `engine/derive.ts`).
 
