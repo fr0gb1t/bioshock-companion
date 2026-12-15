@@ -7,7 +7,7 @@ import { useView } from '../ui/useView';
 
 /** Red de relaciones: disposición determinista en anillo (orden de fase) con nodos que aparecen al descubrirse. */
 export function Network() {
-  const v = useView(); const nav = useNavigate(); const [hover, setHover] = useState<string | null>(null);
+  const v = useView(); const nav = useNavigate(); const calm = typeof document !== 'undefined' && (document.documentElement.dataset.fx === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches); const [hover, setHover] = useState<string | null>(null);
   const chars = useMemo(() => (v ? visibleCharacters(v.cat.characters, v.ctx) : []), [v]);
   const rels = useMemo(() => (v ? visibleRelations(v.cat.relations, new Set(chars.map((c) => c.id)), v.ctx) : []), [v, chars]);
   if (!v) return null;
@@ -24,7 +24,7 @@ export function Network() {
             <AnimatePresence>
               {rels.map((r) => { const a = pos.get(r.from)!, b = pos.get(r.to)!; const on = hover === r.from || hover === r.to; return (
                 <motion.g key={r.id} initial={{ opacity: 0 }} animate={{ opacity: hover && !on ? 0.12 : 0.9 }} exit={{ opacity: 0 }}>
-                  <motion.line x1={a.x} y1={a.y} x2={b.x} y2={b.y} stroke="#c9a24b" strokeWidth={on ? 2 : 1} initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 0.8 }} />
+                  <motion.line x1={a.x} y1={a.y} x2={b.x} y2={b.y} stroke="#c9a24b" strokeWidth={on ? 2 : 1} initial={{ pathLength: calm ? 1 : 0 }} animate={{ pathLength: 1 }} transition={{ duration: calm ? 0 : 0.8 }} />
                   {on && <text x={(a.x + b.x) / 2} y={(a.y + b.y) / 2 - 6} fill="#efe3c2" fontSize="13" textAnchor="middle">{r.label}</text>}
                 </motion.g>); })}
               {sorted.map((c) => { const p = pos.get(c.id)!; return (

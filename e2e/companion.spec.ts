@@ -136,7 +136,8 @@ test.describe('motion', () => {
     expect(chunks, 'gsap no debe cargarse antes de necesitarse').toHaveLength(0);
     await confirmFirstAchievement(page);
     await expect.poll(() => chunks.length).toBe(1);
-    await expect(page.locator('.seal .ray').first()).toBeVisible();
+    // GSAP realmente corrió: los rayos parten con opacity 0 por CSS y la secuencia los hace visibles.
+    await expect.poll(() => page.locator('.seal .ray').first().evaluate((n) => Number(getComputedStyle(n).opacity)), { timeout: 3000 }).toBeGreaterThan(0);
   });
 
   test.describe('prefers-reduced-motion', () => {

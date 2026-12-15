@@ -1,17 +1,19 @@
 import { AnimatePresence, motion } from 'motion/react';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useGame } from '../store/useGame';
 import { achievementRevealed } from '../engine/select';
 import { useView } from './useView';
 
 const RAYS = 16;
 
-/** ¿Hay que omitir las animaciones? (preferencia del sistema o selector «Efectos: ninguno») */
-const motionOff = (): boolean => matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.dataset.fx === 'off';
+/** ¿Hay que omitir la secuencia? (preferencia del sistema, o «Efectos» distinto de «Completos») */
+const motionOff = (): boolean => matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.dataset.fx !== 'full';
 
 /** Secuencia GSAP del sello: abanico de rayos art déco desde el icono + texto escalonado. GSAP se carga bajo demanda. */
-function useSealSequence(ref: React.RefObject<HTMLDivElement | null>, key: string) {
+function useSealSequence(ref: React.RefObject<HTMLDivElement | null>, key: string, rendered: boolean) {
   useEffect(() => {
+    // Sin sello activo (cola vacía) o aún sin nodo renderizado no hay nada que animar: el nodo que sale no se vuelve a animar.
+    if (!key || !rendered) return;
     const el = ref.current; if (!el || motionOff()) return;
     let dead = false; let kill: (() => void) | undefined;
     void import('gsap').then(({ gsap }) => {
@@ -24,23 +26,25 @@ function useSealSequence(ref: React.RefObject<HTMLDivElement | null>, key: strin
       kill = () => { tl.kill(); gsap.set([rays, lines], { clearProps: 'all' }); };
     });
     return () => { dead = true; kill?.(); };
-  }, [ref, key]);
+  }, [ref, key, rendered]);
 }
 
 /** Sello de logro: usa el icono oficial de Steam; sin confeti. */
 export function SealLayer() {
   const queue = useGame((s) => s.unlockQueue); const shift = useGame((s) => s.shiftUnlock);
   const view = useView(); const head = queue[0];
-  useEffect(() => { if (!head) return; const t = setTimeout(shift, 3400); return () => clearTimeout(t); }, [head, shift]);
-  const sealRef = useRef<HTMLDivElement>(null);
-  useSealSequence(sealRef, head ? head.id + head.kind : '');
+  const sealRef = useRef<HTMLDivElement>(null); const [hold, setHold] = useState(false);
+  // Cierre automático a los 5 s, en pausa mientras el puntero o el foco estén sobre el sello (WCAG 2.2.1).
+  useEffect(() => { if (!head || hold) return; const t = setTimeout(shift, 5000); return () => clearTimeout(t); }, [head, hold, shift]);
+  useEffect(() => { if (!head) setHold(false); }, [head]);
   const a = head && view?.cat.achievements.find((x) => x.id === head.id);
+  useSealSequence(sealRef, head ? head.id + head.kind : '', !!a);
   const shown = a && view ? achievementRevealed(a, view.ctx, head.kind === 'confirmed') : false;
   return (
     <div className="toast-layer" aria-live="polite">
       <AnimatePresence>
         {head && a && (
-          <motion.div ref={sealRef} key={head.id + head.kind} className="seal plate-like" role="status"
+          <motion.div ref={sealRef} key={head.id + head.kind} className="seal plate-like" onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)} onFocus={() => setHold(true)} onBlur={() => setHold(false)} tabIndex={-1}
             initial={{ opacity: 0, scale: 0.6, rotate: -4 }} animate={{ opacity: 1, scale: 1, rotate: 0 }} exit={{ opacity: 0, y: 30, scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 220, damping: 20 }}>
             <span className="rays" aria-hidden="true">{Array.from({ length: RAYS }, (_, i) => <span key={i} className="ray-wrap" style={{ transform: `rotate(${(360 / RAYS) * i}deg)` }}><span className="ray" /></span>)}</span>

@@ -4,7 +4,7 @@ Fecha: 2026-12-15.
 
 ## Pruebas automáticas
 
-`pnpm exec vitest run` → **148 pruebas en 9 archivos**, `pnpm exec tsc -b --noEmit` sin errores.
+`pnpm exec vitest run` → **153 pruebas en 10 archivos**, `pnpm exec tsc -b --noEmit` sin errores.
 
 **Cobertura** (`pnpm coverage`, v8, sobre `src/engine`, `src/store`, `src/ui` y `src/views`): sentencias **82,8 %**, funciones **83,5 %**, líneas **91,9 %**, ramas **75,8 %** (la rama queda por debajo del objetivo de 80 %).
 
@@ -40,6 +40,8 @@ Cada tarea la revisó un subagente independiente (modelo Sonnet) y no se avanzó
 - teclado: espacio marca, Ctrl+Z deshace;
 - movimiento: con efectos completos el sello carga GSAP bajo demanda y muestra los rayos; con `prefers-reduced-motion` o «Efectos: ninguno» el sello aparece sin cargar GSAP ni rayos (la ausencia se comprueba con una espera corta, no es determinista por naturaleza);
 - cada prueba falla si hay errores de consola o de página.
+
+Limitación conocida: la guarda de `Seal.tsx` que evita repetir la secuencia sobre el sello que está saliendo no es observable en jsdom (el nodo saliente se desmonta al instante); una mutación que la quita no hace fallar ninguna prueba. Queda protegida solo por el código y su comentario.
 
 Hallazgo real de esta fase: el `Suspense` de la carga diferida envolvía todo el marco de la aplicación, así que al entrar directamente a una ruta React ocultaba menú y barra superior (`display: none !important`) mientras cargaba el módulo. Se movió a rodear solo el contenido de la página.
 
