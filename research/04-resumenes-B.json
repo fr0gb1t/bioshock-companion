@@ -1,0 +1,789 @@
+[
+  {
+    "id": "diary-seeing-ghosts",
+    "summary": "Bill McDonagh comenta con sarcasmo que algunos habitantes han empezado a ver fantasmas. Según Ryan, es un efecto secundario de los plásmidos: los recuerdos de una persona se transmiten a otra a través del muestreo genético. McDonagh lo suma a la lista de males de la ciudad (fugas, locos, rebelión) y cierra con ironía sobre lo bien que se vive en Rapture.",
+    "context": "Grabado por McDonagh, ingeniero y amigo de Ryan, cuando los efectos de los plásmidos ya se notaban en la población.",
+    "characters": [
+      "CH-mcdonagh",
+      "CH-ryan"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Entiendes que los plásmidos tienen efectos extraños en la mente y que los 'fantasmas' que ves en Rapture tienen una explicación científica, no sobrenatural.",
+    "relatedDiaries": [
+      "diary-fontaine-s-army"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Seeing_Ghosts"
+    ]
+  },
+  {
+    "id": "diary-big-night-out",
+    "summary": "Dieter Sonnekalb prepara una cita: flores, una botella de vino y dos entradas para el Tea Garden de Arcadia, que considera el sitio ideal para ablandar a una chica. Antes pasará por Thrifty Care a por un hipo médico, por si acaso. Deja caer el rumor de que no es la primera visita de su cita al Tea Garden.",
+    "context": "Grabado por Sonnekalb poco antes de una cita en Arcadia; muestra la vida cotidiana normal de Rapture en tiempos de paz.",
+    "characters": [
+      "CH-sonnekalb"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te enseña que Rapture fue una ciudad con vida social corriente, con citas y ocio, antes de caer en el caos.",
+    "relatedDiaries": [],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Big_Night_Out"
+    ]
+  },
+  {
+    "id": "diary-mass-producing-adam",
+    "summary": "Tenenbaum informa del éxito de un procedimiento de aumento: las babosas solas no daban suficiente ADAM, pero implantadas en el estómago de un huésped se logra un rendimiento veinte o treinta veces mayor tras inducir la regurgitación. El problema es la escasez de huéspedes. Fontaine le responde que pronto se abrirá un hogar para Little Sisters y que eso lo resolverá.",
+    "context": "Grabado por Tenenbaum cuando Fontaine y ella buscaban producir ADAM a escala industrial.",
+    "characters": [
+      "CH-tenenbaum",
+      "CH-fontaine",
+      "CH-little-sisters"
+    ],
+    "events": [
+      "EV-little-sisters-creacion"
+    ],
+    "interpretationAtDiscovery": "Entiendes de dónde sale la fuente de ADAM: niñas usadas como huéspedes de babosas marinas, algo claramente siniestro.",
+    "relatedDiaries": [
+      "diary-maternal-instinct",
+      "diary-hatred",
+      "diary-functional-children"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Mass_Producing_ADAM"
+    ]
+  },
+  {
+    "id": "diary-arcadia-closed",
+    "summary": "Langford cuenta que Arcadia se ha cerrado a quien no pague entrada. Le irrita que Ryan le encargara un bosque en el fondo del mar y ahora convierta un paseo por él en un lujo. Ryan justificó el cobro con preguntas retóricas sobre el derecho de un agricultor o un alfarero a vender su producto. Langford empezó a discutir y se calló al recordar quién le pagaba.",
+    "context": "Grabado por Langford, la botánica de Arcadia, tras la decisión de Ryan de privatizar el acceso al parque.",
+    "characters": [
+      "CH-langford",
+      "CH-ryan"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Ves que Ryan aplica su filosofía de mercado incluso a la naturaleza, y que su empleada discrepa pero se calla.",
+    "relatedDiaries": [
+      "diary-arcadia-and-oxygen",
+      "diary-the-great-chain"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Arcadia_Closed"
+    ]
+  },
+  {
+    "id": "diary-shouldn-t-have-come",
+    "summary": "Mariska Lutz relata que, al llegar a Arcadia, su hija Masha se puso a gritar asustada creyendo que los árboles eran monstruos, pues nunca había visto uno. Mariska primero pensó que sufría un ataque y luego entendió la causa. Lamenta, hablando con su marido Sammy, haber traído a la familia a Rapture.",
+    "context": "Grabado por Mariska Lutz al visitar Arcadia con su familia; la niña, criada en el fondo del mar, no conocía los árboles.",
+    "characters": [
+      "CH-mariska-lutz",
+      "CH-masha"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te hace sentir la tristeza de una familia que se arrepiente de haber venido, y qué extraña es la vida de los niños en Rapture.",
+    "relatedDiaries": [],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Shouldn't_Have_Come"
+    ]
+  },
+  {
+    "id": "diary-the-saturnine",
+    "summary": "Langford describe con desprecio a los Saturnine, un grupo de gente de Arcadia que se disfraza de hojas, bebe sangre humana y canta invocaciones al fuego y la niebla, creyéndose tocados por dioses antiguos. Para ella son un montón de viejos juerguistas que brindan con plásmidos y lo llaman ambrosía.",
+    "context": "Grabado por Langford sobre una secta que había surgido en Arcadia, probablemente por el consumo de plásmidos.",
+    "characters": [
+      "CH-langford"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Entiendes que en Arcadia hay un culto de splicers que se cree divino por usar plásmidos.",
+    "relatedDiaries": [
+      "diary-what-won-t-they-steal"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/The_Saturnine_(Audio_Diary)"
+    ]
+  },
+  {
+    "id": "diary-the-market-is-patient",
+    "summary": "Ryan admite que hay mucha presión para regular el negocio de los plásmidos, con efectos secundarios como ceguera, locura y muerte. Pero sostiene que su ideología debe ponerse a prueba y que el mercado no reacciona como un bebé que llora ante el primer malestar. Concluye que hay que ser pacientes, como lo es el mercado.",
+    "context": "Grabado por Ryan cuando los plásmidos ya causaban daños y se pedía regularlos.",
+    "characters": [
+      "CH-ryan"
+    ],
+    "events": [
+      "EV-plasmidos-mercado"
+    ],
+    "interpretationAtDiscovery": "Ves que Ryan prefiere que las consecuencias dañinas de los plásmidos sigan su curso antes que regular algo.",
+    "relatedDiaries": [
+      "diary-offer-a-better-product",
+      "diary-the-great-chain"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/The_Market_is_Patient"
+    ]
+  },
+  {
+    "id": "diary-offer-a-better-product",
+    "summary": "Ryan responde a un tal Gregory que se queja de las prácticas de Fontaine. Se niega a castigar a ciudadanos que muestran iniciativa y rechaza que se le hable de fallos del mercado. Si Gregory no está conforme con lo que hace Fontaine, que haga un producto mejor.",
+    "context": "Grabado por Ryan en respuesta a un competidor de Fontaine que pedía su intervención.",
+    "characters": [
+      "CH-ryan",
+      "CH-fontaine"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Entiendes que Ryan protegía el negocio de Fontaine por principios de libre mercado, sin ver el riesgo.",
+    "relatedDiaries": [
+      "diary-the-market-is-patient"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Offer_a_Better_Product"
+    ]
+  },
+  {
+    "id": "diary-early-tests-promising",
+    "summary": "Langford, apurada por una orden de bloqueo (lockdown), dice que las primeras pruebas del Vector Lázaro van bien y que si las rosas florecen sabrá que el proyecto funciona. Alguien le grita que se dé prisa. Antes de irse, insiste en que alguien debe volver a revisar las muestras, porque son muy importantes.",
+    "context": "Grabado por Langford durante un bloqueo de seguridad del laboratorio de Arcadia, mientras su investigación estaba en curso.",
+    "characters": [
+      "CH-langford"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te indica que la investigación de Langford está pendiente de un resultado con las rosas, y que debes buscar muestras.",
+    "relatedDiaries": [
+      "diary-the-lazarus-vector",
+      "diary-lazarus-vector-formula"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Early_Tests_Promising"
+    ]
+  },
+  {
+    "id": "diary-heroes-and-criminals",
+    "summary": "Diane McClintock cuenta que tras salir de la consulta del doctor Steinman no reconoce Rapture. Oyó que están deteniendo gente en Apollo Square, y le preguntó a Ryan cómo podía hacerlo con inocentes. Ryan respondió que quien no haya elegido defender Rapture se ha puesto del lado de Atlas, de modo que no hay inocentes: sólo héroes y criminales.",
+    "context": "Grabado por Diane tras ser operada por Steinman, ya en plena guerra civil.",
+    "characters": [
+      "CH-diane",
+      "CH-ryan",
+      "CH-atlas",
+      "CH-steinman"
+    ],
+    "events": [
+      "EV-guerra-civil",
+      "EV-represion-ryan"
+    ],
+    "interpretationAtDiscovery": "Muestra el lado autoritario de Ryan y lo polarizada que está Rapture.",
+    "relatedDiaries": [
+      "diary-stood-up-again"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Heroes_and_Criminals"
+    ]
+  },
+  {
+    "id": "diary-what-won-t-they-steal",
+    "summary": "Langford se queja de que los Saturnine le roban de todo: papel, tinteros, hamamelis, solución de clorofila e incluso sus números de National Geographic. Supone que los usan para decorar sus altares y los llama paganos y enfermos.",
+    "context": "Grabado por Langford sobre robos del culto en su laboratorio de Arcadia.",
+    "characters": [
+      "CH-langford"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te dice que los Saturnine rondan su laboratorio y que algunos objetos útiles pueden estar en sus manos.",
+    "relatedDiaries": [
+      "diary-the-saturnine"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/What_Won't_They_Steal"
+    ]
+  },
+  {
+    "id": "diary-teaching-an-old-hound",
+    "summary": "Langford ironiza: pasó años desarrollando defoliantes para el Pacífico y ahora, en el fondo del Atlántico, debe hacer lo contrario con el ADAM. Describe el ADAM como una mezcla de ginebra casera, bomba atómica y serpiente del Edén. Decide probar qué puede hacer con él.",
+    "context": "Grabado por Langford al empezar a experimentar con ADAM para la vegetación.",
+    "characters": [
+      "CH-langford"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Entiendes que Langford usa ADAM para sus experimentos con plantas, y lo ve como algo peligroso.",
+    "relatedDiaries": [
+      "diary-the-lazarus-vector"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Teaching_an_Old_Hound"
+    ]
+  },
+  {
+    "id": "diary-the-lazarus-vector",
+    "summary": "Langford, que ha destruido árboles durante veinticinco años, celebra que ha logrado revivir uno. Lo llama su Frankenárbol y bautiza el hallazgo como el Vector Lázaro. Espera que también reviva su carrera.",
+    "context": "Grabado por Langford al lograr su primer éxito con el Vector Lázaro.",
+    "characters": [
+      "CH-langford"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Entiendes que Langford es una botánica brillante y que el Vector Lázaro es un descubrimiento clave.",
+    "relatedDiaries": [
+      "diary-lazarus-vector-formula",
+      "diary-early-tests-promising"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/The_Lazarus_Vector"
+    ]
+  },
+  {
+    "id": "diary-lazarus-vector-formula",
+    "summary": "Langford, harta de que sólo la rodeen splicers, dice que ha descifrado el Vector con un 99% de certeza. Sólo necesita un capullo de rosa gala para confirmarlo. Enumera la fórmula: agua destilada, algo de clorofila y enzimas extraídas de abeja melífera, saliva de abeja.",
+    "context": "Grabado por Langford cuando ya estaba aislada entre splicers de Arcadia.",
+    "characters": [
+      "CH-langford"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te da la receta que necesitas: agua, clorofila y enzima de abeja, además de una rosa.",
+    "relatedDiaries": [
+      "diary-the-lazarus-vector",
+      "diary-bee-enzyme"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Lazarus_Vector_Formula"
+    ]
+  },
+  {
+    "id": "diary-arcadia-and-oxygen",
+    "summary": "Langford, científica pero también interesada en el dinero, razona que Rapture paga por oxígeno mientras los árboles lo producen gratis. Propone vender el exceso al resto de la ciudad, rebajando a la competencia. Cree que a Ryan le gustará, pues la gente de Fontaine ya entra en el negocio del oxígeno.",
+    "context": "Grabado por Langford cuando Ryan le prometió un porcentaje de las ganancias de Arcadia.",
+    "characters": [
+      "CH-langford",
+      "CH-ryan",
+      "CH-fontaine"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te muestra que Arcadia es esencial para el aire de la ciudad y que Fontaine ya compite en todo.",
+    "relatedDiaries": [
+      "diary-arcadia-closed"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Arcadia_and_Oxygen"
+    ]
+  },
+  {
+    "id": "diary-maternal-instinct",
+    "summary": "Tenenbaum reflexiona sobre qué hace a alguien como ella: analiza genes todo el día y nunca ve el plano del pecado. No encontró torturadores en el campo de prisioneros, sino almas afines. Los niños que ha brutalizado han despertado en ella un instinto maternal que en ella resulta una abominación.",
+    "context": "Grabado por Tenenbaum, que vivió un campo nazi y ahora trabaja con las Little Sisters.",
+    "characters": [
+      "CH-tenenbaum",
+      "CH-little-sisters"
+    ],
+    "events": [
+      "EV-little-sisters-creacion"
+    ],
+    "interpretationAtDiscovery": "Entiendes que Tenenbaum sufre remordimientos por lo que hace a las niñas.",
+    "relatedDiaries": [
+      "diary-hatred",
+      "diary-functional-children"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Maternal_Instinct"
+    ]
+  },
+  {
+    "id": "diary-the-great-chain",
+    "summary": "Ryan declara que no cree en ningún dios, pero sí en algo más poderoso que cada individuo: la Gran Cadena de la industria que nos une. La cadena empuja a la sociedad en la dirección correcta sólo cuando cada uno lucha por su interés. Es demasiado poderosa para que la guíe un gobierno, y quien diga lo contrario te roba o te amenaza.",
+    "context": "Grabado por Ryan, resume su filosofía económica fundamental.",
+    "characters": [
+      "CH-ryan"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te da una idea de la ideología de Ryan, que justifica la sociedad de Rapture.",
+    "relatedDiaries": [
+      "diary-pulling-together",
+      "diary-the-market-is-patient"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/The_Great_Chain_(Audio_Diary)"
+    ]
+  },
+  {
+    "id": "diary-bee-enzyme",
+    "summary": "Tasha Denu le dice a Julie que deje de merodear entre sus colmenas, que es un negocio y amenaza con cobrarle o con usar su escopeta. Sobre la pregunta de Langford, admite recordar algo vago de la escuela de apicultura sobre la enzima.",
+    "context": "Grabado por Denu, apicultora de Silverwing Apiary, dirigido a Langford.",
+    "characters": [
+      "CH-tashu-denu",
+      "CH-langford"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te orienta hacia la enzima de las abejas del Mercado de Granjeros, necesaria para Langford.",
+    "relatedDiaries": [
+      "diary-lazarus-vector-formula"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Bee_Enzyme"
+    ]
+  },
+  {
+    "id": "diary-pulling-together",
+    "summary": "Ryan habla de los niños con agujas largas y de sus padres monstruosos. Dice que todos han puesto la mano en la Gran Cadena, él y Fontaine incluidos, y que las niñas son una abominación, pero no creada sólo por él: sus manitos también estaban en la cadena.",
+    "context": "Grabado por Ryan sobre las Little Sisters y los Big Daddies.",
+    "characters": [
+      "CH-ryan",
+      "CH-fontaine",
+      "CH-little-sisters",
+      "CH-big-daddies"
+    ],
+    "events": [
+      "EV-big-daddies"
+    ],
+    "interpretationAtDiscovery": "Ves a Ryan justificándose por la existencia de las Little Sisters.",
+    "relatedDiaries": [
+      "diary-first-encounter",
+      "diary-the-great-chain"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Pulling_Together"
+    ]
+  },
+  {
+    "id": "diary-hatred",
+    "summary": "Una niña se sienta en el regazo de Tenenbaum; ella la empuja y grita, y ve el ADAM verde en su boca. Siente un odio intenso, pero de pronto comprende que no odia a la niña sino a otra cosa.",
+    "context": "Grabado por Tenenbaum durante sus trabajos con las Little Sisters.",
+    "characters": [
+      "CH-tenenbaum",
+      "CH-little-sisters"
+    ],
+    "events": [
+      "EV-little-sisters-creacion"
+    ],
+    "interpretationAtDiscovery": "Percibes la culpa y los conflictos morales de Tenenbaum.",
+    "relatedDiaries": [
+      "diary-maternal-instinct",
+      "diary-functional-children"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Hatred"
+    ]
+  },
+  {
+    "id": "diary-desperate-times",
+    "summary": "Ryan dice estar conmocionado por la propuesta de Suchong de modificar los plásmidos para hacer a los usuarios vulnerables a la sugestión mental. Reconoce que permitiría controlar a los ciudadanos, lo que contradice el libre albedrío. Pero en tiempos de guerra con Atlas, concluye que hay que tomar medidas desesperadas.",
+    "context": "Grabado por Ryan durante la guerra civil, respondiendo a Suchong.",
+    "characters": [
+      "CH-ryan",
+      "CH-suchong",
+      "CH-atlas"
+    ],
+    "events": [
+      "EV-guerra-civil"
+    ],
+    "interpretationAtDiscovery": "Entiendes que Ryan estuvo dispuesto a controlar mentes y que Suchong hizo esa propuesta.",
+    "relatedDiaries": [
+      "diary-the-great-chain"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Desperate_Times"
+    ]
+  },
+  {
+    "id": "diary-water-in-wine",
+    "summary": "Pierre Gobbi se queja de que en diez años en Rapture ha aceptado un nivel de vida bajo, pero un hombre debe tener normas. El dueño de Worley Winery ahora añade agua al vino y, preguntado, responde que es agua destilada y que podría ser peor, agua del mar.",
+    "context": "Grabado por Gobbi, de carácter quejica, sobre la bodega del Mercado de Granjeros.",
+    "characters": [
+      "CH-pierre-gobbi"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Es una nota de humor sobre la decadencia de la vida cotidiana; muestra la escasez.",
+    "relatedDiaries": [],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Water_in_Wine"
+    ]
+  },
+  {
+    "id": "diary-functional-children",
+    "summary": "Tenenbaum explica que las niñas deben seguir funcionales para producir ADAM; esperaba dejarlas en estado vegetativo pero no. Incluso con babosas en el vientre siguen jugando, cantando, mirándola y sonriendo, lo que le incomoda.",
+    "context": "Grabado por Tenenbaum en las primeras fases del programa de las Little Sisters.",
+    "characters": [
+      "CH-tenenbaum",
+      "CH-little-sisters"
+    ],
+    "events": [
+      "EV-little-sisters-creacion"
+    ],
+    "interpretationAtDiscovery": "Entiendes por qué las Little Sisters siguen comportándose como niñas, y la frialdad de Tenenbaum.",
+    "relatedDiaries": [
+      "diary-hatred",
+      "diary-maternal-instinct"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Functional_Children"
+    ]
+  },
+  {
+    "id": "diary-adam-explained",
+    "summary": "Tenenbaum describe el ADAM como un cáncer benigno que destruye células nativas y las sustituye por versiones madre inestables. Esa inestabilidad da sus propiedades, pero también el daño estético y mental, y se necesita cada vez más para contenerlo. Médicamente es catastrófico, pero Fontaine ve una oportunidad de negocio.",
+    "context": "Grabado por Tenenbaum, explicando los efectos del ADAM a quien desarrollaba el negocio.",
+    "characters": [
+      "CH-tenenbaum",
+      "CH-fontaine"
+    ],
+    "events": [
+      "EV-plasmidos-mercado"
+    ],
+    "interpretationAtDiscovery": "Comprendes por qué los splicers están deformados y desquiciados y la dependencia que genera el ADAM.",
+    "relatedDiaries": [
+      "diary-mass-producing-adam"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/ADAM_Explained"
+    ]
+  },
+  {
+    "id": "diary-first-encounter",
+    "summary": "Ryan cuenta su primer encuentro con una pareja: un Bouncer en un traje de buzo apestoso y una Little Sister con bata rosa sucia y palidez verdosa, que parecía estar en otro mundo. Entiende la necesidad de tales criaturas, pero desearía que fueran más presentables.",
+    "context": "Grabado por Ryan tras su primer encuentro con un Big Daddy y una Little Sister.",
+    "characters": [
+      "CH-ryan",
+      "CH-big-daddies",
+      "CH-little-sisters"
+    ],
+    "events": [
+      "EV-big-daddies"
+    ],
+    "interpretationAtDiscovery": "Te presenta la pareja Big Daddy y Little Sister con la mirada de su creador.",
+    "relatedDiaries": [
+      "diary-pulling-together"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/First_Encounter"
+    ]
+  },
+  {
+    "id": "diary-stood-up-again",
+    "summary": "Diane McClintock está harta de que la planten, por segunda vez esta semana. Su rostro cambió desde que Steinman la operó tras la explosión. Piensa en quién la odiaría tanto, y su rabia se dirige a los bandidos y terroristas encerrados en Apollo Square. Quisiera enfrentarlos, y quizá se sentiría mejor.",
+    "context": "Grabado por Diane, desfigurada por la explosión del Año Nuevo de 1958.",
+    "characters": [
+      "CH-diane",
+      "CH-steinman"
+    ],
+    "events": [
+      "EV-nochevieja-1958"
+    ],
+    "interpretationAtDiscovery": "Ves a una mujer desfigurada que culpa a los rebeldes, y sientes su resentimiento.",
+    "relatedDiaries": [
+      "diary-heroes-and-criminals"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Stood_Up_Again"
+    ]
+  },
+  {
+    "id": "diary-the-doubters",
+    "summary": "Cohen dice que Rapture se va al infierno por culpa de los Doubters, que actúan en las sombras: en el Lyceum, en SoHo y aquí. Pero Ryan lo entiende. Reconoce que hay sangre y desapariciones, y esas niñas, pero los Doubters creen que se puede pintar sin ensuciarse.",
+    "context": "Grabado por Cohen, el artista de Fort Frolic, afín a Ryan.",
+    "characters": [
+      "CH-cohen",
+      "CH-ryan"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Muestra el delirio paranoico de Cohen y su cercanía a Ryan.",
+    "relatedDiaries": [
+      "diary-requiem-for-andrew-ryan"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/The_Doubters"
+    ]
+  },
+  {
+    "id": "diary-the-iceman-cometh",
+    "summary": "Finnegan se dirige a Cohen desde la cámara frigorífica donde éste lo encerró. Dice que los demás encerrados se asustaron, pero él esperó y, al empezar a morir, buscó recursos y preparó un cóctel de splicer. Concluye que si no se sale del frío hay que endurecer el corazón con hielo: el hombre del hielo ha llegado.",
+    "context": "Grabado por Finnegan, una de las víctimas encerradas por Cohen en la cámara de carne.",
+    "characters": [
+      "CH-finnegan",
+      "CH-cohen"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te avisa de que Finnegan sobrevivió y es ahora un splicer peligroso.",
+    "relatedDiaries": [
+      "diary-it-s-all-grift"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/The_Iceman_Cometh"
+    ]
+  },
+  {
+    "id": "diary-musical-insult",
+    "summary": "Cohen escribe a un crítico reprochándole que dedique espacio a la última obra de Anna Culpepper. Para Cohen, ella es derivativa o aburrida, obvia o peligrosa, un gremlin musical.",
+    "context": "Grabado por Cohen sobre su rivalidad con Culpepper.",
+    "characters": [
+      "CH-cohen",
+      "CH-culpepper"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Muestra la rivalidad artística y el ego de Cohen.",
+    "relatedDiaries": [
+      "diary-ryan-s-stableboy",
+      "diary-artist-s-feud"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Musical_Insult"
+    ]
+  },
+  {
+    "id": "diary-artist-s-feud",
+    "summary": "Sullivan, jefe de seguridad, se asombra de la frialdad de los artistas. Culpepper y Cohen están enfrentados y Cohen quiere que su personal de seguridad tome partido. Lo llaman al despacho de Ryan para hablar del tema, y Sullivan los llama locos.",
+    "context": "Grabado por Sullivan, jefe de seguridad, sobre el conflicto entre Cohen y Culpepper.",
+    "characters": [
+      "CH-sullivan",
+      "CH-culpepper",
+      "CH-cohen",
+      "CH-ryan"
+    ],
+    "events": [
+      "EV-culpepper"
+    ],
+    "interpretationAtDiscovery": "Entiendes que la rivalidad artística llegó a la seguridad de Ryan.",
+    "relatedDiaries": [
+      "diary-bump-culpepper",
+      "diary-musical-insult"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Artist's_Feud"
+    ]
+  },
+  {
+    "id": "diary-fancy-cigarettes",
+    "summary": "Albert Milonakis cuenta que una vendedora le ofreció cigarrillos elegantes del Oxford Club y los rechazó. Es fumador de Nico Time y lo seguirá siendo, porque saben bien y no cuestan mucho, aunque estén hechos de conchas y huevas de pescado.",
+    "context": "Grabado por Milonakis, un ciudadano común de Fort Frolic.",
+    "characters": [
+      "CH-milonakis"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Es un detalle de la vida cotidiana de Rapture.",
+    "relatedDiaries": [],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Fancy_Cigarettes"
+    ]
+  },
+  {
+    "id": "diary-the-wild-bunny",
+    "summary": "Cohen recita o compone un poema desesperado: quiere quitarse las orejas pero no puede, salta sin despegarse del suelo y es su maldición. Se repite con creciente desesperación.",
+    "context": "Grabado por Cohen, una pieza suya que refleja su locura.",
+    "characters": [
+      "CH-cohen"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te hace sentir la locura de Cohen y su obsesión.",
+    "relatedDiaries": [
+      "diary-requiem-for-andrew-ryan"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/The_Wild_Bunny"
+    ]
+  },
+  {
+    "id": "diary-come-to-the-record-store",
+    "summary": "Silas Cobb se burla de Cohen, que los ha encerrado. Antes lo admiraba, pero sólo porque le pagaba el alquiler. Invita a Cohen a ir a la tienda de discos para mostrarle lo que piensa de su música.",
+    "context": "Grabado por Cobb, antiguo seguidor de Cohen, encerrado en Fort Frolic.",
+    "characters": [
+      "CH-cobb",
+      "CH-cohen"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te dice que Cobb está en la tienda de discos y se ha vuelto contra Cohen.",
+    "relatedDiaries": [
+      "diary-it-s-all-grift"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Come_to_the_Record_Store"
+    ]
+  },
+  {
+    "id": "diary-ryan-s-stableboy",
+    "summary": "Culpepper sostiene que Cohen no es músico, sino el mozo de cuadra de Ryan. Dice que las políticas corruptas de Ryan ensucian y Cohen las limpia con melodías en lugar de pala, pero no puede quitar el olor.",
+    "context": "Grabado por Culpepper, rival crítica de Cohen.",
+    "characters": [
+      "CH-culpepper",
+      "CH-cohen",
+      "CH-ryan"
+    ],
+    "events": [
+      "EV-culpepper"
+    ],
+    "interpretationAtDiscovery": "Ves que Culpepper critica a Ryan, lo que explica la tensión con Cohen.",
+    "relatedDiaries": [
+      "diary-bump-culpepper",
+      "diary-musical-insult"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Ryan's_Stableboy"
+    ]
+  },
+  {
+    "id": "diary-bump-culpepper",
+    "summary": "Sullivan recibe la orden de eliminar a Anna Culpepper. No es una gangster ni operadora política, sólo una cantante que escribió canciones que molestaron a Ryan.",
+    "context": "Grabado por Sullivan, al recibir la orden contra Culpepper.",
+    "characters": [
+      "CH-sullivan",
+      "CH-culpepper",
+      "CH-ryan"
+    ],
+    "events": [
+      "EV-culpepper"
+    ],
+    "interpretationAtDiscovery": "Muestra hasta dónde llega el poder de Ryan contra quienes lo critican.",
+    "relatedDiaries": [
+      "diary-artist-s-feud",
+      "diary-ryan-s-stableboy"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Bump_Culpepper?"
+    ]
+  },
+  {
+    "id": "diary-fontaine-s-army",
+    "summary": "McDonagh relata que Fontaine sabía que los hombres de Ryan iban a llegar. Splicers salieron por todas partes lanzando fuego y hielo, como demonios. Concluye que Fontaine no construía un negocio, sino un ejército.",
+    "context": "Grabado por McDonagh tras la operación contra Fontaine.",
+    "characters": [
+      "CH-mcdonagh",
+      "CH-fontaine"
+    ],
+    "events": [
+      "EV-fontaine-redada"
+    ],
+    "interpretationAtDiscovery": "Entiendes que Fontaine tenía un ejército de splicers y era más peligroso de lo que parecía.",
+    "relatedDiaries": [
+      "diary-guns-blazing",
+      "diary-ryan-takes-f-futuristics"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Fontaine's_Army"
+    ]
+  },
+  {
+    "id": "diary-guns-blazing",
+    "summary": "McDonagh cuenta que la gente no quería ver a las autoridades cerrando tiendas y matando propietarios, ni siquiera con Fontaine. Fontaine decidió morir luchando. McDonagh propone encontrar el testamento de Fontaine para que sus bienes vayan a quien correspondía, no a los bolsillos de los que lo mataron.",
+    "context": "Grabado por McDonagh tras la muerte aparente de Fontaine.",
+    "characters": [
+      "CH-mcdonagh",
+      "CH-fontaine"
+    ],
+    "events": [
+      "EV-fontaine-redada"
+    ],
+    "interpretationAtDiscovery": "Ves que en la caída de Fontaine hubo oportunismo entre los vencedores.",
+    "relatedDiaries": [
+      "diary-fontaine-s-army",
+      "diary-ryan-takes-f-futuristics"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Guns_Blazing"
+    ]
+  },
+  {
+    "id": "diary-pregnancy",
+    "summary": "Jasmine Jolene recuerda que Tenenbaum le prometió que no sería un embarazo real, que sólo le sacarían el óvulo. Necesitaba el dinero, pero teme que Ryan lo descubra y se enfade.",
+    "context": "Grabado por Jasmine, amante de Ryan, tras vender su embrión.",
+    "characters": [
+      "CH-jasmine",
+      "CH-tenenbaum",
+      "CH-ryan"
+    ],
+    "events": [
+      "EV-jasmine-embarazo"
+    ],
+    "interpretationAtDiscovery": "Entiendes que Jasmine hizo algo a espaldas de Ryan y teme las consecuencias.",
+    "relatedDiaries": [],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Pregnancy"
+    ]
+  },
+  {
+    "id": "diary-it-s-all-grift",
+    "summary": "Hector Rodriguez declara que el arte, la música y la poesía son un timo. Para él, Cohen tiene a Ryan en un puño porque le dice lo que quiere oír, como con Rise, Rapture, Rise. Se va y reta a Cohen a retenerlo.",
+    "context": "Grabado por Rodriguez, antiguo admirador de Cohen, desencantado.",
+    "characters": [
+      "CH-rodriguez",
+      "CH-cohen",
+      "CH-ryan"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Ves el desencanto de seguidores de Cohen.",
+    "relatedDiaries": [
+      "diary-come-to-the-record-store"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/It's_All_Grift"
+    ]
+  },
+  {
+    "id": "diary-requiem-for-andrew-ryan",
+    "summary": "Cohen dice que pudo triunfar en Broadway y Hollywood, pero siguió a Ryan a Rapture. Cuando Ryan necesitó su brillo, lo iluminó, pero ahora se pudre esperando un público que no llega. Anuncia que escribe un réquiem para Ryan.",
+    "context": "Grabado por Cohen, resentido con Ryan.",
+    "characters": [
+      "CH-cohen",
+      "CH-ryan"
+    ],
+    "events": [],
+    "interpretationAtDiscovery": "Te hace ver a Cohen como un artista amargado con ambiguas intenciones hacia Ryan.",
+    "relatedDiaries": [
+      "diary-the-doubters"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Requiem_for_Andrew_Ryan"
+    ]
+  },
+  {
+    "id": "diary-ryan-takes-f-futuristics",
+    "summary": "McDonagh cuenta que Ryan ha nacionalizado Fontaine Futuristics y es dueño de todo, diciendo que es por el bien de la ciudad y que luego la dividirá. McDonagh ha dimitido del Consejo y presentado una protesta, aunque sabe que es inútil. Prevé guerra a menos que alguien frene a Ryan rápido.",
+    "context": "Grabado por McDonagh tras la apropiación de Fontaine Futuristics por Ryan.",
+    "characters": [
+      "CH-mcdonagh",
+      "CH-ryan",
+      "CH-fontaine"
+    ],
+    "events": [
+      "EV-ryan-confisca-ff"
+    ],
+    "interpretationAtDiscovery": "Entiendes que Ryan tomó el control de las empresas de Fontaine y que McDonagh se enfrenta a él.",
+    "relatedDiaries": [
+      "diary-guns-blazing",
+      "diary-fontaine-s-army"
+    ],
+    "verification": "verified",
+    "sources": [
+      "https://bioshock.fandom.com/wiki/Ryan_Takes_F_Futuristics"
+    ]
+  }
+]

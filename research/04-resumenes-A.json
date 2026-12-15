@@ -1,0 +1,817 @@
+[
+ {
+  "id": "diary-new-year-s-eve-alone",
+  "summary": "Diane brinda sola en una fiesta de Nochevieja mientras su pareja, Andrew Ryan, está retenido trabajando en Hephaestus. Se burla de sí misma por haberse enamorado de él. En plena grabación estallan explosiones y gritos, y unos splicers corean consignas a favor de Atlas y en contra de Ryan. Diane queda herida y desconcertada, y la grabación se corta ahí.",
+  "context": "Grabado por Diane McClintock la noche del ataque de Nochevieja en el restaurante Kashmir; la grabación captura el momento mismo del atentado.",
+  "characters": [
+   "CH-diane",
+   "CH-ryan",
+   "CH-atlas"
+  ],
+  "events": [
+   "EV-nochevieja-1958"
+  ],
+  "interpretationAtDiscovery": "El jugador oye cómo una fiesta se convierte en masacre y deduce que hay un enemigo de Ryan llamado Atlas, con seguidores violentos. Entiende que Rapture ya vivió una gran explosión de violencia.",
+  "relatedDiaries": [
+   "diary-released-today"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/New_Year%27s_Eve_Alone"
+  ]
+ },
+ {
+  "id": "diary-hole-in-bathroom-wall",
+  "summary": "Steve Barker, dueño de un teatro de variedades, le reclama a una empleada llamada Brenda que lleve semanas con un agujero enorme en la pared del baño. El olor ahuyenta al público de clase trabajadora de Port Neptune que viene a divertirse. Le exige arreglarlo cuanto antes para no arruinar la reputación del local.",
+  "context": "Grabado por Steve Barker, que dirige el Footlight Theater, como un reproche cotidiano a una empleada; no se indica fecha.",
+  "characters": [
+   "CH-steve-barker"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "Un detalle cotidiano y humorístico: muestra que en Rapture había gente corriente con problemas mundanos y que el lugar ya sufría desperfectos y filtraciones.",
+  "relatedDiaries": [],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Hole_in_the_Bathroom_Wall"
+  ]
+ },
+ {
+  "id": "diary-released-today",
+  "summary": "Diane cuenta que el doctor Steinman le dará el alta hoy. Ryan no la ha visitado ni una vez desde el ataque de Año Nuevo, mientras Steinman la ha tratado con mucha atención. El cirujano le promete que, una vez desaparezcan las cicatrices, la dejará más bella que nadie. Ella lo encuentra dulce, aunque nota su excesivo interés por su caso.",
+  "context": "Grabado por Diane McClintock durante su convalecencia en el Pabellón Médico, tras el ataque de Nochevieja.",
+  "characters": [
+   "CH-diane",
+   "CH-steinman",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-nochevieja-1958"
+  ],
+  "interpretationAtDiscovery": "Se entiende que Diane quedó marcada por el atentado, que Ryan la abandonó y que Steinman tiene un interés sospechoso en 'embellecerla'.",
+  "relatedDiaries": [
+   "diary-new-year-s-eve-alone"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Released_Today"
+  ]
+ },
+ {
+  "id": "diary-adam-s-changes",
+  "summary": "Steinman reflexiona sobre su carrera: antes de conocer a Ryan y al ADAM se sentía apenas un cirujano que cortaba verrugas y retocaba narices. Sostiene que el ADAM ofrece por fin la capacidad de cambiar de verdad el cuerpo, y que Ryan lo libera de la ética que lo frenaba. Defiende que cambiar el aspecto, el sexo o la raza es una decisión puramente individual.",
+  "context": "Grabado por el cirujano plástico J.S. Steinman en el Pabellón Médico, como parte de sus reflexiones profesionales; sin fecha precisa.",
+  "characters": [
+   "CH-steinman",
+   "CH-ryan"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador percibe que el ADAM cambió la medicina de Rapture y que Steinman rechaza cualquier límite moral, lo que anticipa un perfil inquietante.",
+  "relatedDiaries": [
+   "diary-higher-standards",
+   "diary-limits-of-imagination"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/ADAM%27s_Changes"
+  ]
+ },
+ {
+  "id": "diary-higher-standards",
+  "summary": "Steinman explica que el ADAM crea nuevos problemas al profesional: al mejorar las herramientas, también suben las exigencias. Antes se conformaba con quitar una verruga o volver presentable a una persona deformada. Ahora, con el ADAM, la carne es como arcilla y no encuentra excusa para dejar de esculpir hasta que el trabajo esté terminado, lo que insinúa una obsesión creciente.",
+  "context": "Grabado por J.S. Steinman en el Pabellón Médico, en una etapa temprana de su deriva hacia la obsesión perfeccionista.",
+  "characters": [
+   "CH-steinman"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "Se percibe el inicio de una obsesión: el cirujano no sabe dónde parar, y el ADAM alimenta esa ambición.",
+  "relatedDiaries": [
+   "diary-adam-s-changes",
+   "diary-limits-of-imagination"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Higher_Standards_(Audio_Diary)"
+  ]
+ },
+ {
+  "id": "diary-parasite-expectations",
+  "summary": "Ryan compara a quienes esperan que el médico los cure gratis o que el granjero los alimente por caridad con un pervertido que acecha víctimas en la calle. Para él, el 'parásito' exige a los demás lo que no ha ganado. Es una defensa ideológica de la propiedad y de su rechazo a toda caridad forzada.",
+  "context": "Mensaje de Andrew Ryan, fundador de Rapture, expresando su filosofía sobre los llamados parásitos; sin fecha concreta.",
+  "characters": [
+   "CH-ryan"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "Presenta la ideología extrema de Ryan y su desprecio por la superficie y la asistencia ajena; el jugador entiende por qué fundó la ciudad.",
+  "relatedDiaries": [
+   "diary-vandalism",
+   "diary-death-penalty-in-rapture"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Parasite_Expectations"
+  ]
+ },
+ {
+  "id": "diary-love-for-science",
+  "summary": "Tenenbaum recuerda que a los dieciséis años, en un campo de prisioneros alemán, descubrió su amor por la ciencia. Un médico alemán hacía experimentos y cometía errores; ella se los señalaba, lo que lo enfurecía, pero también lo desconcertaba. Su réplica es que, si se hacen esas cosas, al menos hay que hacerlas bien. Muestra su frialdad científica y un pasado traumático.",
+  "context": "Grabado por Brigid Tenenbaum en su etapa de científica en Rapture, evocando su juventud en un campo de concentración de la Segunda Guerra Mundial.",
+  "characters": [
+   "CH-tenenbaum"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "Se descubre que la doctora tiene un pasado terrible y una moral ambigua; el jugador la percibe como brillante y perturbadora.",
+  "relatedDiaries": [
+   "diary-useless-experiments"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Love_For_Science"
+  ]
+ },
+ {
+  "id": "diary-vandalism",
+  "summary": "Ryan se queja de que algunos ciudadanos han descubierto cómo piratear las máquinas expendedoras. Recuerda a todos que la libre empresa es la base de Rapture. Concluye con una advertencia: los parásitos serán castigados.",
+  "context": "Mensaje de Andrew Ryan sobre el pirateo de máquinas expendedoras, dirigido a la población; sin fecha precisa.",
+  "characters": [
+   "CH-ryan"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "Enseña que Ryan vigila y castiga cualquier infracción, aun pequeña, y que el hackeo existe como práctica entre los ciudadanos.",
+  "relatedDiaries": [
+   "diary-parasite-expectations"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Vandalism"
+  ]
+ },
+ {
+  "id": "diary-limits-of-imagination",
+  "summary": "Steinman se admira a sí mismo como obra de arte: gracias al ADAM y a su bisturí se ha transformado. Pero se pregunta si hay algo mejor aún. Concluye con una duda inquietante: tal vez ya no sea su habilidad la que falla, sino su imaginación.",
+  "context": "Grabado por J.S. Steinman en el Pabellón Médico, en un momento de narcisismo y obsesión creciente.",
+  "characters": [
+   "CH-steinman"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "Resulta evidente que Steinman está perdiendo el control y que su vanidad lo lleva a buscar siempre más.",
+  "relatedDiaries": [
+   "diary-higher-standards",
+   "diary-surgery-s-picasso"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Limits_of_Imagination"
+  ]
+ },
+ {
+  "id": "diary-surgery-s-picasso",
+  "summary": "Steinman compara su trabajo con el de Picasso, que cuando se aburrió de pintar personas las representó como cubos y formas abstractas. Admite que él lleva toda su carrera haciendo las mismas formas: narices respingonas, barbillas hendidas y pechos amplios. Se pregunta si podría hacer con el cuchillo lo que aquel pintor hizo con el pincel.",
+  "context": "Grabado por J.S. Steinman en el Pabellón Médico; marca su paso de la estética clásica a la experimentación radical.",
+  "characters": [
+   "CH-steinman"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "Se aprecia que la belleza estándar ya le parece aburrida, lo que prepara al jugador para los cuerpos mutilados que se verá en la zona.",
+  "relatedDiaries": [
+   "diary-symmetry",
+   "diary-limits-of-imagination"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Surgery%27s_Picasso"
+  ]
+ },
+ {
+  "id": "diary-freezing-pipes",
+  "summary": "McDonagh le advierte a Steinman que el agua del océano está helada: si las tuberías no se calientan, se congelan y revientan, y Rapture empieza a filtrar. Ironiza sobre el tono aristocrático del médico y deja claro que le es indiferente lo que haga con su tiempo. Amenaza con decirle a Ryan que, si la ciudad se inunda, la culpa será de Steinman.",
+  "context": "Grabado por el contratista Bill McDonagh como reproche a Steinman por descuidar el mantenimiento del Pabellón Médico.",
+  "characters": [
+   "CH-mcdonagh",
+   "CH-steinman",
+   "CH-ryan"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "Revela que la ciudad es frágil y que McDonagh se preocupa por su mantenimiento, mientras los ricos lo ignoran.",
+  "relatedDiaries": [
+   "diary-eden-leaking"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Freezing_Pipes"
+  ]
+ },
+ {
+  "id": "diary-enrage-trial",
+  "summary": "Suchong registra un ensayo clínico para Fontaine Futuristics, el lote 44, con un sujeto llamado Roland Wallace. Lo bautiza 'Enrage' por su efecto. En cuanto el sujeto empieza a gritar, el doctor pide a una enfermera que lo sujete, y la grabación termina con su descontrol.",
+  "context": "Grabado por el doctor Yi Suchong durante un ensayo clínico para Fontaine Futuristics.",
+  "characters": [
+   "CH-suchong",
+   "CH-fontaine"
+  ],
+  "events": [
+   "EV-plasmidos-mercado"
+  ],
+  "interpretationAtDiscovery": "Muestra que los plásmidos se probaban en personas sin demasiados escrúpulos y que Suchong es frío y metódico.",
+  "relatedDiaries": [
+   "diary-testing-telekinesis",
+   "diary-plasmids-are-the-paint"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Enrage_Trial"
+  ]
+ },
+ {
+  "id": "diary-useless-experiments",
+  "summary": "Tenenbaum relata que en el campo de prisioneros la pusieron a trabajar en experimentos genéticos con otros presos. La llamaban 'Das Wunderkind'. Mientras los alemanes se centraban en rasgos como el color de ojos o la forma de la frente, ella quería saber por qué uno nace fuerte y otro débil, uno listo y otro torpe. Se lamenta de que tanta muerte no sirviera para nada útil.",
+  "context": "Grabado por Brigid Tenenbaum recordando su pasado en un campo de concentración.",
+  "characters": [
+   "CH-tenenbaum"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador comprende de dónde viene su interés por la genética y que ya traía un historial oscuro antes de Rapture.",
+  "relatedDiaries": [
+   "diary-love-for-science"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Useless_Experiments"
+  ]
+ },
+ {
+  "id": "diary-plasmids-are-the-paint",
+  "summary": "Suchong habla con condescendencia de Tenenbaum: le da pena que su imaginación sea tan pequeña, siempre ocupada en optimizar sus tanques de ADAM. Él quiere crear algo nuevo. Para Suchong el ADAM es el lienzo y los plásmidos son la pintura.",
+  "context": "Grabado por Yi Suchong en su laboratorio, sobre su rivalidad profesional con Tenenbaum.",
+  "characters": [
+   "CH-suchong",
+   "CH-tenenbaum"
+  ],
+  "events": [
+   "EV-plasmidos-mercado"
+  ],
+  "interpretationAtDiscovery": "Muestra la división de trabajo y la rivalidad entre ambos científicos: ella produce, él inventa.",
+  "relatedDiaries": [
+   "diary-enrage-trial",
+   "diary-testing-telekinesis"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Plasmids_Are_The_Paint"
+  ]
+ },
+ {
+  "id": "diary-testing-telekinesis",
+  "summary": "Suchong anota los avances del plásmido de telequinesis para Fontaine Futuristics: levantar y desplazar objetos a distancia no presenta problema. Aún no puede detener una bala en vuelo, aunque sí atrapar y lanzar objetos rápidos. Concluye que el obstáculo no es el plásmido sino el tiempo de reacción, y que se le acaba de ocurrir una idea para otro plásmido.",
+  "context": "Grabado por Yi Suchong como informe de un ensayo clínico (lote 23) para Fontaine Futuristics.",
+  "characters": [
+   "CH-suchong",
+   "CH-fontaine"
+  ],
+  "events": [
+   "EV-plasmidos-mercado"
+  ],
+  "interpretationAtDiscovery": "El jugador reconoce el poder que ya usa (telequinesis) y ve que Suchong lo desarrolla como un producto comercial.",
+  "relatedDiaries": [
+   "diary-enrage-trial",
+   "diary-plasmids-are-the-paint"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Testing_Telekinesis"
+  ]
+ },
+ {
+  "id": "diary-symmetry",
+  "summary": "Steinman cuenta que almorzó con la diosa Afrodita. Ella le dice que viene a liberarlo de la tiranía de lo común y a mostrarle otro tipo de belleza. Le habla de la simetría y le dice que hay que hacer algo al respecto. El relato mezcla fantasía con delirio.",
+  "context": "Grabado por J.S. Steinman en su deriva hacia la locura; sin fecha precisa.",
+  "characters": [
+   "CH-steinman"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El tono delirante confirma al jugador que Steinman ya no razona con claridad y que se cree guiado por una musa.",
+  "relatedDiaries": [
+   "diary-aphrodite-walking",
+   "diary-surgery-s-picasso"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Symmetry"
+  ]
+ },
+ {
+  "id": "diary-aphrodite-walking",
+  "summary": "Steinman cree que Afrodita camina por los pasillos, brillante como un bisturí. Le grita que tiene lo que busca y que solo debe abrir los ojos. Al verla, ella lo despedaza en mil piezas bellas. Es un delirio que mezcla belleza y violencia.",
+  "context": "Grabado por J.S. Steinman en pleno colapso mental, ya claramente alucinando.",
+  "characters": [
+   "CH-steinman"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "Se entiende que sufre alucinaciones violentas; el jugador sospecha que el cirujano es peligroso.",
+  "relatedDiaries": [
+   "diary-symmetry"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Aphrodite_Walking"
+  ]
+ },
+ {
+  "id": "diary-not-what-she-wanted",
+  "summary": "Steinman termina una operación de nariz y, tras terminarla, empieza a notar que el rostro de la paciente le parece demasiado caído y pide el bisturí. La enfermera protesta porque la mujer no iba a hacerse un estiramiento facial. Él sigue cortando mientras silba, y ella pide desesperada que llamen al jefe de cirugía.",
+  "context": "Registro de una operación de Steinman en el quirófano del Pabellón Médico; muestra el momento en que cruza la línea.",
+  "characters": [
+   "CH-steinman"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador ve a un cirujano que mutila pacientes sin su consentimiento y entiende por qué el pabellón es un lugar de horror.",
+  "relatedDiaries": [
+   "diary-symmetry",
+   "diary-aphrodite-walking"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Not_What_She_Wanted"
+  ]
+ },
+ {
+  "id": "diary-gatherer-vulnerability",
+  "summary": "Steinman comenta que las Little Sisters son fábricas de ADAM casi indestructibles que regeneran su carne con versiones de células madre. Pero su relación con la babosa implantada es simbiótica: si se extrae la babosa, la niña muere. Cita a Tenenbaum, que lo describe como retirar a un paciente terminal de un soporte vital.",
+  "context": "Grabado en el Pabellón Médico por un doctor que repite lo que le explicó Tenenbaum sobre las Little Sisters.",
+  "characters": [
+   "CH-steinman",
+   "CH-tenenbaum",
+   "CH-little-sisters"
+  ],
+  "events": [
+   "EV-little-sisters-creacion"
+  ],
+  "interpretationAtDiscovery": "El jugador entiende por primera vez que recolectar el ADAM de una Little Sister implica matarla, lo que plantea un dilema moral.",
+  "relatedDiaries": [
+   "diary-adam-discovery"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Gatherer%27s_Vulnerability"
+  ]
+ },
+ {
+  "id": "diary-bathysphere-keys",
+  "summary": "Sullivan anuncia que todos los batiscafos quedan bloqueados hasta nuevo aviso. Ryan ordenó instalar un dispositivo genético para que solo él y su círculo íntimo puedan usarlos. Sus hombres le advierten que las llaves son poco fiables: cualquier pariente cercano genéticamente podrá usarlas.",
+  "context": "Grabado por Sullivan, jefe de seguridad de Ryan, tras la orden de restringir los batiscafos.",
+  "characters": [
+   "CH-sullivan",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-prohibicion-superficie"
+  ],
+  "interpretationAtDiscovery": "Se entiende que Ryan controla los accesos y se aísla; también anticipa que el sistema tiene una debilidad por herencia genética.",
+  "relatedDiaries": [
+   "diary-death-penalty-in-rapture"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Bathysphere_Keys"
+  ]
+ },
+ {
+  "id": "diary-fontaine-must-go",
+  "summary": "Ryan reconoce que mientras él compraba edificios y futuros de pescado, Fontaine acaparaba el mercado de genotipos y secuencias de nucleótidos. Siente que Rapture cambia ante sus ojos y que la Gran Cadena se aleja de su control. Decide que ha llegado el momento de tirar de ella.",
+  "context": "Grabado por Andrew Ryan al percatarse del poder creciente de Frank Fontaine.",
+  "characters": [
+   "CH-ryan",
+   "CH-fontaine"
+  ],
+  "events": [
+   "EV-fontaine-base-pobres"
+  ],
+  "interpretationAtDiscovery": "Muestra que Ryan ve en Fontaine una amenaza real a su modelo económico y que ya planea actuar contra él.",
+  "relatedDiaries": [
+   "diary-watch-fontaine"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Fontaine_Must_Go"
+  ]
+ },
+ {
+  "id": "diary-finding-the-sea-slug",
+  "summary": "Tenenbaum cuenta que vio a un contrabandista jugar a atrapar cosas en los muelles, pese a tener las manos lisiadas desde la guerra. Había sido mordido por una babosa marina al descargar una barcaza y a la mañana siguiente pudo mover los dedos por primera vez en años. Le preguntó si aún conservaba la babosa, y por suerte la tenía.",
+  "context": "Grabado por Brigid Tenenbaum, cuando descubre la babosa marina entre los contrabandistas de Port Neptune.",
+  "characters": [
+   "CH-tenenbaum"
+  ],
+  "events": [
+   "EV-tenenbaum-babosa"
+  ],
+  "interpretationAtDiscovery": "El jugador conoce el origen del ADAM: una babosa marina con propiedades curativas.",
+  "relatedDiaries": [
+   "diary-adam-discovery"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Finding_The_Sea_Slug"
+  ]
+ },
+ {
+  "id": "diary-masha-come-home",
+  "summary": "Mariska le deja una nota a su hija Masha: no saben qué ha sido de ella y los hombres de Ryan se la llevaron diciendo que hacía falta para salvar Rapture. Mira a las Little Sisters salir de los conductos y piensa que quizá su hija aparezca algún día. Le indica dónde encontrar a la familia, en la habitación 7 del Fighting McDonagh's, con su código.",
+  "context": "Dejado por Mariska Lutz junto a un conducto de las Little Sisters, esperando que su hija lo encuentre.",
+  "characters": [
+   "CH-mariska-lutz",
+   "CH-masha",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-masha-reclutada"
+  ],
+  "interpretationAtDiscovery": "El jugador percibe el drama familiar: Masha fue una niña real convertida en Little Sister.",
+  "relatedDiaries": [
+   "diary-saw-masha-today"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Masha_Come_Home"
+  ]
+ },
+ {
+  "id": "diary-picked-up-timmy-h",
+  "summary": "Sullivan cuenta que han capturado a Timmy H. pasada la medianoche. La situación se define: o Ryan derriba a Fontaine, o Fontaine derriba a Ryan. Van a 'entrevistarlo' bajo Fontaine Fisheries y, para quien quiera presenciarlo, da el código de acceso.",
+  "context": "Grabado por Sullivan, que dirige la investigación contra el contrabando, tras detener a un subordinado de Fontaine.",
+  "characters": [
+   "CH-sullivan",
+   "CH-timmy-h",
+   "CH-fontaine",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-sullivan-investiga"
+  ],
+  "interpretationAtDiscovery": "Se entiende que el choque entre Ryan y Fontaine está llegando al punto crítico y que hay interrogatorios violentos.",
+  "relatedDiaries": [
+   "diary-timmy-h-interrogation"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Picked_Up_Timmy_H."
+  ]
+ },
+ {
+  "id": "diary-watch-fontaine",
+  "summary": "Ryan señala que Fontaine merece vigilancia: antes era solo un delincuente que merecía ser condenado, pero siempre aparece donde no hay pruebas. Lo considera el tipo más peligroso de maleante: el que tiene visión.",
+  "context": "Grabado por Andrew Ryan al seguir los movimientos de Frank Fontaine.",
+  "characters": [
+   "CH-ryan",
+   "CH-fontaine"
+  ],
+  "events": [
+   "EV-fontaine-contrabando"
+  ],
+  "interpretationAtDiscovery": "El jugador comprende que Fontaine es un rival serio de Ryan, astuto y difícil de atrapar.",
+  "relatedDiaries": [
+   "diary-fontaine-must-go"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Watch_Fontaine"
+  ]
+ },
+ {
+  "id": "diary-have-my-badge",
+  "summary": "Sullivan, escandalizado, reacciona a que se ahorque a los contrabandistas. Aclara que él solo hace cumplir la ley y que no vino a Rapture a colgar a quienes mueven contrabando. Si Ryan y su círculo quieren esa ley, que se queden con su placa.",
+  "context": "Grabado por Sullivan, jefe de seguridad, tras enterarse de la pena de muerte para contrabandistas.",
+  "characters": [
+   "CH-sullivan",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-prohibicion-superficie"
+  ],
+  "interpretationAtDiscovery": "Se aprecia que ni los propios hombres de Ryan están de acuerdo con la dureza de sus leyes.",
+  "relatedDiaries": [
+   "diary-death-penalty-in-rapture"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Have_My_Badge"
+  ]
+ },
+ {
+  "id": "diary-adam-discovery",
+  "summary": "Tenenbaum cuenta que la babosa marina une todas las ideas que viene acumulando desde la guerra: no solo cura células dañadas sino que las resucita. Imagina poder doblar la doble hélice y cambiar a las personas a voluntad. Pero necesita dinero y algo más para llevarlo adelante.",
+  "context": "Grabado por Brigid Tenenbaum cuando entiende el potencial del ADAM y busca financiamiento.",
+  "characters": [
+   "CH-tenenbaum"
+  ],
+  "events": [
+   "EV-tenenbaum-babosa",
+   "EV-fontaine-recluta-cientificos"
+  ],
+  "interpretationAtDiscovery": "El jugador capta el momento fundacional del ADAM como promesa científica y entiende que buscaba un patrocinador.",
+  "relatedDiaries": [
+   "diary-finding-the-sea-slug"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Adam_Discovery"
+  ]
+ },
+ {
+  "id": "diary-eden-leaking",
+  "summary": "McDonagh se queja de que el sistema de riego de Arcadia filtra agua de mar. Recuerda que le advirtió a Ryan al construir Rapture que o la hacían como una bañera o se convertiría en una cloaca. Ryan respondió que no iban a construir una bañera sino un Edén.",
+  "context": "Grabado por Bill McDonagh, ingeniero de la ciudad, sobre los problemas estructurales.",
+  "characters": [
+   "CH-mcdonagh",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-rapture-fundacion"
+  ],
+  "interpretationAtDiscovery": "El jugador entiende que Rapture tiene fallas de diseño por los ideales de Ryan.",
+  "relatedDiaries": [
+   "diary-freezing-pipes",
+   "diary-meeting-ryan"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Eden_Leaking"
+  ]
+ },
+ {
+  "id": "diary-fontaine-s-smugglers",
+  "summary": "Tenenbaum cuenta que los laboratorios respetables la rechazaron y recurrió a los contrabandistas de Fontaine en Port Neptune para obtener suministros. Los describe como sucios, pero eficaces y sin preguntas; todos temen a Fontaine. Le recuerda a los alemanes por su eficiencia y cree que pronto mandará en la zona.",
+  "context": "Grabado por Brigid Tenenbaum, cuando busca recursos fuera del circuito oficial.",
+  "characters": [
+   "CH-tenenbaum",
+   "CH-fontaine"
+  ],
+  "events": [
+   "EV-fontaine-contrabando",
+   "EV-fontaine-recluta-cientificos"
+  ],
+  "interpretationAtDiscovery": "Muestra que Fontaine controla el contrabando y que Tenenbaum lo aprovecha.",
+  "relatedDiaries": [
+   "diary-finding-the-sea-slug",
+   "diary-kraut-scientist"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Fontaine%27s_Smugglers"
+  ]
+ },
+ {
+  "id": "diary-death-penalty-in-rapture",
+  "summary": "Ryan comenta que la pena de muerte en Rapture ha causado alarma en el Consejo y se habla de disturbios. Insiste en que es hora de liderar y actuar contra los contrabandistas. Argumenta que el contacto con la superficie expone la ciudad a los parásitos de los que huyeron, y que unos cuantos cuellos estirados son un precio pequeño.",
+  "context": "Grabado por Andrew Ryan al instaurar la pena capital contra el contrabando.",
+  "characters": [
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-prohibicion-superficie"
+  ],
+  "interpretationAtDiscovery": "Se muestra la dureza de Ryan y su convicción de que Rapture debe permanecer aislada.",
+  "relatedDiaries": [
+   "diary-have-my-badge"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Death_Penalty_in_Rapture"
+  ]
+ },
+ {
+  "id": "diary-meeting-ryan",
+  "summary": "McDonagh cuenta cómo conoció a Ryan al instalar la fontanería de su lujoso apartamento. Discutieron por las llaves de latón en lugar de estaño, y McDonagh se ofreció a pagar la diferencia porque nadie vacía agua de retretes construidos por él. Al día siguiente supo que era el nuevo contratista general de Ryan.",
+  "context": "Grabado por Bill McDonagh recordando cuando entró a trabajar para Ryan.",
+  "characters": [
+   "CH-mcdonagh",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-mcdonagh-conoce-ryan"
+  ],
+  "interpretationAtDiscovery": "El jugador conoce a un obrero orgulloso de su oficio y cómo se vinculó con Ryan.",
+  "relatedDiaries": [
+   "diary-eden-leaking"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Meeting_Ryan"
+  ]
+ },
+ {
+  "id": "diary-smuggling-ring",
+  "summary": "Sullivan dice que se acerca al desmantelamiento de la red de contrabando, aunque no se siente orgulloso: en Rapture hay poetas, artistas y tenistas, no mercenarios. Pero el líder, Fontaine, sabe moverse en el hampa: mantiene las manos limpias, aunque no tanto como para que las personas adecuadas no sepan que es peligroso.",
+  "context": "Grabado por Sullivan durante la investigación del contrabando.",
+  "characters": [
+   "CH-sullivan",
+   "CH-fontaine"
+  ],
+  "events": [
+   "EV-sullivan-investiga",
+   "EV-fontaine-contrabando"
+  ],
+  "interpretationAtDiscovery": "Se percibe que Fontaine es un jugador hábil y que Sullivan lo respeta y lo teme.",
+  "relatedDiaries": [
+   "diary-picked-up-timmy-h"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Smuggling_Ring"
+  ]
+ },
+ {
+  "id": "diary-rapture-changing",
+  "summary": "McDonagh opina que Rapture cambia y que Ryan no ve el peligro. Considera a Fontaine un ladrón, pero con el ADAM tiene el poder. Reinvierte las ganancias en mejores plásmidos y en los hogares para pobres, que en realidad funcionan como centros de reclutamiento. Teme que pronto tenga un ejército de splicers.",
+  "context": "Grabado por Bill McDonagh, preocupado por el avance de Fontaine.",
+  "characters": [
+   "CH-mcdonagh",
+   "CH-fontaine",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-fontaine-base-pobres",
+   "EV-plasmidos-mercado"
+  ],
+  "interpretationAtDiscovery": "El jugador comprende cómo el ADAM sostuvo el poder de Fontaine y anticipó a los splicers.",
+  "relatedDiaries": [
+   "diary-meeting-with-fontaine"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Rapture_Changing"
+  ]
+ },
+ {
+  "id": "diary-working-late-again",
+  "summary": "Ryan avisa a su pareja Diane de que volverá tarde: tiene que atender a un tal Rosenberg, que insiste en hablar de Fontaine y del ADAM. Intenta construir un mercado financiero serio y le irrita esa insistencia. Promete pasar una hora fingiendo interés y volver cuanto antes.",
+  "context": "Grabado por Andrew Ryan como mensaje personal para Diane; sin fecha precisa.",
+  "characters": [
+   "CH-ryan",
+   "CH-diane",
+   "CH-fontaine"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "Muestra el lado personal de Ryan y su desinterés por el ADAM, minusvalorando a Fontaine.",
+  "relatedDiaries": [
+   "diary-new-year-s-eve-alone"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Working_Late_Again"
+  ]
+ },
+ {
+  "id": "diary-saw-masha-today",
+  "summary": "Mariska cuenta que ella y su marido Sam vieron a Masha cerca de Fontaine Fisheries. Apenas la reconocieron: estaba extrayendo sangre de un cadáver y luego se fue de la mano de un Big Daddy. Sam insiste en que es ella y Mariska no puede creerlo.",
+  "context": "Grabado por Mariska Lutz tras ver a su hija convertida en Little Sister.",
+  "characters": [
+   "CH-mariska-lutz",
+   "CH-masha",
+   "CH-little-sisters",
+   "CH-big-daddies"
+  ],
+  "events": [
+   "EV-masha-reclutada",
+   "EV-little-sisters-creacion"
+  ],
+  "interpretationAtDiscovery": "El jugador entiende que las Little Sisters eran niñas reales y que sus familias sufren.",
+  "relatedDiaries": [
+   "diary-masha-come-home"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Saw_Masha_Today"
+  ]
+ },
+ {
+  "id": "diary-arresting-fontaine",
+  "summary": "McDonagh advierte a Ryan que Fontaine Futuristics es lo más grande de Rapture. Si detienen a Fontaine por contrabando, hay que dejar claro que no tocarán sus negocios. Argumenta que el Consejo se sostiene porque la gente confía en ellos, no porque Dios les diera el cargo.",
+  "context": "Grabado por Bill McDonagh, miembro del Consejo, discutiendo con Ryan sobre cómo manejar el arresto.",
+  "characters": [
+   "CH-mcdonagh",
+   "CH-ryan",
+   "CH-fontaine"
+  ],
+  "events": [
+   "EV-sullivan-investiga"
+  ],
+  "interpretationAtDiscovery": "Se aprecia que la sociedad depende de la empresa de Fontaine y que hay preocupación por una crisis.",
+  "relatedDiaries": [
+   "diary-picked-up-timmy-h"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Arresting_Fontaine"
+  ]
+ },
+ {
+  "id": "diary-timmy-h-interrogation",
+  "summary": "Sullivan interroga a Timmy H. en nombre de Ryan: le ofrece libertad si entrega a Fontaine y su red. Si prefiere callar, lo tratarán como una mula. Ordena a Patrick que lo electrocute. Timmy responde desafiante que lo que Ryan pueda hacerle, Fontaine lo hará el doble.",
+  "context": "Grabado por Sullivan durante el interrogatorio bajo Fontaine Fisheries.",
+  "characters": [
+   "CH-sullivan",
+   "CH-timmy-h",
+   "CH-moira-patrick",
+   "CH-fontaine",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-sullivan-investiga"
+  ],
+  "interpretationAtDiscovery": "Se aprecia el uso de tortura y la lealtad de los contrabandistas a Fontaine.",
+  "relatedDiaries": [
+   "diary-picked-up-timmy-h"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Timmy_H._Interrogation"
+  ]
+ },
+ {
+  "id": "diary-putting-the-screws-on",
+  "summary": "Wilkins se queja de que Fontaine los extorsiona: les quita 80 puntos de su parte amenazando con denunciarlos a Ryan. Cuando Sammy G. habló de acudir a la policía, apareció muerto en un saco. Concluye que no tienen opción: quedarse con Fontaine significa la horca, irse es acabar como Sammy; debe haber otra salida.",
+  "context": "Grabado por Peach Wilkins, contrabandista bajo el mando de Fontaine.",
+  "characters": [
+   "CH-peach-wilkins",
+   "CH-fontaine",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-fontaine-contrabando"
+  ],
+  "interpretationAtDiscovery": "El jugador ve que Fontaine domina por miedo y que sus hombres están atrapados.",
+  "relatedDiaries": [
+   "diary-offered-a-deal",
+   "diary-meeting-with-fontaine"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Putting_The_Screws_On"
+  ]
+ },
+ {
+  "id": "diary-meeting-with-fontaine",
+  "summary": "Wilkins cuenta que los trabajadores llegaron a Rapture esperando ser parte de la Gran Cadena de Ryan, pero esta resultó ser una cadena con bola de hierro. Mientras Ryan está en Fort Frolic con modelos, ellos destripan peces. Fontaine promete algo mejor y los cita en su fábrica a las once; Wilkins decide ir con unos compañeros.",
+  "context": "Grabado por Peach Wilkins antes de unirse a Fontaine.",
+  "characters": [
+   "CH-peach-wilkins",
+   "CH-fontaine",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-fontaine-base-pobres"
+  ],
+  "interpretationAtDiscovery": "El jugador capta el resentimiento de los pobres y el atractivo de Fontaine.",
+  "relatedDiaries": [
+   "diary-putting-the-screws-on"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Meeting_with_Fontaine"
+  ]
+ },
+ {
+  "id": "diary-kraut-scientist",
+  "summary": "Fontaine cuenta que pasó la mañana hablando con una científica alemana, a la que describe como dañada, igual que los sobrevivientes de los campos, pero no loca. Cree que le hará ganar tanto dinero que Ryan parecerá un repartidor de periódicos. Solo necesita suministros y alguien que le cuide las espaldas.",
+  "context": "Grabado por Frank Fontaine tras reunirse con Tenenbaum.",
+  "characters": [
+   "CH-fontaine",
+   "CH-tenenbaum",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-fontaine-recluta-cientificos"
+  ],
+  "interpretationAtDiscovery": "Se ve a Fontaine como un empresario sin escrúpulos que ve en la ciencia una mina de oro.",
+  "relatedDiaries": [
+   "diary-adam-discovery",
+   "diary-fontaine-s-smugglers"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Kraut_Scientist"
+  ]
+ },
+ {
+  "id": "diary-offered-a-deal",
+  "summary": "Wilkins cuenta que Sullivan le ofrece una salida a cambio de entregar a Fontaine. Duda: no sabe si Sullivan es hombre de Fontaine, o si todos lo son. Fontaine tiene el ADAM que todos quieren y Ryan solo palabras y un buen traje. Para él es evidente hacia dónde sopla el viento.",
+  "context": "Grabado por Peach Wilkins estando detenido tras la investigación de Sullivan.",
+  "characters": [
+   "CH-peach-wilkins",
+   "CH-sullivan",
+   "CH-fontaine",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-sullivan-investiga"
+  ],
+  "interpretationAtDiscovery": "Muestra el poder de Fontaine sobre la desconfianza de los suyos.",
+  "relatedDiaries": [
+   "diary-putting-the-screws-on"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Offered_A_Deal"
+  ]
+ }
+]

@@ -1,0 +1,892 @@
+[
+ {
+  "id": "diary-scoping-the-gate",
+  "summary": "Kyburz cuenta que pasó la tarde intentando acercarse lo más posible a la puerta de Ryan sin llamar la atención. Descubre que está blindada de forma exhaustiva y que no hay manera de entrar a Control Central de Rapture. Lo único que consiguió fue la mirada hostil de los splicers que sirven a Ryan, y lo reconoce con ironía como el premio por querer burlar al mejor ingeniero eléctrico de su generación.",
+  "context": "Kyburz, ingeniero de Hephaestus, graba su primer intento fallido de llegar hasta Ryan, durante la guerra civil.",
+  "characters": [
+   "CH-kyburz",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador entiende que Ryan se ha atrincherado tras una puerta casi inviolable y que otros ya intentaron llegar hasta él antes que el protagonista.",
+  "relatedDiaries": [
+   "diary-the-dream",
+   "diary-assembling-the-bomb",
+   "diary-device-almost-finished"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Scoping_The_Gate"
+  ]
+ },
+ {
+  "id": "diary-stopping-ryan",
+  "summary": "Bill McDonagh admite que nunca había matado a nadie, y menos a un amigo, pero que las cosas han llegado a ese punto. No sabe si matar a Ryan frenará la guerra, pero está convencido de que no terminará mientras Ryan viva. Dice querer a Ryan, pero querer más a Rapture, así que si debe sacrificar a uno para salvar a la otra, lo hará.",
+  "context": "Bill McDonagh, antiguo leal a Ryan, graba su decisión de atentar contra él en plena guerra civil.",
+  "characters": [
+   "CH-mcdonagh",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador comprueba que incluso gente leal a Ryan está dispuesta a matarlo, lo que muestra lo desesperada que es la situación.",
+  "relatedDiaries": [
+   "diary-fontaine-s-legacy",
+   "diary-genetic-arms-race",
+   "diary-assassin"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Stopping_Ryan"
+  ]
+ },
+ {
+  "id": "diary-going-to-heat-loss",
+  "summary": "Anya Andersdotter relata que pasó tres semanas seduciendo a un hombre al que desprecia para sacarle cómo llegar hasta Ryan. El dato es provocar una sobrecarga simpática en el Núcleo Armónico n.º 3 de Hephaestus. Ella no sabe qué significa eso y bromea con que es diseñadora de zapatos de señora, no ingeniera eléctrica. Decide ir a Heat Loss Monitoring a sonsacar a los mecánicos que sigan vivos.",
+  "context": "Anya Andersdotter, que se infiltra en Hephaestus para llegar a Ryan; la grabación es previa a su captura.",
+  "characters": [
+   "CH-anya",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador ve que alguien más intentó el mismo camino hacia Ryan y que acabó mal: el diario está sobre su cadáver colgado en la sala de trofeos.",
+  "relatedDiaries": [
+   "diary-getting-a-break",
+   "diary-device-almost-finished",
+   "diary-assassin"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Going_to_Heat_Loss"
+  ]
+ },
+ {
+  "id": "diary-a-man-or-a-parasite",
+  "summary": "Ryan plantea una oposición entre dos tipos de persona: el hombre construye, crea e inventa, mientras que el parásito reclama su parte, se preocupa por la opinión de los vecinos y advierte de no pisar los dominios de Dios. Es una declaración de su filosofía en forma de contraste retórico, sin un hecho concreto.",
+  "context": "Andrew Ryan expone su ideario, probablemente como parte de sus discursos o reflexiones privadas; no se indica fecha.",
+  "characters": [
+   "CH-ryan"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador capta la visión del mundo de Ryan y su desprecio por quienes viven del esfuerzo ajeno.",
+  "relatedDiaries": [
+   "diary-impossible-anywhere-else",
+   "diary-great-chain-moves-slowly",
+   "diary-mistakes"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/A_Man_or_a_Parasite"
+  ]
+ },
+ {
+  "id": "diary-fontaine-s-legacy",
+  "summary": "Bill McDonagh comenta que Fontaine apenas se vio afectado por su supuesta muerte, porque en Nochevieja sus seguidores salieron de los barrios pobres y asaltaron las barricadas. Los muertos se pudren en las calles y los ciudadanos corrientes hacen cola para conseguir plásmidos con los que defenderse del populacho.",
+  "context": "Bill McDonagh reflexiona sobre las consecuencias de la Nochevieja y la guerra civil.",
+  "characters": [
+   "CH-mcdonagh",
+   "CH-fontaine",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-nochevieja-1958",
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador entiende que Rapture se hundió en el caos por un estallido social y que los plásmidos se convirtieron en medio de supervivencia.",
+  "relatedDiaries": [
+   "diary-stopping-ryan",
+   "diary-genetic-arms-race",
+   "diary-changing-employers"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Fontaine's_Legacy"
+  ]
+ },
+ {
+  "id": "diary-assassin",
+  "summary": "Anya Andersdotter se pregunta con sarcasmo si es una asesina. Creyó en Rapture y en Ryan, pero cuando llegó la dificultad Ryan dejó de creer en la Gran Cadena y solo creyó en el poder. Su hija, a la que da por perdida, ha acabado convertida en una de esas cosas, una Little Sister. Concluye que solo hay una forma de saber si es asesina: intentarlo.",
+  "context": "Anya Andersdotter graba su motivación para atentar contra Ryan, cuya decisión nace de la pérdida de su hija.",
+  "characters": [
+   "CH-anya",
+   "CH-ryan",
+   "CH-little-sisters"
+  ],
+  "events": [
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador descubre el coste humano de las Little Sisters desde el punto de vista de una madre y por qué quiso matar a Ryan.",
+  "relatedDiaries": [
+   "diary-going-to-heat-loss",
+   "diary-device-almost-finished",
+   "diary-stopping-ryan"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Assassin"
+  ]
+ },
+ {
+  "id": "diary-kyburz-door-code",
+  "summary": "Pablo Navarro cuenta que emborrachó a Kyburz y éste le reveló que la clave de su oficina corresponde a la fecha del Día de Australia. Desde entonces, cada semana roba un par de dólares de la caja sin que el australiano lo note, y deja caer que algún día podría ser más ambicioso. El diario revela así el código de la oficina.",
+  "context": "Pablo Navarro, empleado de Hephaestus, graba cómo roba pequeñas sumas a Kyburz.",
+  "characters": [
+   "CH-navarro",
+   "CH-kyburz"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador recibe una pista práctica para entrar en el despacho de Kyburz y ve la mezquindad cotidiana en Rapture.",
+  "relatedDiaries": [
+   "diary-market-maintenance-code",
+   "diary-assembling-the-bomb",
+   "diary-the-dream"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Kyburz_Door_Code"
+  ]
+ },
+ {
+  "id": "diary-genetic-arms-race",
+  "summary": "Bill McDonagh cuenta que suplicó a Ryan que entregara Fontaine Futuristics a los hombres de Atlas como oferta de paz, pero Ryan no escuchó. En cambio sigue potenciando a su gente con más plásmidos y más potentes. La carrera armamentista de Rapture no es de armas sino de quién se vuelve menos hombre y más monstruo.",
+  "context": "Bill McDonagh, en plena guerra civil, critica la reacción de Ryan.",
+  "characters": [
+   "CH-mcdonagh",
+   "CH-ryan",
+   "CH-atlas"
+  ],
+  "events": [
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador entiende que la guerra empuja a ambos bandos a deformarse con plásmidos, lo que explica a los splicers.",
+  "relatedDiaries": [
+   "diary-stopping-ryan",
+   "diary-fontaine-s-legacy",
+   "diary-mistakes"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Genetic_Arms_Race"
+  ]
+ },
+ {
+  "id": "diary-getting-a-break",
+  "summary": "Pablo Navarro recuerda a una mujer vistosa que entró en su tienda preguntando por cerraduras magnéticas y que, aunque reservada, estaba metida en algo turbio. Él se hizo el distraído pero ella se dio cuenta. Tras enseñarle sus instalaciones, la envió al taller de Kyburz, y concluye que la Gran Cadena todavía te da un respiro de vez en cuando.",
+  "context": "Pablo Navarro habla de una visita previa de Anya Andersdotter.",
+  "characters": [
+   "CH-navarro",
+   "CH-anya",
+   "CH-kyburz"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador enlaza que una mujer buscó cerraduras magnéticas y fue derivada a Kyburz, anticipando el plan contra la puerta de Ryan.",
+  "relatedDiaries": [
+   "diary-going-to-heat-loss",
+   "diary-device-almost-finished",
+   "diary-kyburz-door-code"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Getting_a_Break"
+  ]
+ },
+ {
+  "id": "diary-impossible-anywhere-else",
+  "summary": "Ryan afirma que construir una ciudad en el fondo del mar parece una locura, pero que no había otro lugar donde librarse de los Parásitos. Allí podía levantar una economía que no intentarían controlar y una sociedad que no intentarían destruir. Para él, lo imposible no era construir Rapture en el océano sino hacerlo en cualquier otro sitio.",
+  "context": "Andrew Ryan justifica la fundación de Rapture; sin fecha concreta.",
+  "characters": [
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-rapture-fundacion"
+  ],
+  "interpretationAtDiscovery": "El jugador comprende el ideal fundacional de Rapture y el pensamiento de Ryan, en contraste con el estado ruinoso de la ciudad.",
+  "relatedDiaries": [
+   "diary-a-man-or-a-parasite",
+   "diary-great-chain-moves-slowly",
+   "diary-mistakes"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Impossible_Anywhere_Else"
+  ]
+ },
+ {
+  "id": "diary-running-short-on-r-34s",
+  "summary": "Pablo Navarro se queja de que, sin mantenimiento adecuado, los Big Daddies consumen cables R-34 a un ritmo desmedido. Con los hombres de Atlas atacando sin parar y dos mecánicos muertos esa semana, exige controlar costos y dice que si quisiera tratar con aficionados se habría quedado en tierra firme.",
+  "context": "Pablo Navarro, responsable de mantenimiento en Hephaestus, graba una queja durante la guerra civil.",
+  "characters": [
+   "CH-navarro",
+   "CH-big-daddies",
+   "CH-atlas"
+  ],
+  "events": [
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador ve que los Big Daddies requieren mantenimiento y suministros, y que la guerra afecta al trabajo diario.",
+  "relatedDiaries": [
+   "diary-getting-a-break",
+   "diary-kyburz-door-code",
+   "diary-assembling-the-bomb"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Running_Short_on_R-34s"
+  ]
+ },
+ {
+  "id": "diary-the-dream",
+  "summary": "Kyburz cuenta un sueño extraño en el que un árbol frutal giraba como un trompo y vertía zumo en la garganta de Ryan hasta ahogarlo. Al mirar mejor, el árbol era el núcleo de control que alimenta los cerrojos magnéticos de la puerta de Ryan. La energía viene de los respiraderos volcánicos y no puede cortarse, pero quizá se podría ahogar a Ryan con ella.",
+  "context": "Kyburz graba una intuición surgida en un sueño para su plan contra Ryan.",
+  "characters": [
+   "CH-kyburz",
+   "CH-ryan"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador recibe la pista de que el núcleo de Hephaestus es clave para abrir la puerta de Ryan.",
+  "relatedDiaries": [
+   "diary-scoping-the-gate",
+   "diary-assembling-the-bomb",
+   "diary-device-almost-finished"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/The_Dream"
+  ]
+ },
+ {
+  "id": "diary-assembling-the-bomb",
+  "summary": "Kyburz detalla la bomba que prepara: la carcasa está lista y tiene una carga de nitroglicerina en su oficina como catalizador. Aún necesita cuatro terminales de cable R-34 y media lata de gel iónico. El objetivo es forzar al núcleo a modo compensación y disparar el disyuntor de la puerta de Ryan; reconoce que o funciona o puede volar medio Rapture.",
+  "context": "Kyburz graba el avance de su bomba de pulso electromagnético.",
+  "characters": [
+   "CH-kyburz",
+   "CH-ryan"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador entiende qué ingredientes hacen falta para el artefacto y que Kyburz quiso abrir la puerta de Ryan.",
+  "relatedDiaries": [
+   "diary-the-dream",
+   "diary-device-almost-finished",
+   "diary-scoping-the-gate"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Assembling_the_Bomb"
+  ]
+ },
+ {
+  "id": "diary-market-maintenance-code",
+  "summary": "Pablo Navarro explica que localizó un bloqueo en los tubos y siguió el problema hasta el Mercado de Granjeros, en el otro extremo de Rapture. Lo arregló, cambió juntas y recuerda la clave de acceso por si hace falta volver a hacer mantenimiento.",
+  "context": "Pablo Navarro, mecánico, anota una reparación rutinaria.",
+  "characters": [
+   "CH-navarro"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador obtiene un código de acceso útil y un detalle de cómo se mantiene la ciudad.",
+  "relatedDiaries": [
+   "diary-kyburz-door-code",
+   "diary-running-short-on-r-34s"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Market_Maintenance_Code"
+  ]
+ },
+ {
+  "id": "diary-device-almost-finished",
+  "summary": "Kyburz oye que los splicers de Ryan se llevan a una joven que él cree espía de Ryan, aunque duda. Si se equivoca, una inocente acabará en la galería de trofeos de Ryan; si acierta, sería lo correcto. Concluye que el dispositivo casi está terminado y que no puede ablandarse ahora.",
+  "context": "Kyburz graba la tensión justo antes de completar su bomba.",
+  "characters": [
+   "CH-kyburz",
+   "CH-anya",
+   "CH-ryan"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador ve el coste moral del plan: sospechas, traiciones y víctimas inocentes en el camino hacia Ryan.",
+  "relatedDiaries": [
+   "diary-assembling-the-bomb",
+   "diary-going-to-heat-loss",
+   "diary-getting-a-break"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Device_Almost_Finished"
+  ]
+ },
+ {
+  "id": "diary-great-chain-moves-slowly",
+  "summary": "Ryan admite que hay sangre en las calles y que algunos se han destruido con empalmes imprudentes, pero se niega a dictar leyes. Sostiene que la Gran Cadena se mueve lentamente pero con sabiduría, y que la impaciencia invita al parásito del gobierno grande, que luego nunca deja de alimentarse del cuerpo de la ciudad.",
+  "context": "Andrew Ryan defiende su política de no intervención mientras Rapture se deteriora.",
+  "characters": [
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador ve que Ryan prefiere ver caer su ciudad antes que intervenir, fiel a su ideología.",
+  "relatedDiaries": [
+   "diary-a-man-or-a-parasite",
+   "diary-mistakes",
+   "diary-impossible-anywhere-else"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Great_Chain_Moves_Slowly"
+  ]
+ },
+ {
+  "id": "diary-the-vita-chamber",
+  "summary": "Suchong informa del despliegue inicial de la Vita-Chamber para Ryan Industries. Dice que Sinclair y Alexander intentaron explicarle la ciencia, hablando de reconstrucción por plásmidos y entrelazamiento cuántico, pero que él no los cree. Anota que Ryan sólo permite sintonizarla con su propia frecuencia genética durante las pruebas.",
+  "context": "Yi Suchong anota la primera fase de las pruebas de la Vita-Chamber.",
+  "characters": [
+   "CH-suchong",
+   "CH-ryan"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador aprende que las cámaras de resurrección son una tecnología de Ryan Industries diseñada para su propio ADN.",
+  "relatedDiaries": [
+   "diary-baby-status",
+   "diary-mind-control-test",
+   "diary-protection-bond"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/The_Vita_Chamber"
+  ]
+ },
+ {
+  "id": "diary-baby-status",
+  "summary": "Suchong informa de una fase avanzada de un proyecto para Fontaine Futuristics. El bebé tiene un año, pesa 58 libras y su musculatura equivale a la de un joven de 19 años. Califica los resultados de decepcionantes aunque dentro de lo esperado.",
+  "context": "Yi Suchong anota el avance del proyecto Jack, encargado por Fontaine Futuristics.",
+  "characters": [
+   "CH-suchong",
+   "CH-jack"
+  ],
+  "events": [
+   "EV-jack-creacion"
+  ],
+  "interpretationAtDiscovery": "El jugador ve a un niño sometido a un experimento de crecimiento acelerado, sin saber aún quién es.",
+  "relatedDiaries": [
+   "diary-mind-control-test",
+   "diary-fontaine-s-human-jukebox",
+   "diary-mind-control-antidote"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Baby_Status"
+  ]
+ },
+ {
+  "id": "diary-mind-control-test",
+  "summary": "Suchong pide a un niño que rompa el cuello de su perrito, al principio sin éxito. Cuando añade la frase 'Would you kindly', el niño obedece a pesar de sus súplicas. Suchong lo felicita sin más. Es una prueba de control mental por sugestión.",
+  "context": "Yi Suchong registra una prueba de control mental con un niño.",
+  "characters": [
+   "CH-suchong",
+   "CH-jack"
+  ],
+  "events": [
+   "EV-jack-creacion"
+  ],
+  "interpretationAtDiscovery": "El jugador queda impactado por la crueldad del experimento y por la frase usada, sin entender aún su alcance.",
+  "relatedDiaries": [
+   "diary-baby-status",
+   "diary-fontaine-s-human-jukebox",
+   "diary-mind-control-antidote"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Mind_Control_Test"
+  ]
+ },
+ {
+  "id": "diary-mozart-of-genetics",
+  "summary": "El autor describe a una joven muy rara que Fontaine ha descubierto: habla poco, tiene acento marcado, aspecto descuidado. Aun así reconoce que Tenenbaum es una joya sin pulir: sin formación ni experiencia, delante de una secuencia genética es como Mozart al clavicémbalo.",
+  "context": "Un autor que graba su impresión de Tenenbaum; firma Suchong.",
+  "characters": [
+   "CH-tenenbaum",
+   "CH-fontaine",
+   "CH-suchong"
+  ],
+  "events": [
+   "EV-fontaine-recluta-cientificos"
+  ],
+  "interpretationAtDiscovery": "El jugador conoce el talento de Tenenbaum y el papel de Fontaine como reclutador.",
+  "relatedDiaries": [
+   "diary-why-just-girls",
+   "diary-fontaine-s-breakup",
+   "diary-fontaine-s-human-jukebox"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Mozart_of_Genetics"
+  ]
+ },
+ {
+  "id": "diary-fontaine-s-human-jukebox",
+  "summary": "El autor, científico, reflexiona que décadas de condicionamiento tradicional fueron inútiles hasta la llegada del ADAM, con el que un niño se vuelve controlable. Fontaine proporciona a Suchong una historia que quiere implantar en la mente del niño, de modo que éste sea un 'tocadiscos' que reproduce lo que Fontaine quiera.",
+  "context": "Yi Suchong, trabajando para Fontaine en la programación de Jack.",
+  "characters": [
+   "CH-suchong",
+   "CH-fontaine",
+   "CH-jack"
+  ],
+  "events": [
+   "EV-jack-creacion"
+  ],
+  "interpretationAtDiscovery": "El jugador entiende que se manipula la mente de un niño con ADAM para implantarle recuerdos.",
+  "relatedDiaries": [
+   "diary-mind-control-test",
+   "diary-baby-status",
+   "diary-mind-control-antidote"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Fontaine's_Human_Jukebox"
+  ]
+ },
+ {
+  "id": "diary-mind-control-antidote",
+  "summary": "El autor describe a Fontaine como una especie de fantasma que usa su mito como poder, aunque en el fondo es un estafador. Teme acabar del lado perdedor del timo, así que encargó el Lote 192, un antídoto contra el plásmido de control mental. Le dijo a Suchong que no lo contara ni a Tenenbaum, y Suchong obedece.",
+  "context": "Yi Suchong anota la petición secreta de Fontaine.",
+  "characters": [
+   "CH-suchong",
+   "CH-fontaine",
+   "CH-tenenbaum"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador ve que Fontaine desconfía de su propio control y se protege.",
+  "relatedDiaries": [
+   "diary-fontaine-s-human-jukebox",
+   "diary-mind-control-test",
+   "diary-baby-status"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Mind_Control_Antidote"
+  ]
+ },
+ {
+  "id": "diary-artist-woman",
+  "summary": "Sullivan, tras acabar con Culpepper, cuenta que la dejó en el baño y vio una manta a medio tejer, negra y roja. Se la llevó para que alguien la terminara, porque no le parecía bien dejarla sola.",
+  "context": "Sullivan, jefe de seguridad de Ryan, graba la muerte de Anna Culpepper.",
+  "characters": [
+   "CH-sullivan",
+   "CH-culpepper"
+  ],
+  "events": [
+   "EV-culpepper"
+  ],
+  "interpretationAtDiscovery": "El jugador ve la frialdad con que Ryan elimina a sus críticos y el gesto extrañamente humano de Sullivan.",
+  "relatedDiaries": [
+   "diary-mistakes",
+   "diary-a-man-or-a-parasite"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Artist_Woman"
+  ]
+ },
+ {
+  "id": "diary-fontaine-s-breakup",
+  "summary": "Un paparazzi comenta que se rompió la relación entre Fontaine y Tenenbaum. No entiende por qué Fontaine perdió el tiempo con esa alemana rara pudiendo tener a quien quisiera. Fontaine cambió el código de la puerta, quizá para evitar que ella vuelva.",
+  "context": "Un paparazzi anónimo, espiando a Fontaine; sin fecha concreta.",
+  "characters": [
+   "CH-paparazzi",
+   "CH-fontaine",
+   "CH-tenenbaum"
+  ],
+  "events": [],
+  "interpretationAtDiscovery": "El jugador ve que Fontaine y Tenenbaum tuvieron una relación y se separaron, y obtiene un código.",
+  "relatedDiaries": [
+   "diary-mozart-of-genetics",
+   "diary-why-just-girls",
+   "diary-sad-saps"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Fontaine's_Breakup"
+  ]
+ },
+ {
+  "id": "diary-sad-saps",
+  "summary": "Fontaine se burla de los recién llegados que creen que serán magnates y olvidan que alguien debe fregar los baños. Les da una cama y sopa y ellos le entregan sus vidas. Se pregunta quién necesita un ejército teniendo el Hogar para Pobres de Fontaine.",
+  "context": "Frank Fontaine reflexiona sobre cómo usa su obra benéfica como cantera.",
+  "characters": [
+   "CH-fontaine"
+  ],
+  "events": [
+   "EV-fontaine-base-pobres"
+  ],
+  "interpretationAtDiscovery": "El jugador ve que la caridad de Fontaine es en realidad un modo de reclutar gente.",
+  "relatedDiaries": [
+   "diary-the-longest-con",
+   "diary-fontaine-s-legacy",
+   "diary-atlas-lives"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Sad_Saps"
+  ]
+ },
+ {
+  "id": "diary-what-s-happening-here",
+  "summary": "Diane McClintock llegó furiosa a Apollo Square, pero se encuentra con hombres armados por todas partes. Ve a una mujer intentar escapar por la valla y a un guardia de Ryan prenderla fuego de un gesto. No entiende qué está pasando allí.",
+  "context": "Diane McClintock, recién llegada a Apollo Square.",
+  "characters": [
+   "CH-diane",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-diane-con-atlas",
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador ve la represión de Ryan por los ojos de una recién llegada que descubre la realidad.",
+  "relatedDiaries": [
+   "diary-atlas-lives",
+   "diary-meeting-atlas",
+   "diary-today-s-raid"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/What's_Happening_Here?"
+  ]
+ },
+ {
+  "id": "diary-atlas-lives",
+  "summary": "Diane sobornó a un guardia para entrar a Apollo Square. Describe un lugar terrible: una mujer muerta en la calle que la gente ignora, y por todas partes pintadas con 'Atlas vive'. No sabe qué significa, pero percibe que es importante para esa gente.",
+  "context": "Diane McClintock, durante su visita a Apollo Square.",
+  "characters": [
+   "CH-diane",
+   "CH-atlas"
+  ],
+  "events": [
+   "EV-atlas-aparece",
+   "EV-diane-con-atlas"
+  ],
+  "interpretationAtDiscovery": "El jugador conoce la importancia simbólica de Atlas entre los pobres antes de entenderla del todo.",
+  "relatedDiaries": [
+   "diary-what-s-happening-here",
+   "diary-meeting-atlas",
+   "diary-today-s-raid"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Atlas_Lives"
+  ]
+ },
+ {
+  "id": "diary-protection-bond",
+  "summary": "Suchong, frustrado, intenta que los Big Daddies se impriman en las Little Sisters sin éxito. Una niña lo llama y él la aparta con brusquedad y la golpea. Un Big Daddy ruge, Suchong grita y la grabación termina con el sonido de un taladro.",
+  "context": "Yi Suchong registra su fracaso en el vínculo de protección; muere después.",
+  "characters": [
+   "CH-suchong",
+   "CH-little-sisters",
+   "CH-big-daddies"
+  ],
+  "events": [
+   "EV-big-daddies",
+   "EV-suchong-muerte"
+  ],
+  "interpretationAtDiscovery": "El jugador presencia el momento en que un Big Daddy mata al científico y entiende el vínculo con las niñas.",
+  "relatedDiaries": [
+   "diary-protecting-little-ones",
+   "diary-protector-smell",
+   "diary-changing-employers"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Protection_Bond"
+  ]
+ },
+ {
+  "id": "diary-meeting-atlas",
+  "summary": "Diane cuenta que la gente de Apollo Square confía en ella, aunque es la amante de Ryan, y que la llevó ante Atlas. Le preguntó si iba a liderar un levantamiento y él respondió que no es un libertador, que los libertadores no existen y que la gente se liberará sola. Añade que creyó que Ryan era un gran hombre y que fue una tonta.",
+  "context": "Diane McClintock, tras unirse al círculo de Atlas.",
+  "characters": [
+   "CH-diane",
+   "CH-atlas",
+   "CH-ryan"
+  ],
+  "events": [
+   "EV-diane-con-atlas",
+   "EV-atlas-aparece"
+  ],
+  "interpretationAtDiscovery": "El jugador ve a Atlas desde su cara pública y noble, y a Diane desencantada de Ryan.",
+  "relatedDiaries": [
+   "diary-atlas-lives",
+   "diary-today-s-raid",
+   "diary-the-longest-con"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Meeting_Atlas"
+  ]
+ },
+ {
+  "id": "diary-today-s-raid",
+  "summary": "Diane relata una incursión fuera del perímetro en la que consiguieron municiones, granadas, una escopeta y ADAM, pero perdieron a tres compañeros. Mataron a un Big Daddy y lo que hicieron a la niña para conseguir ADAM fue terrible, aunque justifica que Ryan empezó. Está impaciente por contárselo a Atlas.",
+  "context": "Diane McClintock, integrada en la resistencia de Atlas.",
+  "characters": [
+   "CH-diane",
+   "CH-atlas",
+   "CH-ryan",
+   "CH-big-daddies",
+   "CH-little-sisters"
+  ],
+  "events": [
+   "EV-diane-con-atlas",
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador ve que los seguidores de Atlas también cometen actos crueles y que Diane está convencida de su causa.",
+  "relatedDiaries": [
+   "diary-meeting-atlas",
+   "diary-the-longest-con",
+   "diary-atlas-lives"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Today's_Raid"
+  ]
+ },
+ {
+  "id": "diary-the-longest-con",
+  "summary": "Fontaine habla de que Atlas es la estafa más larga: Ryan quería a Fontaine muerto y él se lo concedió, y como Atlas consiguió nueva cara y empezar de cero. Cuando va a decir que ahora tomará Rapture, aparece la voz de Diane grabando su diario y él se sorprende, cambia al tono de Atlas y apaga.",
+  "context": "Frank Fontaine, sorprendido por Diane mientras grababa.",
+  "characters": [
+   "CH-fontaine",
+   "CH-atlas",
+   "CH-diane"
+  ],
+  "events": [
+   "EV-1960-revelacion-fontaine",
+   "EV-diane-con-atlas"
+  ],
+  "interpretationAtDiscovery": "El jugador tiene la pista de la doble identidad de Atlas, que está por reinterpretarse.",
+  "relatedDiaries": [
+   "diary-today-s-raid",
+   "diary-sad-saps",
+   "diary-changing-employers"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/The_Longest_Con"
+  ]
+ },
+ {
+  "id": "diary-why-just-girls",
+  "summary": "Tenenbaum se pregunta por qué las receptoras de las babosas de ADAM deben ser niñas, y no encuentra la razón. Fontaine bromea sobre ahorrar un baño en el orfanato. Le asombra cómo el ADAM regenera sus cuerpos, haciéndolas casi invulnerables, y lamenta que no pueda hacerse con un adulto, pues habría mercado para un hombre inmortal.",
+  "context": "Brigid Tenenbaum, científica de ADAM.",
+  "characters": [
+   "CH-tenenbaum",
+   "CH-fontaine",
+   "CH-little-sisters"
+  ],
+  "events": [
+   "EV-little-sisters-creacion"
+  ],
+  "interpretationAtDiscovery": "El jugador aprende cómo se producen las Little Sisters y la frialdad con que la ciencia las trata.",
+  "relatedDiaries": [
+   "diary-mozart-of-genetics",
+   "diary-protecting-little-ones",
+   "diary-fontaine-s-breakup"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Why_Just_Girls?"
+  ]
+ },
+ {
+  "id": "diary-changing-employers",
+  "summary": "Suchong, al saber que Fontaine está muerto, piensa que es bueno para él. Se hará de rogar un poco para que Ryan lo busque, ya que Tenenbaum y Fontaine no están y él es el único que lo sabe todo sobre las Little Sisters.",
+  "context": "Yi Suchong, tras la caída de Fontaine; ya trabaja para Ryan.",
+  "characters": [
+   "CH-suchong",
+   "CH-fontaine",
+   "CH-ryan",
+   "CH-tenenbaum"
+  ],
+  "events": [
+   "EV-suchong-cambia-bando",
+   "EV-fontaine-redada"
+  ],
+  "interpretationAtDiscovery": "El jugador ve a Suchong como oportunista que cambia de patrón sin escrúpulos.",
+  "relatedDiaries": [
+   "diary-protecting-little-ones",
+   "diary-protection-bond",
+   "diary-marketing-gold"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Changing_Employers"
+  ]
+ },
+ {
+  "id": "diary-marketing-gold",
+  "summary": "Ryan admite que Fontaine tuvo visión para el negocio de plásmidos, pero no entendía las ventas: escondía a las niñas. Ha visto el diseño preliminar de los nuevos Jardines del Recolector, donde estarán a la vista, y cree que presentadas así las Little Sisters serán oro de marketing.",
+  "context": "Andrew Ryan, tras tomar el control de los negocios de Fontaine.",
+  "characters": [
+   "CH-ryan",
+   "CH-fontaine",
+   "CH-little-sisters"
+  ],
+  "events": [
+   "EV-ryan-confisca-ff",
+   "EV-little-sisters-creacion"
+  ],
+  "interpretationAtDiscovery": "El jugador ve el cinismo comercial de Ryan al explotar a las niñas.",
+  "relatedDiaries": [
+   "diary-changing-employers",
+   "diary-why-just-girls",
+   "diary-protecting-little-ones"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Marketing_Gold"
+  ]
+ },
+ {
+  "id": "diary-extra-munitions",
+  "summary": "Ryan envió municiones extra, lo que indica que sospecha problemas. El autor las guardó cerca de los laboratorios de protección y puso la clave. No cree que las necesite, porque cuando el Big Daddy esté listo nadie se enfrentará a él.",
+  "context": "Yi Suchong, durante el desarrollo de los Big Daddies.",
+  "characters": [
+   "CH-suchong",
+   "CH-ryan",
+   "CH-big-daddies"
+  ],
+  "events": [
+   "EV-big-daddies"
+  ],
+  "interpretationAtDiscovery": "El jugador obtiene un código y ve la confianza de Suchong en los Big Daddies.",
+  "relatedDiaries": [
+   "diary-protecting-little-ones",
+   "diary-protector-smell",
+   "diary-cheap-son-of-a-bitch"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Extra_Munitions"
+  ]
+ },
+ {
+  "id": "diary-protecting-little-ones",
+  "summary": "Suchong recuerda la guerra de su ciudad, donde sobrevivió gracias al opio. Dice que la guerra de Rapture también es terrible, pero no para él: todos temen y necesitan ADAM, más del que pueden producir las Little Sisters. Sabe reciclar ADAM de cadáveres, pero no puede enviar a las niñas solas a la calle, así que debe pensar en una solución.",
+  "context": "Yi Suchong, durante la guerra civil, planteando el problema que llevará a los Big Daddies.",
+  "characters": [
+   "CH-suchong",
+   "CH-little-sisters"
+  ],
+  "events": [
+   "EV-guerra-civil",
+   "EV-big-daddies",
+   "EV-little-sisters-creacion"
+  ],
+  "interpretationAtDiscovery": "El jugador comprende el motivo de la existencia de los Big Daddies: proteger a las niñas recolectoras.",
+  "relatedDiaries": [
+   "diary-protection-bond",
+   "diary-protector-smell",
+   "diary-extra-munitions"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Protecting_Little_Ones"
+  ]
+ },
+ {
+  "id": "diary-mistakes",
+  "summary": "Ryan se pregunta si pudo cometer errores, pero afirma que quien construye ciudades no puede guiarse por la duda. Reconoce que Rapture se derrumba y duda si está tan convencido que ya no ve la verdad. Sabe que Atlas lo quiere destruir, y concluye que cuestionar es rendirse, así que no cuestionará.",
+  "context": "Andrew Ryan, durante el colapso de Rapture.",
+  "characters": [
+   "CH-ryan",
+   "CH-atlas"
+  ],
+  "events": [
+   "EV-guerra-civil"
+  ],
+  "interpretationAtDiscovery": "El jugador ve a un Ryan atrapado entre la duda y su orgullo.",
+  "relatedDiaries": [
+   "diary-great-chain-moves-slowly",
+   "diary-a-man-or-a-parasite",
+   "diary-impossible-anywhere-else"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Mistakes"
+  ]
+ },
+ {
+  "id": "diary-protector-smell",
+  "summary": "Suchong dice que los Big Daddies huelen muy mal. Podría arreglarse, pero a las Little Sisters parece gustarles el olor. Ahora hay que encontrar reclutas, ya que convertirse en Big Daddy no tiene vuelta atrás. Ryan le dice que no habrá problema y Suchong lo llama buena persona.",
+  "context": "Yi Suchong, durante el desarrollo de los Big Daddies.",
+  "characters": [
+   "CH-suchong",
+   "CH-ryan",
+   "CH-big-daddies",
+   "CH-little-sisters"
+  ],
+  "events": [
+   "EV-big-daddies"
+  ],
+  "interpretationAtDiscovery": "El jugador deduce que se necesitan voluntarios y que cada Big Daddy es un hombre transformado.",
+  "relatedDiaries": [
+   "diary-cheap-son-of-a-bitch",
+   "diary-protecting-little-ones",
+   "diary-extra-munitions"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Protector_Smell"
+  ]
+ },
+ {
+  "id": "diary-cheap-son-of-a-bitch",
+  "summary": "Suchong afirma que Fontaine daba miedo pero Ryan es tacaño. Un traje de protector no se puede reutilizar: se injertan piel y órganos de un hombre al traje y si no, no funciona. Ryan dice que los Big Daddies son demasiado caros y Suchong lo desprecia.",
+  "context": "Yi Suchong, quejándose de Ryan por el coste.",
+  "characters": [
+   "CH-suchong",
+   "CH-ryan",
+   "CH-fontaine",
+   "CH-big-daddies"
+  ],
+  "events": [
+   "EV-big-daddies"
+  ],
+  "interpretationAtDiscovery": "El jugador entiende que cada Big Daddy implica un hombre transformado y su traje.",
+  "relatedDiaries": [
+   "diary-protector-smell",
+   "diary-missing-boots",
+   "diary-extra-munitions"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Cheap_Son_of_a_Bitch"
+  ]
+ },
+ {
+  "id": "diary-missing-boots",
+  "summary": "El autor se queja de que las botas de los Big Daddy debían enviarse al laboratorio y se enviaron a la biblioteca. Pregunta qué clase de idiotas contrata Ryan y dice que eso no pasaba con Fontaine.",
+  "context": "Yi Suchong, quejándose de un envío errado.",
+  "characters": [
+   "CH-suchong",
+   "CH-ryan",
+   "CH-fontaine",
+   "CH-big-daddies"
+  ],
+  "events": [
+   "EV-big-daddies"
+  ],
+  "interpretationAtDiscovery": "El jugador ve los problemas logísticos de la producción de Big Daddies y la rivalidad entre Ryan y Fontaine.",
+  "relatedDiaries": [
+   "diary-cheap-son-of-a-bitch",
+   "diary-protector-smell"
+  ],
+  "verification": "verified",
+  "sources": [
+   "https://bioshock.fandom.com/wiki/Missing_Boots"
+  ]
+ }
+]
