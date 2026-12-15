@@ -1,5 +1,5 @@
 import type {
-  Achievement, AchievementState, Collectible, GameConfig, HistoricalEvent,
+  EditionId, Achievement, AchievementState, Collectible, GameConfig, HistoricalEvent,
   KnowledgeLevel, LogEntry, Objective, RevealLink, Save,
 } from '../domain/types';
 import { KNOWLEDGE_ORDER } from '../domain/types';
@@ -13,6 +13,10 @@ export interface Catalog {
 
 /** Clave canónica de una fuente de progreso: `${kind}:${targetId}`. */
 export const key = (kind: LogEntry['kind'], id: string): string => `${kind}:${id}`;
+
+/** Clave de fuente de un coleccionable: los diarios cuentan al ESCUCHARSE; el resto al obtenerse. */
+export const sourceKeyOf = (c: Pick<Collectible, 'id' | 'category'>): string =>
+  c.category === 'audio-diary' ? key('diary-heard', c.id) : key('collectible', c.id);
 
 export const activeLog = (save: Pick<Save, 'log' | 'cursor'>): readonly LogEntry[] =>
   save.log.slice(0, save.cursor);
@@ -29,13 +33,13 @@ export function deriveDone(save: Pick<Save, 'log' | 'cursor'>): ReadonlySet<stri
 }
 
 /** Fuentes (claves) → revelaciones que aportan. */
-export function buildRevealIndex(cat: Catalog): ReadonlyMap<string, readonly RevealLink[]> {
+export function buildRevealIndex(cat: Catalog, edition?: EditionId): ReadonlyMap<string, readonly RevealLink[]> {
   const idx = new Map<string, readonly RevealLink[]>();
   for (const o of cat.objectives) if (o.reveals.length) idx.set(key('objective', o.id), o.reveals);
   for (const c of cat.collectibles) {
     if (!c.reveals.length) continue;
-    // Los diarios revelan al ESCUCHARSE; el resto al obtenerse.
-    idx.set(c.diary ? key('diary-heard', c.id) : key('collectible', c.id), c.reveals);
+    if (edition && !c.editions.includes(edition)) continue;
+    idx.set(sourceKeyOf(c), c.reveals);
   }
   return idx;
 }
@@ -54,9 +58,9 @@ export interface EventKnowledge {
 const rank = (l: KnowledgeLevel): number => KNOWLEDGE_ORDER.indexOf(l);
 
 export function deriveKnowledge(
-  cat: Catalog, done: ReadonlySet<string>,
+  cat: Catalog, done: ReadonlySet<string>, edition?: EditionId,
 ): ReadonlyMap<string, EventKnowledge> {
-  const index = buildRevealIndex(cat);
+  const index = buildRevealIndex(cat, edition);
   const out = new Map<string, EventKnowledge>();
   const contributing = new Map<string, { level: KnowledgeLevel; sources: string[] }>();
 
@@ -75,9 +79,10 @@ export function deriveKnowledge(
     const c = contributing.get(ev.id);
     if (!c) continue;
     const active = ev.interpretations.filter((i) => i.requiresAny.some((s) => done.has(s)));
-    // La última activa (en orden de definición) es la vigente; la anterior es la que superó.
-    const current = active.at(-1) ?? null;
-    const previous = current?.supersedes ?? (active.length > 1 ? active.at(-2)?.id ?? null : null);
+    // La vigente es la última activa que no ha sido superada por otra activa.
+    const superseded = new Set(active.flatMap((i) => (i.supersedes ? [i.supersedes] : [])));
+    const current = [...active].reverse().find((i) => !superseded.has(i.id)) ?? null;
+    const previous = current?.supersedes && active.some((i) => i.id === current.supersedes) ? current.supersedes : null;
     const complete = ev.requiredSources.length > 0 && ev.requiredSources.every((s) => done.has(s));
     out.set(ev.id, {
       eventId: ev.id,
@@ -96,26 +101,29 @@ export function historicalTimeline(cat: Catalog, k: ReadonlyMap<string, EventKno
   return cat.events.filter((e) => k.has(e.id)).sort((a, b) => a.chronoOrder - b.chronoOrder);
 }
 
-/** Orden en el que el jugador fue descubriendo los eventos (primera aparición en el log). */
+/**
+ * Orden en el que el jugador descubrió los eventos: para cada evento, el `seq` más
+ * antiguo entre sus fuentes que SIGUEN activas (último `set` vigente de cada fuente).
+ */
 export function discoveryOrder(
-  save: Pick<Save, 'log' | 'cursor'>, cat: Catalog,
+  save: Pick<Save, 'log' | 'cursor'>, cat: Catalog, edition?: EditionId,
 ): { eventId: string; sourceKey: string; seq: number }[] {
-  const index = buildRevealIndex(cat);
-  const seen = new Set<string>();
-  const done = new Set<string>();
-  const out: { eventId: string; sourceKey: string; seq: number }[] = [];
+  const done = deriveDone(save);
+  const lastSet = new Map<string, number>();
   for (const e of activeLog(save)) {
     const k = key(e.kind, e.targetId);
-    if (e.op === 'unset') { done.delete(k); continue; }
-    done.add(k);
-    for (const r of index.get(k) ?? []) {
-      if (seen.has(r.eventId)) continue;
-      seen.add(r.eventId);
-      out.push({ eventId: r.eventId, sourceKey: k, seq: e.seq });
-    }
+    if (e.op === 'set') lastSet.set(k, e.seq); else lastSet.delete(k);
   }
-  // Un evento cuya fuente se deshizo ya no cuenta como descubierto.
-  return out.filter((d) => cat.events.some((ev) => ev.id === d.eventId) && deriveKnowledge(cat, done).has(d.eventId));
+  const out: { eventId: string; sourceKey: string; seq: number }[] = [];
+  for (const [eventId, k] of deriveKnowledge(cat, done, edition)) {
+    let best: { sourceKey: string; seq: number } | null = null;
+    for (const src of k.sources) {
+      const seq = lastSet.get(src);
+      if (seq !== undefined && (!best || seq < best.seq)) best = { sourceKey: src, seq };
+    }
+    if (best) out.push({ eventId, ...best });
+  }
+  return out.sort((a, b) => a.seq - b.seq);
 }
 
 export interface AchievementProgress {
@@ -126,6 +134,13 @@ export interface AchievementProgress {
   missingIds: string[];
 }
 
+const hasKey = (done: ReadonlySet<string>, id: string, cat: Catalog): boolean => {
+  const c = cat.collectibles.find((x) => x.id === id);
+  if (c) return done.has(sourceKeyOf(c));
+  return done.has(key('objective', id)) || done.has(key('photo', id));
+};
+
+/** `confirmed` (marcado a mano por el usuario) prevalece sobre `compromised`: el usuario ya lo tiene en Steam. */
 export function deriveAchievement(
   a: Achievement, cat: Catalog, done: ReadonlySet<string>, cfg: GameConfig,
   violations: ReadonlySet<string>,
@@ -142,43 +157,57 @@ export function deriveAchievement(
   for (const r of a.requirements) {
     if (r.type === 'count') {
       const pool = cat.collectibles.filter((c) => c.category === r.collectibleCategory && c.editions.includes(cfg.edition));
-      const have = pool.filter((c) => done.has(c.diary ? key('diary-heard', c.id) : key('collectible', c.id)));
-      target += r.target;
-      current += Math.min(have.length, r.target);
-      for (const c of pool) if (!have.includes(c)) missing.push(c.id);
+      const need = Math.min(r.target, pool.length); // un pool menor que el objetivo no bloquea el logro
+      const have = pool.filter((c) => done.has(sourceKeyOf(c)));
+      target += need;
+      current += Math.min(have.length, need);
+      const haveIds = new Set(have.map((c) => c.id));
+      for (const c of pool) if (!haveIds.has(c.id)) missing.push(c.id);
     } else if (r.type === 'all') {
       target += r.ids.length;
-      for (const id of r.ids) {
-        const ok = done.has(key('collectible', id)) || done.has(key('objective', id)) || done.has(key('photo', id));
-        if (ok) current += 1; else missing.push(id);
-      }
+      for (const id of r.ids) { if (hasKey(done, id, cat)) current += 1; else missing.push(id); }
     } else if (r.type === 'action') {
       target += 1;
-      const ok = done.has(key('objective', r.id)) || done.has(key('photo', r.id));
-      if (ok) current += 1; else missing.push(r.id);
+      if (hasKey(done, r.id, cat)) current += 1; else missing.push(r.id);
     } else {
       target += 1; // manual: requiere confirmación humana
       missing.push(`manual:${a.id}`);
     }
   }
-  const broken = a.restrictions.some((rs) => violations.has(rs.id) || restrictionBrokenByConfig(rs.kind, rs.value, cfg));
+  const status = restrictionStatus(a, cfg, violations);
   let state: AchievementState;
-  if (broken) state = 'compromised';
-  else if (target > 0 && current >= target && a.requirements.every((r) => r.type !== 'manual')) state = 'requirements-met';
+  if (status === 'compromised') state = 'compromised';
+  else if (target > 0 && current >= target && a.requirements.every((r) => r.type !== 'manual')) state = status === 'at-risk' ? 'at-risk' : 'requirements-met';
+  else if (status === 'at-risk') state = 'at-risk';
   else if (current > 0) state = 'in-progress';
   else state = 'locked';
   return { id: a.id, state, current, target, missingIds: missing };
 }
 
-function restrictionBrokenByConfig(kind: string, value: string | undefined, cfg: GameConfig): boolean {
-  if (kind === 'difficulty' && value) return !difficultyAtLeast(cfg.difficulty, value);
-  if (kind === 'vita') return !cfg.disableVitaChambers;
-  return false;
-}
-
 const DIFF_ORDER = ['easy', 'medium', 'hard'] as const;
-export const difficultyAtLeast = (have: string, need: string): boolean =>
-  DIFF_ORDER.indexOf(have as (typeof DIFF_ORDER)[number]) >= DIFF_ORDER.indexOf(need as (typeof DIFF_ORDER)[number]);
+export const difficultyAtLeast = (have: string, need: string): boolean => {
+  const h = DIFF_ORDER.indexOf(have as (typeof DIFF_ORDER)[number]);
+  const n = DIFF_ORDER.indexOf(need as (typeof DIFF_ORDER)[number]);
+  // 'survivor' u otros valores desconocidos no se pueden comparar: falla cerrado.
+  return h >= 0 && n >= 0 && h >= n;
+};
+
+/**
+ * - compromised: violación registrada, o dificultad de la partida insuficiente (no cambia a mitad de partida).
+ * - at-risk: la configuración no se compromete a la restricción (se puede corregir: Vita, armas…).
+ */
+function restrictionStatus(a: Achievement, cfg: GameConfig, violations: ReadonlySet<string>): 'ok' | 'at-risk' | 'compromised' {
+  let result: 'ok' | 'at-risk' | 'compromised' = 'ok';
+  for (const r of a.restrictions) {
+    if (violations.has(r.id)) return 'compromised';
+    if (r.kind === 'difficulty' && r.value && !difficultyAtLeast(cfg.difficulty, r.value)) return 'compromised';
+    if (r.kind === 'vita' && !cfg.disableVitaChambers) result = 'at-risk';
+    if (r.kind === 'loadout' && r.value === 'wrench-only' && !cfg.wrenchOnly) result = 'at-risk';
+    if (r.kind === 'loadout' && r.value === 'no-plasmids' && !cfg.noPlasmids) result = 'at-risk';
+    if (r.kind === 'little-sister' && r.value && cfg.littleSisters !== 'mixed' && r.value !== cfg.littleSisters) result = 'compromised';
+  }
+  return result;
+}
 
 export function violationIds(done: ReadonlySet<string>): ReadonlySet<string> {
   const out = new Set<string>();
@@ -188,8 +217,15 @@ export function violationIds(done: ReadonlySet<string>): ReadonlySet<string> {
 
 export function deriveAll(save: Save, cat: Catalog) {
   const done = deriveDone(save);
-  const knowledge = deriveKnowledge(cat, done);
+  const knowledge = deriveKnowledge(cat, done, save.config.edition);
   const violations = violationIds(done);
   const achievements = new Map(cat.achievements.map((a) => [a.id, deriveAchievement(a, cat, done, save.config, violations)]));
-  return { done, knowledge, achievements, timeline: historicalTimeline(cat, knowledge) };
+  return { done, knowledge, achievements, timeline: historicalTimeline(cat, knowledge), reachedPhase: reachedPhase(done, cat) };
+}
+
+/** Fase narrativa alcanzada = mayor `phase` entre los objetivos completados. */
+export function reachedPhase(done: ReadonlySet<string>, cat: Catalog): number {
+  let max = 0;
+  for (const o of cat.objectives) if (o.phase > max && done.has(key('objective', o.id))) max = o.phase;
+  return max;
 }

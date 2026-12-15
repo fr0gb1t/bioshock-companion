@@ -91,3 +91,31 @@ describe('engine', () => {
     expect(canShow('unrestricted', 99, 0)).toBe(true);
   });
 });
+
+describe('engine (reviewer regressions)', () => {
+  it('a picked-up diary reveals nothing until heard', () => {
+    const s = mk([set(1, 'd1958', 'collectible')]);
+    expect(deriveAll(s, cat).timeline).toHaveLength(0);
+  });
+
+  it('discoveryOrder uses surviving sources: re-marked source moves to its new position', () => {
+    const s = mk([set(1, 'd1958'), set(2, 'd1952'), { ...set(3, 'd1958'), op: 'unset' }, set(4, 'd1958')]);
+    expect(discoveryOrder(s, cat).map((d) => d.eventId)).toEqual(['e1952', 'e1958']);
+  });
+
+  it('wrench-only achievement is at-risk when config does not commit, compromised on violation', () => {
+    const wrench = { ...cat.achievements[0]!, id: 'w', restrictions: [{ id: 'fired-gun', label: '', kind: 'loadout' as const, value: 'wrench-only' }] };
+    const c2: Catalog = { ...cat, achievements: [wrench] };
+    expect(deriveAll(mk([]), c2).achievements.get('w')?.state).toBe('at-risk');
+    const committed = { ...mk([]), config: { ...config, wrenchOnly: true } };
+    expect(deriveAll(committed, c2).achievements.get('w')?.state).toBe('locked');
+    const broke = { ...mk([set(1, 'fired-gun', 'violation')]), config: { ...config, wrenchOnly: true } };
+    expect(deriveAll(broke, c2).achievements.get('w')?.state).toBe('compromised');
+  });
+
+  it('count requirement with smaller pool than target is still reachable', () => {
+    const a = { ...cat.achievements[0]!, requirements: [{ type: 'count' as const, collectibleCategory: 'audio-diary' as const, target: 99, label: '' }] };
+    const s = mk([set(1, 'd1958'), set(2, 'd1952'), set(3, 'd1955')]);
+    expect(deriveAll(s, { ...cat, achievements: [a] }).achievements.get('ach')?.state).toBe('requirements-met');
+  });
+});

@@ -5,12 +5,15 @@ import type { Save } from '../domain/types';
 export const SCHEMA_VERSION = 1;
 const PREFIX = 'save:';
 const BACKUP_PREFIX = 'backup:';
+const CORRUPT_PREFIX = 'corrupt:';
 const MAX_BACKUPS = 5;
+const MAX_IMPORT_BYTES = 5_000_000;
+const MAX_LOG = 100_000;
 
 const logEntry = z.object({
-  seq: z.number().int(), at: z.number(),
+  seq: z.number().int().positive(), at: z.number().finite(),
   kind: z.enum(['objective', 'collectible', 'diary-heard', 'photo', 'achievement-confirmed', 'phase', 'violation']),
-  targetId: z.string().min(1), op: z.enum(['set', 'unset']),
+  targetId: z.string().min(1).max(200), op: z.enum(['set', 'unset']),
 });
 
 const config = z.object({
@@ -24,10 +27,10 @@ const config = z.object({
 });
 
 export const saveSchema = z.object({
-  id: z.string().min(1), name: z.string(), schemaVersion: z.number().int(),
-  createdAt: z.number(), updatedAt: z.number(), config, log: z.array(logEntry),
+  id: z.string().min(1).max(100), name: z.string().max(200), schemaVersion: z.number().int(),
+  createdAt: z.number().finite(), updatedAt: z.number().finite(), config, log: z.array(logEntry).max(MAX_LOG),
   cursor: z.number().int().nonnegative(), currentLevelId: z.string().nullable(),
-  achievementDates: z.record(z.string(), z.number()),
+  achievementDates: z.record(z.string().max(200), z.number().finite()),
 });
 
 /** Migraciones: cada una lleva de la versión N a N+1. Nunca se descartan partidas. */
@@ -46,7 +49,9 @@ export function migrate(raw: unknown): Save {
     v += 1;
   }
   const parsed = saveSchema.parse({ ...cur, schemaVersion: SCHEMA_VERSION });
-  return { ...parsed, cursor: Math.min(parsed.cursor, parsed.log.length) } as Save;
+  // seq único y creciente (normaliza importaciones manipuladas); el orden del array manda.
+  const log = parsed.log.map((e, i) => ({ ...e, seq: i + 1 }));
+  return { ...parsed, log, cursor: Math.min(parsed.cursor, log.length) } as Save;
 }
 
 export const saveStore = {
@@ -55,7 +60,13 @@ export const saveStore = {
     const saves: Save[] = [];
     for (const k of all) {
       if (typeof k !== 'string' || !k.startsWith(PREFIX)) continue;
-      try { saves.push(migrate(await get(k))); } catch (e) { console.error('Partida ilegible', k, e); }
+      const raw = await get(k);
+      try { saves.push(migrate(raw)); } catch (e) {
+        // Cuarentena: nunca se pierde una partida ilegible; queda recuperable en `corrupt:`.
+        console.error('Partida ilegible', k, e);
+        await set(CORRUPT_PREFIX + k.slice(PREFIX.length), raw);
+        await del(k);
+      }
     }
     return saves.sort((a, b) => b.updatedAt - a.updatedAt);
   },
@@ -64,12 +75,15 @@ export const saveStore = {
     return raw ? migrate(raw) : undefined;
   },
   async put(save: Save): Promise<void> { await set(PREFIX + save.id, save); },
+  async listCorrupt(): Promise<string[]> {
+    return (await keys()).filter((k): k is string => typeof k === 'string' && k.startsWith(CORRUPT_PREFIX));
+  },
   async remove(id: string): Promise<void> { await del(PREFIX + id); },
 
   /** Copia de seguridad rotativa por partida. */
   async backup(save: Save): Promise<void> {
     const all = (await keys()).filter((k): k is string => typeof k === 'string' && k.startsWith(`${BACKUP_PREFIX}${save.id}:`)).sort();
-    await set(`${BACKUP_PREFIX}${save.id}:${Date.now()}`, save);
+    await set(`${BACKUP_PREFIX}${save.id}:${Date.now()}-${crypto.randomUUID().slice(0, 6)}`, save);
     for (const old of all.slice(0, Math.max(0, all.length + 1 - MAX_BACKUPS))) await del(old);
   },
   async listBackups(id: string): Promise<{ key: string; save: Save }[]> {
@@ -85,8 +99,10 @@ export function exportSave(save: Save): string {
 }
 
 export function importSave(json: string, existingIds: ReadonlySet<string>): Save {
-  const data = JSON.parse(json) as { app?: string; save?: unknown };
-  if (data.app !== 'bioshock-companion' || !data.save) throw new Error('Archivo no válido');
+  if (json.length > MAX_IMPORT_BYTES) throw new Error('Archivo demasiado grande');
+  let data: { app?: string; exportVersion?: number; save?: unknown };
+  try { data = JSON.parse(json); } catch { throw new Error('Archivo no válido: no es JSON'); }
+  if (data.app !== 'bioshock-companion' || data.exportVersion !== 1 || !data.save) throw new Error('Archivo no válido');
   const s = migrate(data.save);
   // Nunca pisar una partida existente: se duplica con id nuevo.
   const id = existingIds.has(s.id) ? crypto.randomUUID() : s.id;
