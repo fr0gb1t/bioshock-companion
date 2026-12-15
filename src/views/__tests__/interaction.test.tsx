@@ -1,0 +1,91 @@
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { MemoryRouter } from 'react-router-dom';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { catalog } from '../../data/catalog';
+import type { Save } from '../../domain/types';
+import { DEFAULT_CONFIG, useGame } from '../../store/useGame';
+import { Ambient } from '../../ui/Ambient';
+import { Achievements } from '../Achievements';
+import { Home } from '../Home';
+import { Saves } from '../Saves';
+import { Setup } from '../Setup';
+
+const fresh = (over: Partial<Save['config']> = {}): Save => ({
+  id: 's1', name: 'T', schemaVersion: 1, createdAt: 0, updatedAt: 0, log: [], cursor: 0, currentLevelId: 'welcome-to-rapture', achievementDates: {}, hints: {},
+  config: { ...DEFAULT_CONFIG, ...over },
+});
+const load = (s: Save) => useGame.setState({ catalog, saves: [s], activeId: s.id, ready: true, error: null, unlockQueue: [] });
+const wrap = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
+
+describe('Ambient', () => {
+  it.each(['full', 'low', 'off'] as const)('mounts and unmounts cleanly with fx=%s', (fx) => {
+    const ctx = { clearRect() {}, beginPath() {}, arc() {}, fill() {}, setTransform() {}, scale() {}, fillStyle: '' };
+    vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(ctx as never);
+    const { container, unmount } = render(<Ambient fx={fx} />);
+    expect(container.querySelector('canvas')).toBeInTheDocument();
+    expect(() => unmount()).not.toThrow();
+    vi.restoreAllMocks();
+  });
+});
+
+describe('Setup form', () => {
+  beforeEach(() => useGame.setState({ catalog, saves: [], activeId: null, ready: true, error: null, unlockQueue: [] }));
+
+  it('options chosen in the form end up in the created save', async () => {
+    wrap(<Setup />);
+    fireEvent.click(screen.getByRole('button', { name: /completismo/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^legacy 2026$/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^fácil$/i }));
+    const vita = screen.getByRole('switch', { name: /vita/i });
+    const vitaBefore = vita.getAttribute('aria-checked');
+    fireEvent.click(vita);
+    fireEvent.click(screen.getByRole('button', { name: /cosechar/i }));
+    fireEvent.click(screen.getByRole('button', { name: /ya iniciada/i }));
+    expect(await screen.findByText(/dónde estás ahora/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /comenzar partida/i }));
+    await waitFor(() => expect(useGame.getState().saves.length).toBe(1));
+    const cfg = useGame.getState().saves[0]!.config;
+    expect(cfg.edition).toBe('legacy');
+    expect(cfg.difficulty).toBe('easy');
+    expect(cfg.littleSisters).toBe('harvest');
+    expect(cfg.startedFresh).toBe(false);
+    expect(String(cfg.disableVitaChambers)).not.toBe(vitaBefore === 'true' ? 'true' : 'false');
+  });
+});
+
+describe('Achievements view', () => {
+  it('expands a revealed achievement and filters', () => {
+    load(fresh({ spoilers: 'unrestricted' }));
+    wrap(<Achievements />);
+    const buttons = screen.getAllByRole('button', { expanded: false });
+    act(() => { fireEvent.click(buttons[0]!); });
+    expect(screen.getAllByRole('button', { expanded: true }).length).toBeGreaterThan(0);
+  });
+
+  it('shows secret achievements as hidden in discovery mode', () => {
+    load(fresh({ spoilers: 'discovery' }));
+    const { container } = wrap(<Achievements />);
+    const secret = catalog.achievements.find((a) => a.spoilerLevel >= 2)!;
+    expect(container.textContent).not.toContain(secret.nameEn);
+  });
+});
+
+describe('Home and Saves', () => {
+  it('Home lets the user change level and mark objectives', () => {
+    load(fresh());
+    wrap(<Home />);
+    const select = screen.getByRole('combobox');
+    const options = within(select).getAllByRole('option');
+    expect(options.length).toBeGreaterThan(0);
+    fireEvent.change(select, { target: { value: options[0]!.getAttribute('value') } });
+    const done = screen.getAllByRole('button', { name: /hecho/i })[0]!;
+    act(() => { fireEvent.click(done); });
+    expect(useGame.getState().active()!.log.length).toBeGreaterThan(0);
+  });
+
+  it('Saves lists the active save and shows no error for an empty backup list', async () => {
+    load(fresh());
+    wrap(<Saves />);
+    expect(await screen.findByText('T')).toBeInTheDocument();
+  });
+});

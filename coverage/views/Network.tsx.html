@@ -1,0 +1,222 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for views/Network.tsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../prettify.css" />
+    <link rel="stylesheet" href="../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="../theme.js"></script>
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        
+        <label class="theme-select quiet">
+            Theme
+            <select id="themeSelect" autocomplete="off">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+                <option value="legacy">Legacy</option>
+            </select>
+        </label>
+
+        <h1><a href="../index.html">All files</a> / <a href="index.html">views</a> Network.tsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">78.78% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>26/33</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">57.69% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>15/26</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">57.14% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>8/14</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">90.9% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>10/11</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line medium'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">34x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">116x</span>
+<span class="cline-any cline-yes">34x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">27x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">34x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import { AnimatePresence, motion } from 'motion/react';
+import { useMemo, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { visibleCharacters, visibleRelations } from '../engine/select';
+import { Plate } from '../ui/kit';
+import { useView } from '../ui/useView';
+&nbsp;
+/** Red de relaciones: disposición determinista en anillo (orden de fase) con nodos que aparecen al descubrirse. */
+export function Network() {
+  const v = useView(); const nav = useNavigate(); const [hover, setHover] = useState&lt;string | null&gt;(null);
+  const chars = useMemo(() =&gt; (v ? visibleCharacters(v.cat.characters, v.ctx) : <span class="branch-1 cbranch-no" title="branch not covered" >[]), [</span>v]);
+  const rels = useMemo(() =&gt; (v ? visibleRelations(v.cat.relations, new Set(chars.map((c) =&gt; c.id)), v.ctx) : <span class="branch-1 cbranch-no" title="branch not covered" >[]), [</span>v, chars]);
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (!v) <span class="cstat-no" title="statement not covered" >return null;</span>
+  const W = 1000, H = 640, cx = W / 2, cy = H / 2;
+  const sorted = [...chars].sort((a, b) =&gt; a.safePhase - b.safePhase);
+  const pos = new Map(sorted.map((c, i) =&gt; { const ring = i % 2 === 0 ? 1 : 0.68; const ang = (i / Math.max(sorted.length, 1)) * Math.PI * 2 - Math.PI / 2; return [c.id, { x: cx + Math.cos(ang) * 400 * ring, y: cy + Math.sin(ang) * 250 * ring }]; }));
+  return (
+    &lt;&gt;
+      &lt;h1&gt;Red de relaciones&lt;/h1&gt;
+      &lt;p className="lede"&gt;Personajes y vínculos descubiertos hasta ahora. La red se construye con tu partida y respeta el modo de spoilers.&lt;/p&gt;
+      {chars.length === 0 ? &lt;Plate&gt;&lt;p className="voice"&gt;La red está vacía. Descubre personajes para que aparezcan.&lt;/p&gt;&lt;/Plate&gt; : (
+        &lt;Plate flat className="cover"&gt;
+          &lt;svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label="Red de relaciones entre personajes" style={{ width: '100%', height: 'auto', maxHeight: '70vh' }}&gt;
+            &lt;AnimatePresence&gt;
+              {rels.map((r) =&gt; { const a = pos.get(r.from)!, b = pos.get(r.to)!; const on = hover === r.from || hover === r.to; return (
+                &lt;motion.g key={r.id} initial={{ opacity: 0 }} animate={{ opacity: hover &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >!on </span>? <span class="branch-0 cbranch-no" title="branch not covered" >0.12 : 0</span>.9 }} exit={{ opacity: 0 }}&gt;
+                  &lt;motion.line x1={a.x} y1={a.y} x2={b.x} y2={b.y} stroke="#c9a24b" strokeWidth={on ? <span class="branch-0 cbranch-no" title="branch not covered" >2 </span>: 1} initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 0.8 }} /&gt;
+                  {on &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;text x={(a.x + b.x) / 2} y={(a.y + b.y) / 2 - 6} fill="#efe3c2" fontSize="13" textAnchor="middle"&gt;{r.label}&lt;/text&gt;}</span>
+                &lt;/motion.g&gt;); })}
+              {sorted.map((c) =&gt; { const p = pos.get(c.id)!; return (
+                &lt;motion.g key={c.id} initial={{ opacity: 0, scale: 0.3 }} animate={{ opacity: hover &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >hover !== c.id </span>? <span class="branch-0 cbranch-no" title="branch not covered" >0.5 : 1</span>, scale: 1, x: p.x, y: p.y }} transition={{ type: 'spring', stiffness: 160, damping: 18 }} tabIndex={0} role="button" aria-label={c.nameEs}
+<span class="fstat-no" title="function not covered" >                  onPointerEnter={()</span> =&gt; <span class="cstat-no" title="statement not covered" >setHover(c.id)} <span class="fstat-no" title="function not covered" >o</span>nPointerLeave={()</span> =&gt; <span class="cstat-no" title="statement not covered" >setHover(null)} <span class="fstat-no" title="function not covered" >o</span>nFocus={()</span> =&gt; <span class="cstat-no" title="statement not covered" >setHover(c.id)} <span class="fstat-no" title="function not covered" >o</span>nBlur={()</span> =&gt; <span class="cstat-no" title="statement not covered" >setHover(null)} <span class="fstat-no" title="function not covered" >o</span>nClick={()</span> =&gt; <span class="cstat-no" title="statement not covered" >nav(`/personajes?c=${c.id}`)} <span class="fstat-no" title="function not covered" >o</span>nKeyDown={(e</span>) =&gt; <span class="cstat-no" title="statement not covered" >e.key === 'Enter' &amp;&amp; nav(`/personajes?c=${c.id}`)} s</span>tyle={{ cursor: 'pointer' }}&gt;
+                  &lt;rect x={-9} y={-9} width={18} height={18} transform="rotate(45)" fill="#071820" stroke="#f0d78c" strokeWidth={1.5} /&gt;
+                  &lt;text y={26} textAnchor="middle" fill="#efe3c2" fontSize="14" fontFamily="Josefin Sans"&gt;{c.nameEs}&lt;/text&gt;
+                &lt;/motion.g&gt;); })}
+            &lt;/AnimatePresence&gt;
+          &lt;/svg&gt;
+        &lt;/Plate&gt;
+      )}
+    &lt;/&gt;
+  );
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://vitest.dev/" target="_blank" rel="noopener noreferrer">Vitest</a>
+                at 2026-12-15T22:09:21.409Z
+            </div>
+        <script src="../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../sorter.js"></script>
+        <script src="../block-navigation.js"></script>
+    </body>
+</html>
+    

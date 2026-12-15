@@ -1,0 +1,273 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for views/Saves.tsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../prettify.css" />
+    <link rel="stylesheet" href="../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="../theme.js"></script>
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        
+        <label class="theme-select quiet">
+            Theme
+            <select id="themeSelect" autocomplete="off">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+                <option value="legacy">Legacy</option>
+            </select>
+        </label>
+
+        <h1><a href="../index.html">All files</a> / <a href="index.html">views</a> Saves.tsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">27.08% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>13/48</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">50% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>9/18</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">10% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>2/20</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">47.36% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>9/19</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line low'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import { useRef, useState } from 'react';
+import { exportSave, saveStore } from '../store/persistence';
+import { useGame } from '../store/useGame';
+import { Chip, Plate, Reveal } from '../ui/kit';
+import { useView } from '../ui/useView';
+import { ConfigForm, PlanPanel, Setup } from './Setup';
+import type { Save } from '../domain/types';
+&nbsp;
+const <span class="fstat-no" title="function not covered" >download = (n</span>ame: string, text: string) =&gt; { const a = <span class="cstat-no" title="statement not covered" >document.createElement('a'); <span class="cstat-no" title="statement not covered" >a</span>.href = URL.createObjectURL(new Blob([text], { type: 'application/json' })); <span class="cstat-no" title="statement not covered" >a</span>.download = name; <span class="cstat-no" title="statement not covered" >a</span>.click(); <span class="cstat-no" title="statement not covered" ><span class="fstat-no" title="function not covered" >s</span>etTimeout(()</span> =&gt; <span class="cstat-no" title="statement not covered" >URL.revokeObjectURL(a.href),</span> 1000); }</span>;
+&nbsp;
+export function Saves() {
+  const g = useGame(); const v = useView(); const file = useRef&lt;HTMLInputElement&gt;(null);
+  const [creating, setCreating] = useState(false); const [msg, setMsg] = useState(''); const [confirmReset, setConfirmReset] = useState(false);
+  const [backups, setBackups] = useState&lt;{ key: string; save: Save }[]&gt;([]);
+  const imp = <span class="fstat-no" title="function not covered" >as</span>ync (f: File | undefined) =&gt; { <span class="cstat-no" title="statement not covered" >if (!f) <span class="cstat-no" title="statement not covered" >return; <span class="cstat-no" title="statement not covered" >t</span></span>ry { <span class="cstat-no" title="statement not covered" >await g.importJson(await f.text()); <span class="cstat-no" title="statement not covered" >s</span>etMsg('Partida importada.'); }</span> catch (e) { <span class="cstat-no" title="statement not covered" >setMsg(`No se pudo importar: ${(e as Error).message}`); }</span> }</span>;
+  <span class="missing-if-branch" title="if path not taken" >I</span>if (creating || g.saves.length === 0) <span class="cstat-no" title="statement not covered" >return &lt;Setup <span class="fstat-no" title="function not covered" >onDone={()</span> =&gt; <span class="cstat-no" title="statement not covered" >setCreating(false)} /&gt;</span>;</span>
+  const s = v?.save;
+  return (
+    &lt;&gt;
+      &lt;h1&gt;Partidas&lt;/h1&gt;
+      &lt;p className="lede"&gt;Todo se guarda en tu navegador. Exporta un archivo para llevarlo a otro dispositivo o dominio.&lt;/p&gt;
+      &lt;div className="row" style={{ marginBottom: '1rem' }}&gt;
+        &lt;button className="btn" <span class="fstat-no" title="function not covered" >onClick={()</span> =&gt; <span class="cstat-no" title="statement not covered" >setCreating(true)}&gt;N</span>ueva partida&lt;/button&gt;
+        &lt;button className="btn ghost" <span class="fstat-no" title="function not covered" >onClick={()</span> =&gt; <span class="cstat-no" title="statement not covered" >file.current?.click()}&gt;I</span>mportar JSON&lt;/button&gt;
+        &lt;input ref={file} type="file" accept="application/json,.json" hidden <span class="fstat-no" title="function not covered" >onChange={(e</span>) =&gt; { <span class="cstat-no" title="statement not covered" >void imp(e.target.files?.[0]); <span class="cstat-no" title="statement not covered" >e</span>.target.value = ''; }</span>} /&gt;
+        {msg &amp;&amp; <span class="branch-1 cbranch-no" title="branch not covered" >&lt;span role="status" className="dim"&gt;{msg}&lt;/span&gt;}</span>
+      &lt;/div&gt;
+      &lt;div className="grid"&gt;
+        {g.saves.map((x) =&gt; (
+          &lt;Plate key={x.id} fan={x.id === g.activeId}&gt;
+            &lt;h2&gt;{x.name}&lt;/h2&gt;&lt;div className="row" style={{ gap: '0.3rem', margin: '0.4rem 0' }}&gt;&lt;Chip&gt;{x.config.edition}&lt;/Chip&gt;&lt;Chip&gt;{x.config.difficulty}&lt;/Chip&gt;{x.id === g.activeId &amp;&amp; &lt;Chip tone="good"&gt;activa&lt;/Chip&gt;}&lt;/div&gt;
+            &lt;p className="dim" style={{ fontSize: '0.8rem' }}&gt;{x.log.slice(0, x.cursor).length} acciones · actualizada {new Date(x.updatedAt).toLocaleString()}&lt;/p&gt;
+            &lt;div className="row"&gt;&lt;button className="btn" <span class="fstat-no" title="function not covered" >onClick={()</span> =&gt; <span class="cstat-no" title="statement not covered" >g.selectSave(x.id)} d</span>isabled={x.id === g.activeId}&gt;Usar&lt;/button&gt;
+              &lt;button className="btn ghost" <span class="fstat-no" title="function not covered" >onClick={()</span> =&gt; <span class="cstat-no" title="statement not covered" >download(`bioshock-${x.name.replace(/\W+/g, '_')}.json`, exportSave(x))}&gt;E</span>xportar&lt;/button&gt;
+              &lt;button className="btn danger" <span class="fstat-no" title="function not covered" >onClick={()</span> =&gt; { <span class="cstat-no" title="statement not covered" >if (confirm(`¿Eliminar «${x.name}»? Esta acción no se puede deshacer.`)) <span class="cstat-no" title="statement not covered" >void g.deleteSave(x.id); }</span></span>}&gt;Eliminar&lt;/button&gt;&lt;/div&gt;
+          &lt;/Plate&gt;))}
+      &lt;/div&gt;
+      {s &amp;&amp; (
+        &lt;&gt;
+          &lt;hr className="sep" /&gt;&lt;h2&gt;Configuración de «{s.name}»&lt;/h2&gt;
+          &lt;div className="split" style={{ marginTop: '1rem' }}&gt;
+            &lt;Plate flat&gt;&lt;ConfigForm cfg={s.config} onChange={g.setConfig} /&gt;&lt;/Plate&gt;
+            &lt;div className="stack"&gt;&lt;PlanPanel cfg={s.config} /&gt;
+              &lt;Plate flat&gt;&lt;h3&gt;Copias de seguridad e historial&lt;/h3&gt;
+                &lt;div className="row" style={{ margin: '0.5rem 0' }}&gt;&lt;button className="btn ghost" onClick={<span class="fstat-no" title="function not covered" >as</span>ync () =&gt; { <span class="cstat-no" title="statement not covered" >await saveStore.backup(s); <span class="cstat-no" title="statement not covered" >s</span>etBackups(await saveStore.listBackups(s.id)); }</span>}&gt;Crear copia ahora&lt;/button&gt;&lt;button className="btn ghost" onClick={<span class="fstat-no" title="function not covered" >as</span>ync () =&gt; <span class="cstat-no" title="statement not covered" >setBackups(await saveStore.listBackups(s.id))}&gt;V</span>er copias&lt;/button&gt;&lt;/div&gt;
+                &lt;Reveal open={backups.length &gt; 0}&gt;&lt;ul&gt;{backups.<span class="fstat-no" title="function not covered" >map((b</span>) =&gt; <span class="cstat-no" title="statement not covered" >&lt;li key={b.key}&gt;{new Date(b.save.updatedAt).toLocaleString()} · {b.save.log.length} acciones &lt;button className="btn ghost" onClick={<span class="fstat-no" title="function not covered" >as</span>ync () =&gt; { <span class="cstat-no" title="statement not covered" >try { <span class="cstat-no" title="statement not covered" >await g.importJson(JSON.stringify({ app: 'bioshock-companion', exportVersion: 1, save: { ...b.save, id: crypto.randomUUID(), name: `${b.save.name} (copia)` } })); <span class="cstat-no" title="statement not covered" >s</span>etMsg('Copia restaurada como partida nueva.'); }</span> catch (e) { <span class="cstat-no" title="statement not covered" >setMsg(`No se pudo restaurar: ${(e as Error).message}`); }</span> }</span>}&gt;Restaurar como nueva&lt;/button&gt;&lt;/li&gt;)</span>}&lt;/ul&gt;&lt;/Reveal&gt;
+                &lt;p className="eyebrow" style={{ marginTop: '0.8rem' }}&gt;Últimas acciones&lt;/p&gt;
+                &lt;ol className="dim" style={{ fontSize: '0.8rem', maxHeight: 160, overflowY: 'auto' }}&gt;{s.log.slice(0, s.cursor).slice(-12).reverse().<span class="fstat-no" title="function not covered" >map((e</span>) =&gt; <span class="cstat-no" title="statement not covered" >&lt;li key={e.seq}&gt;{e.op === 'set' ? 'Marcado' : 'Desmarcado'} {e.kind} · {e.targetId}&lt;/li&gt;)</span>}&lt;/ol&gt;
+              &lt;/Plate&gt;
+              &lt;Plate flat&gt;&lt;h3&gt;Reiniciar progreso&lt;/h3&gt;&lt;p className="dim"&gt;Borra las acciones de esta partida. Se guarda antes una copia de seguridad.&lt;/p&gt;
+                {!confirmReset ? &lt;button className="btn danger" <span class="fstat-no" title="function not covered" >onClick={()</span> =&gt; <span class="cstat-no" title="statement not covered" >setConfirmReset(true)}&gt;R</span>einiciar…&lt;/button&gt; : <span class="branch-1 cbranch-no" title="branch not covered" >&lt;div className="row"&gt;&lt;span&gt;¿Seguro?&lt;/span&gt;&lt;button className="btn danger" <span class="fstat-no" title="function not covered" >onClick={()</span> =&gt; { <span class="cstat-no" title="statement not covered" >void g.resetProgress(); <span class="cstat-no" title="statement not covered" >s</span>etConfirmReset(false); }</span>}&gt;Sí, reiniciar&lt;/button&gt;&lt;button className="btn ghost" <span class="fstat-no" title="function not covered" >onClick={()</span> =&gt; <span class="cstat-no" title="statement not covered" >setConfirmReset(false)}&gt;C</span>ancelar&lt;/button&gt;&lt;/div&gt;}</span>
+              &lt;/Plate&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/&gt;
+      )}
+    &lt;/&gt;
+  );
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://vitest.dev/" target="_blank" rel="noopener noreferrer">Vitest</a>
+                at 2026-12-15T22:09:21.409Z
+            </div>
+        <script src="../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../sorter.js"></script>
+        <script src="../block-navigation.js"></script>
+    </body>
+</html>
+    

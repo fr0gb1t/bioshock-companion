@@ -4,7 +4,9 @@ Fecha: 2026-12-15.
 
 ## Pruebas automáticas
 
-`pnpm exec vitest run` → **48 pruebas en 6 archivos**, `pnpm exec tsc -b --noEmit` sin errores.
+`pnpm exec vitest run` → **112 pruebas en 9 archivos**, `pnpm exec tsc -b --noEmit` sin errores.
+
+**Cobertura** (`pnpm coverage`, v8, sobre `src/engine`, `src/store`, `src/ui` y `src/views`): sentencias **81,1 %**, funciones **80,2 %**, líneas **90,6 %**, ramas **74,4 %** (la rama queda por debajo del objetivo de 80 %).
 
 | Área | Qué se comprueba |
 |---|---|
@@ -12,6 +14,7 @@ Fecha: 2026-12-15.
 | Anti-spoilers (`select`) | enmascarado de diarios, `fullTitle`, hechos con puerta de fase, visibilidad por modo |
 | Persistencia | esquema, migraciones, cuarentena, copias rotativas, importación sin sobrescritura |
 | Catálogo | totales de diarios, mejoras, Little Sisters y logros (68, con 3 exclusivos de Legacy), integridad referencial, barrida anti-spoilers (fase < 9), ninguna fuente revela un evento antes de su `safePhase` |
+| Interfaz (humo y barrida) | las 11 vistas renderizan en los 3 modos; en modo descubrimiento ninguna pantalla contiene el nombre real de los 122 diarios, ningún `fullTitle` ni «would you kindly»; búsqueda con teclado; el asistente guarda la configuración elegida |
 | Interfaz | enmascarado en archivo y guía, niveles futuros ocultos, escuchar → evento en cronología → deshacer lo retira, cambiar de modo no toca el progreso, pistas no marcan como obtenido, sellos pendientes se vacían al deshacer, borrar con escritura pendiente no resucita la partida, lote atómico |
 
 ## Revisión independiente
@@ -33,7 +36,7 @@ Cada tarea la revisó un subagente independiente (modelo Sonnet) y no se avanzó
 ## No verificado / pendiente
 
 - Prueba manual en Firefox y Safari.
-- Pruebas end-to-end automatizadas y medición de cobertura (`@vitest/coverage-v8` está instalado pero sin script; el umbral objetivo es 80 %).
+- Pruebas end-to-end con Playwright en navegador real (las de interfaz usan jsdom) y cobertura de ramas ≥ 80 %.
 - Auditoría de movimiento reducido y lector de pantalla hechas por revisión de código, no con tecnología asistiva real.
 - Dominio `bioshock.frogbit.com.ar` pendiente del registro CNAME (ver [DEPLOY.md](./DEPLOY.md)).
 - Datos con certeza limitada: ver [UNCERTAINTIES.md](./UNCERTAINTIES.md).
