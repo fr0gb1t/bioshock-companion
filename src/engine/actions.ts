@@ -1,9 +1,12 @@
 import type { LogEntry, Save } from '../domain/types';
 
+export const MAX_LOG = 100_000;
+
 /** Añade una acción respetando el cursor: descarta el "futuro" deshecho y asigna seq creciente. */
 export function appendAction(
   save: Save, kind: LogEntry['kind'], targetId: string, op: LogEntry['op'], now = Date.now(),
 ): Save {
+  if (save.cursor >= MAX_LOG) throw new Error('Historial lleno: exporta la partida y reinicia el historial.');
   const kept = save.log.slice(0, save.cursor);
   const seq = (kept.at(-1)?.seq ?? 0) + 1;
   const log = [...kept, { seq, at: now, kind, targetId, op }];

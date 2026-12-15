@@ -89,7 +89,9 @@ export const saveStore = {
   async listBackups(id: string): Promise<{ key: string; save: Save }[]> {
     const ks = (await keys()).filter((k): k is string => typeof k === 'string' && k.startsWith(`${BACKUP_PREFIX}${id}:`)).sort().reverse();
     const out: { key: string; save: Save }[] = [];
-    for (const k of ks) out.push({ key: k, save: migrate(await get(k)) });
+    for (const k of ks) {
+      try { out.push({ key: k, save: migrate(await get(k)) }); } catch (e) { console.error('Backup ilegible', k, e); }
+    }
     return out;
   },
 };
