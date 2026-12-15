@@ -1,32 +1,41 @@
-# React + TypeScript + Vite
+# BioShock — Archivo de Rapture
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Compañero interactivo para jugar BioShock (original 2007, Remastered y Legacy 2026) y completarlo al 100 %: guía por niveles, **cronología doble** (orden en que descubres vs. orden real de los hechos), guía de coleccionables y logros de Steam, con protección anti-spoilers.
 
-Currently, two official plugins are available:
+Producción: <https://bioshock.frogbit.com.ar> (alias: <https://bioshock-dm3.pages.dev>).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Principios
 
-## React Compiler
+- **Sin spoilers por defecto.** Tres modos: *descubrimiento*, *completista* y *sin restricciones*. Cambiar de modo nunca altera tu progreso.
+- **Nada inventado.** Todo dato del catálogo cita fuentes ([SOURCES.md](docs/SOURCES.md)); lo que no se pudo verificar se marca como tal ([UNCERTAINTIES.md](docs/UNCERTAINTIES.md)).
+- **Local-first.** Tu partida vive en IndexedDB de tu navegador, sin cuentas ni servidor. Exporta/importa JSON para respaldar o cambiar de dispositivo.
+- **Todo es deshacible.** El progreso es un registro de acciones; el estado visible (diarios, cronología, logros) se deriva de él.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Desarrollo
 
-## Expanding the Oxlint configuration
+Requiere Node ≥ 22 y pnpm.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+pnpm install
+pnpm dev            # http://localhost:5173
+pnpm exec vitest run
+pnpm exec tsc -b --noEmit
+pnpm build          # genera dist/
+pnpm catalog        # recompila src/data/*.json desde research/
+pnpm docs:gen       # regenera docs/SOURCES.md y docs/UNCERTAINTIES.md
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Documentación
+
+| Documento | Contenido |
+|---|---|
+| [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Capas, motor de derivación, anti-spoilers, persistencia, movimiento |
+| [DATA-MODEL.md](docs/DATA-MODEL.md) | Entidades, estados de conocimiento y logros, formato de guardado |
+| [CONTENT-UPDATE.md](docs/CONTENT-UPDATE.md) | Cómo actualizar coleccionables, logros y contenido narrativo |
+| [DEPLOY.md](docs/DEPLOY.md) | Despliegue en Cloudflare Pages, dominio y servicios |
+| [SOURCES.md](docs/SOURCES.md) | Registro de fuentes |
+| [UNCERTAINTIES.md](docs/UNCERTAINTIES.md) | Conflictos entre fuentes y datos no verificados |
+| [VALIDATION-ANEXO-A.md](docs/VALIDATION-ANEXO-A.md) | Validación de la lista original del usuario |
+| [VALIDATION-REPORT.md](docs/VALIDATION-REPORT.md) | Pruebas y revisiones realizadas |
+
+BioShock es propiedad de 2K / Take-Two. Proyecto de fans sin afiliación; los íconos de logros se cargan desde la CDN pública de Steam.

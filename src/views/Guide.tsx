@@ -11,12 +11,12 @@ import { useView } from '../ui/useView';
 
 const pad = (n: number) => String(n).padStart(2, '0');
 
-function ObjRow({ o, done }: { o: Objective; done: boolean }) {
+function ObjRow({ o, done, hideSideDetail }: { o: Objective; done: boolean; hideSideDetail: boolean }) {
   const toggle = useGame((s) => s.toggle);
   return (
     <motion.li layout className={`item ${done ? 'done' : ''}`} style={{ listStyle: 'none' }}>
       <Check checked={done} onChange={(on) => toggle('objective', o.id, on)} label={o.title} />
-      <div><div className="t">{o.title}</div>{o.detail && o.detail !== o.title && <div className="m">{o.detail}</div>}</div>
+      <div><div className="t">{o.title}</div>{o.detail && o.detail !== o.title && (o.kind !== 'side' || !hideSideDetail) && <div className="m">{o.detail}</div>}</div>
       <Chip tone={o.kind === 'side' ? '' : o.kind === 'warning' ? 'warn' : 'good'}>{{ main: 'principal', side: 'secundario', warning: 'aviso', decision: 'decisión' }[o.kind]}</Chip>
     </motion.li>
   );
@@ -67,7 +67,7 @@ export function Guide() {
         </Plate>
         <Plate flat>
           <h2>Durante el nivel</h2>
-          <LayoutGroup><ul style={{ padding: 0, margin: 0 }}>{mains.map((o) => <ObjRow key={o.id} o={o} done={v.ctx.done.has(`objective:${o.id}`)} />)}</ul></LayoutGroup>
+          <LayoutGroup><ul style={{ padding: 0, margin: 0 }}>{mains.map((o) => <ObjRow hideSideDetail={v.ctx.mode === 'discovery'} key={o.id} o={o} done={v.ctx.done.has(`objective:${o.id}`)} />)}</ul></LayoutGroup>
           {items.length > 0 && <><div className="eyebrow" style={{ marginTop: '1rem' }}>Coleccionables y acciones ({prog.picked}/{prog.total})</div>
             <LayoutGroup><ul style={{ padding: 0, margin: 0 }}>{items.map((c) => <ItemRow key={c.id} c={c} v={v} />)}</ul></LayoutGroup></>}
         </Plate>

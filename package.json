@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "docs:gen": "node scripts/gen-docs.mjs",
+    "catalog": "node scripts/build-catalog.mjs"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.1",

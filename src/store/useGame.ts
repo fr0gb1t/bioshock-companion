@@ -51,7 +51,7 @@ export function deriveCached(save: Save, cat: Catalog): ReturnType<typeof derive
 const pending = new Map<string, Save>();
 let flushTimer: ReturnType<typeof setTimeout> | undefined;
 let flushing: Promise<void> = Promise.resolve();
-const flush = () => (flushing = flushing.then(runFlush));
+const flush = () => (flushing = flushing.then(runFlush).catch(() => undefined));
 const runFlush = async () => {
   const batch = [...pending.values()]; pending.clear();
   for (const sv of batch) {
