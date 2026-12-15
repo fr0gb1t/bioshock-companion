@@ -19,6 +19,12 @@
 .btn:hover { color: var(--ink); } .btn:hover::before { transform: none; } .btn:active { transform: scale(0.97); }
 .btn { isolation: isolate; } .btn.ghost { border-color: var(--brass-lo); color: var(--paper-dim); } .btn[disabled] { opacity: 0.35; pointer-events: none; }
 .btn.danger { border-color: var(--oxblood); color: #f2b4ae; } .btn.danger::before { background: var(--oxblood); }
+.btn.is-selected { border-color: var(--brass-hi); color: var(--brass-hi); }
+/* Hover: el relleno latón/óxido sube desde abajo, así que el texto debe oscurecerse en TODAS las variantes.
+   Las variantes (.ghost, .is-selected) tienen la misma especificidad que .btn:hover y se declaran después: sin estas reglas ganan ellas
+   y dejan texto claro sobre latón (contraste 1,1:1). Nunca poner `color` en línea en un .btn. */
+.btn.ghost:hover, .btn.is-selected:hover { color: var(--ink); }
+.btn.danger:hover { color: #fff; }
 
 .chip { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.12rem 0.5rem; border: 1px solid var(--brass-lo); color: var(--paper-dim); }
 .chip.warn { border-color: var(--amber); color: var(--amber); } .chip.bad { border-color: var(--oxblood); color: #f2b4ae; } .chip.good { border-color: var(--verdigris); color: var(--verdigris); }
@@ -51,7 +57,7 @@ input:focus, select:focus { border-color: var(--brass-hi); outline: none; box-sh
 .seal .ring { position: absolute; inset: -10px; border: 1px solid var(--brass); clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px); }
 .ach-ico { width: 56px; height: 56px; object-fit: cover; background: var(--abyss-2); border: 1px solid var(--brass-lo); }
 .ach-ico.locked { filter: grayscale(1) brightness(0.7); }
-.ach-ico.ph { display: grid; place-items: center; font-family: var(--f-display); color: var(--brass-lo); font-size: 1.4rem; }
+.ach-ico.ph { display: grid; place-items: center; font-family: var(--f-display); color: var(--brass); font-size: 1.4rem; }
 .tl { position: relative; padding-left: 2.2rem; } .tl::before { content: ''; position: absolute; left: 11px; top: 0; bottom: 0; width: 1px; background: linear-gradient(var(--brass), var(--brass-lo)); }
 .tl .node { position: relative; margin-bottom: 1rem; }
 .tl .node::before { content: ''; position: absolute; left: -2.2rem; top: 0.9rem; width: 12px; height: 12px; transform: rotate(45deg); background: var(--abyss-0); border: 1px solid var(--brass-hi); margin-left: 5px; }

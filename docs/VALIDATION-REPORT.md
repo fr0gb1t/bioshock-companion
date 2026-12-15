@@ -45,6 +45,32 @@ Limitación conocida: la guarda de `Seal.tsx` que evita repetir la secuencia sob
 
 Hallazgo real de esta fase: el `Suspense` de la carga diferida envolvía todo el marco de la aplicación, así que al entrar directamente a una ruta React ocultaba menú y barra superior (`display: none !important`) mientras cargaba el módulo. Se movió a rodear solo el contenido de la página.
 
+## Contraste WCAG (1.4.3, mínimo 4,5:1 para texto normal)
+
+Defecto encontrado y corregido (2026-12-15): **texto claro sobre relleno latón en hover**. Causas:
+
+1. `Setup.tsx` fijaba `color: var(--brass-hi)` **en línea** en el perfil seleccionado; el estilo en línea gana a cualquier `:hover`. Medido: `#f0d78c` sobre `#c9a24b` = **1,69:1**.
+2. `.btn.ghost` (y `.btn.danger`) tienen la misma especificidad que `.btn:hover` y se declaran después, así que en hover conservaban su color claro. Medido: `.btn.ghost` = **1,08:1**; `.btn.danger` = 3,03:1.
+
+Arreglo: el estado seleccionado es la clase `.is-selected` (sin color en línea) y las variantes definen su color de hover (`ink` sobre latón, blanco sobre óxido: 7,2:1 y 5,4:1).
+
+Otros pares medidos (sobre fondo de tarjeta ≈ `#0b2a36` o `--abyss-0`):
+
+| Par | Contraste |
+|---|---|
+| `paper` sobre `abyss-0` | 15,3 |
+| `paper-dim` (texto secundario, `.dim`, `.lede`, `.nav`) | 6,7–8,8 |
+| `brass` (`.eyebrow`) | 6,3–8,2 |
+| `brass-hi` | 10,6–13,8 |
+| `amber` / `verdigris` / `#f2b4ae` (chips) | 6,0–8,5 |
+| `ink` sobre `brass` (botón en hover, selector activo) | 7,2 |
+| `--brass-lo` como texto | **2,6–3,4 (no usar para texto)**: solo se usa en bordes y relleno; el glifo del marcador de ícono pasó a `--brass` |
+| `--sea` como texto | 4,0 (no se usa para texto) |
+
+Pruebas permanentes (`e2e/contrast.spec.ts`, Chromium y Firefox): contraste en hover de todos los `.btn` habilitados (hasta 12) en `/`, `/guia`, `/coleccionables`, `/logros` y `/partidas`, y de los perfiles del asistente; y auditoría **axe `color-contrast`** en reposo en las 10 rutas. Comprobado por mutación: con el CSS y `Setup.tsx` originales las pruebas de hover fallan con 1,69:1 y 1,08:1.
+
+Alcance: axe y las pruebas de hover cubren texto en reposo y hover de botones. No cubren contraste de componentes no textuales (1.4.11) ni el estado de foco; el anillo de foco (`--brass-hi` sobre fondo oscuro, >10:1) se revisó a mano.
+
 ## Comprobación manual en navegador (Chromium)
 
 - Asistente de partida → centro → guía → marcar diario → cronología: funciona; el estado persiste al recargar.
