@@ -83,3 +83,31 @@ describe('spoiler safety of visible-on-discovery text', () => {
     expect(id('A Man Chooses').incompatibleWith).toContain(id('Brass Balls').id);
   });
 });
+
+describe('regression: no twist text before phase 9', () => {
+  const TWIST = /would you kindly|\bkindly\b|atlas es (en realidad )?(frank )?fontaine|hijo de ryan|madre (biol[oó]gica )?de jack|familia de atlas (era|es) (una )?(invenci|falsa)|ayud[oó] a crear .* a jack/i;
+  const texts: [string, string][] = [];
+  for (const o of catalog.objectives.filter((x) => x.phase < 9)) {
+    texts.push([`${o.id}.title`, o.title], [`${o.id}.detail`, o.detail]);
+    for (const r of o.reveals) texts.push([`${o.id}.reveal`, r.text]);
+  }
+  for (const c of catalog.collectibles.filter((x) => x.phase < 9 && x.category === 'audio-diary')) {
+    texts.push([`${c.id}.summary`, c.diary!.summary], [`${c.id}.context`, c.diary!.contextNote], [`${c.id}.interp`, c.diary!.interpretationAtDiscovery]);
+    for (const r of c.reveals) texts.push([`${c.id}.reveal`, r.text]);
+  }
+  it('sweeps every early visible text', () => {
+    const hits = texts.filter(([, t]) => TWIST.test(t)).map(([k]) => k);
+    expect(hits).toEqual([]);
+  });
+
+  it('no source reveals an event before its safePhase', () => {
+    const ev = new Map(catalog.events.map((e) => [e.id, e]));
+    for (const o of catalog.objectives) for (const r of o.reveals) expect(o.phase, `${o.id}→${r.eventId}`).toBeGreaterThanOrEqual(ev.get(r.eventId)!.safePhase);
+    for (const c of catalog.collectibles) for (const r of c.reveals) expect(c.phase, `${c.id}→${r.eventId}`).toBeGreaterThanOrEqual(ev.get(r.eventId)!.safePhase);
+  });
+
+  it('every in-game event is discoverable by at least one source', () => {
+    const revealed = new Set([...catalog.objectives.flatMap((o) => o.reveals), ...catalog.collectibles.flatMap((c) => c.reveals)].map((r) => r.eventId));
+    for (const e of catalog.events.filter((x) => !x.offGame)) expect(revealed.has(e.id), e.id).toBe(true);
+  });
+});

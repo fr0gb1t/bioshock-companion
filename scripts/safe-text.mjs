@@ -47,3 +47,8 @@ export const SPOILER_FACTS = {
   'CH-jasmine': [['P09-rcc', 'Es la madre biológica de Jack.']],
 };
 export const NEUTRAL_REVEAL_TEXT = 'Nueva información sobre este hecho.';
+
+/** Títulos neutros de escenas/radio cuyo título de investigación contiene un giro. */
+export const SAFE_SCENE_TITLE = {
+  'NS-R-atlas-guia': 'Atlas guía a Jack por radio',
+};

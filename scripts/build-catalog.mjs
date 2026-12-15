@@ -1,7 +1,7 @@
 // Compila research/*.json → src/data/*.json (catálogo tipado). Ejecutar: node scripts/build-catalog.mjs
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { SAFE_EVENT_TITLE, EXTRA_REVEAL, OFF_GAME_EVENTS, SAFE_ROLE, SPOILER_FACTS, NEUTRAL_REVEAL_TEXT } from './safe-text.mjs';
+import { SAFE_EVENT_TITLE, EXTRA_REVEAL, OFF_GAME_EVENTS, SAFE_ROLE, SPOILER_FACTS, NEUTRAL_REVEAL_TEXT, SAFE_SCENE_TITLE } from './safe-text.mjs';
 
 const R = (f) => JSON.parse(readFileSync(new URL(`../research/${f}`, import.meta.url), 'utf8'));
 const OUT = (f, d) => writeFileSync(new URL(`../src/data/${f}`, import.meta.url), JSON.stringify(d));
@@ -60,6 +60,7 @@ const fixLevel = (id, fallback, what) => {
   if (LEVEL_IDS.has(id)) return id;
   const first = String(id ?? '').split('/')[0];
   if (LEVEL_IDS.has(first)) return first;
+  if (id === 'investigacion-multinivel') return fallback; // recompensa de investigación: se ancla al primer nivel con cámara
   if (fallback) { warn(`nivel inválido '${id}' en ${what}; usando ${fallback}`); return fallback; }
   warn(`nivel inválido '${id}' en ${what}`); return null;
 };
@@ -204,7 +205,8 @@ const events = his.eventos.map((e, idx) => {
     if (!lvl) continue;
     const reinterpPhase = rev.estados.find((x) => x.estado === 'reinterpretado');
     const titleSafe = !reinterpPhase || phaseNum(st.fase) >= phaseNum(reinterpPhase.fase);
-    const link = { eventId: e.id, level: lvl, text: st.nota ?? (titleSafe ? rev.titulo : NEUTRAL_REVEAL_TEXT) };
+    const rawText = st.nota ?? (titleSafe ? rev.titulo : NEUTRAL_REVEAL_TEXT);
+    const link = { eventId: e.id, level: lvl, text: phaseNum(st.fase) < 9 ? rawText.replace(/\s+y a Jack\b/g, '') : rawText };
     milestoneReveals.set(st.fase, [...(milestoneReveals.get(st.fase) ?? []), link]);
     if (st.nota && ['interpretado', 'reinterpretado', 'confirmado'].includes(st.estado)) {
       const prev = interps.at(-1);
@@ -258,7 +260,7 @@ for (const f of his.fases) {
 for (const { oid, ns } of sceneObjectives) {
   objectives.push({
     id: oid, levelId: levelOfPhase[phaseNum(ns.fase)] ?? 'welcome-to-rapture', order: ++ord, kind: 'main',
-    title: ns.titulo, detail: `${{ radio: 'Comunicación por radio', cinematica: 'Cinemática', escena: 'Escena ambiental' }[ns.tipo] ?? ns.tipo}: ${ns.titulo}`,
+    title: SAFE_SCENE_TITLE[ns.id] ?? ns.titulo, detail: `${{ radio: 'Comunicación por radio', cinematica: 'Cinemática', escena: 'Escena ambiental' }[ns.tipo] ?? ns.tipo}: ${SAFE_SCENE_TITLE[ns.id] ?? ns.titulo}`,
     phase: phaseNum(ns.fase), reveals: revealsOf(ns), relatedAchievements: [],
   });
 }
@@ -286,7 +288,7 @@ const characters = his.personajes.filter((p) => p.seguroDesde && !/NO aparece en
   return { id: p.id, nameEs: p.nombre, nameEn: p.nombre, safePhase: safe, facts, sources: [], verification: verif(p.certeza), note: p.nota };
 });
 const charSet = new Set(characters.map((c) => c.id));
-const relations = his.relaciones.filter((r) => charSet.has(r.de) && charSet.has(r.a) && r.seguroDesde).map((r, i) => ({ id: `rel-${i + 1}`, from: r.de, to: r.a, label: r.tipo.replace(/_/g, ' '), requiresAny: [milestoneKey(r.seguroDesde)], safePhase: phaseNum(r.seguroDesde) }));
+const relations = his.relaciones.filter((r) => charSet.has(r.de) && charSet.has(r.a) && r.seguroDesde).map((r, i) => ({ id: `rel-${i + 1}`, from: r.de, to: r.a, label: r.tipo.replace(/_/g, ' ').replace(/^supuest[oa]s? /, ''), requiresAny: [milestoneKey(r.seguroDesde)], safePhase: phaseNum(r.seguroDesde) }));
 
 // ---------- Logros ----------
 const diaryAll = { type: 'count', collectibleCategory: 'audio-diary', target: 122, label: 'Escuchar los 122 diarios de audio' };
@@ -335,6 +337,20 @@ const achievements = ach.map((a) => {
     note: a.name_es_nota,
   };
 });
+
+// ---------- Coherencia de fases: una fuente no puede revelar un evento antes de su safePhase ----------
+const evById = new Map(events.map((e) => [e.id, e]));
+const dropEarly = (reveals, srcPhase) => reveals.filter((r) => srcPhase >= (evById.get(r.eventId)?.safePhase ?? 0));
+for (const o of objectives) o.reveals = dropEarly(o.reveals, o.phase);
+for (const c of collectibles) c.reveals = dropEarly(c.reveals, c.phase);
+// Recalcula safePhase como la fase mínima de las fuentes que sobreviven.
+const minPhase = new Map();
+for (const o of objectives) for (const r of o.reveals) minPhase.set(r.eventId, Math.min(minPhase.get(r.eventId) ?? 99, o.phase));
+for (const c of collectibles) for (const r of c.reveals) minPhase.set(r.eventId, Math.min(minPhase.get(r.eventId) ?? 99, c.phase));
+for (const e of events) {
+  const m = minPhase.get(e.id);
+  if (m === undefined) { if (!e.offGame) warn(`evento sin fuente que sobreviva: ${e.id}`); } else e.safePhase = m;
+}
 
 // ---------- Salida ----------
 const strip = (o) => JSON.parse(JSON.stringify(o)); // quita undefined
