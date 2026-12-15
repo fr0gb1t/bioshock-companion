@@ -1,4 +1,4 @@
-import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { catalog } from '../../data/catalog';
@@ -19,12 +19,31 @@ const first = () => catalog.collectibles.find((c) => c.category === 'audio-diary
 describe('UI: spoiler masking and core loop', () => {
   beforeEach(() => load(fresh()));
 
+  it('deleting a save with a pending write does not resurrect it', async () => {
+    await useGame.getState().createSave('X', DEFAULT_CONFIG);
+    const id = useGame.getState().activeId!;
+    act(() => useGame.getState().toggle('collectible', first().id, true));
+    await useGame.getState().deleteSave(id);
+    await new Promise((r) => setTimeout(r, 400));
+    const { saveStore } = await import('../../store/persistence');
+    expect((await saveStore.list()).some((s) => s.id === id)).toBe(false);
+  });
+
+  it('toggleMany applies a batch as one undo step', () => {
+    const d = first();
+    act(() => useGame.getState().toggleMany([{ kind: 'collectible', id: d.id, on: true }, { kind: 'diary-heard', id: d.id, on: true }]));
+    expect(useGame.getState().active()!.log).toHaveLength(2);
+    act(() => useGame.getState().undo());
+    act(() => useGame.getState().undo());
+    expect(useGame.getState().active()!.cursor).toBe(0);
+  });
+
   it('hides the real name of an uncollected diary in discovery mode, in the archive and the guide', () => {
     const d = first();
     wrap(<Collectibles />);
     expect(screen.queryByText(d.nameEs)).toBeNull();
     expect(screen.getAllByText(/Diario de audio n\.º/).length).toBeGreaterThan(0);
-    cleanup2();
+    cleanup();
     wrap(<Guide />);
     expect(screen.queryByText(d.nameEs)).toBeNull();
   });
@@ -58,13 +77,11 @@ describe('UI: spoiler masking and core loop', () => {
   });
 
   it('revealing a hint tier does not mark the collectible as obtained', () => {
-    const d = first();
     wrap(<Collectibles />);
     const btn = screen.getAllByRole('button', { name: 'Zona general' })[0]!;
     act(() => { fireEvent.click(btn); });
     expect(useGame.getState().active()!.hints).toBeTruthy();
     expect(useGame.getState().active()!.log).toHaveLength(0);
-    void d;
   });
 
   it('undoing clears pending achievement seals', () => {
@@ -84,5 +101,3 @@ describe('UI: spoiler masking and core loop', () => {
     expect(within(document.body).getAllByText(d.nameEs).length).toBeGreaterThan(0);
   });
 });
-
-function cleanup2() { document.body.innerHTML = ''; }

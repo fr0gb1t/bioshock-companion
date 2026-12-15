@@ -50,10 +50,12 @@ export function deriveCached(save: Save, cat: Catalog): ReturnType<typeof derive
 /** Escritura con debounce por partida; los errores se exponen al usuario, nunca se tragan. */
 const pending = new Map<string, Save>();
 let flushTimer: ReturnType<typeof setTimeout> | undefined;
-const flush = async () => {
+let flushing: Promise<void> = Promise.resolve();
+const flush = () => (flushing = flushing.then(runFlush));
+const runFlush = async () => {
   const batch = [...pending.values()]; pending.clear();
   for (const sv of batch) {
-    try { await saveStore.put(sv); useGame.setState({ error: null }); }
+    try { await saveStore.put(sv); if (useGame.getState().error?.startsWith('No se pudo guardar')) useGame.setState({ error: null }); }
     catch (e) { useGame.setState({ error: `No se pudo guardar la partida (¿almacenamiento lleno?): ${(e as Error).message}. Exporta tu partida como copia.` }); }
   }
 };
@@ -105,6 +107,9 @@ export const useGame = create<GameState>((set, get) => {
     },
     selectSave(id) { localStorage.setItem('bioshock:active', id); set({ activeId: id }); },
     async deleteSave(id) {
+      // Cancelar escrituras y copias pendientes ANTES de borrar, o la partida resucita.
+      pending.delete(id); clearTimeout(backupTimers.get(id)); backupTimers.delete(id);
+      await flushing;
       await saveStore.remove(id);
       await saveStore.removeBackups(id).catch(() => undefined);
       if (localStorage.getItem('bioshock:active') === id) localStorage.removeItem('bioshock:active');

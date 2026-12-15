@@ -253,7 +253,7 @@ let ord = 0;
 for (const f of his.fases) {
   const levelId = levelOfPhase[f.orden];
   (f.objetivos ?? []).forEach((t, i) => objectives.push({ id: `obj-${f.id}-${i + 1}`, levelId, order: ++ord, kind: 'main', title: t, detail: t, phase: f.orden, reveals: [], relatedAchievements: [] }));
-  (f.secundarios ?? []).filter((t) => !/^Diarios?:/i.test(t)).forEach((t, i) => objectives.push({ id: `side-${f.id}-${i + 1}`, levelId, order: ++ord, kind: 'side', title: t, detail: t, phase: f.orden, reveals: [], relatedAchievements: [] }));
+  (f.secundarios ?? []).filter((t) => !/\bdiarios?\b/i.test(t)).forEach((t, i) => objectives.push({ id: `side-${f.id}-${i + 1}`, levelId, order: ++ord, kind: 'side', title: t, detail: t, phase: f.orden, reveals: [], relatedAchievements: [] }));
   if (f.noRetorno && !/^(ninguno|sin no-retorno|-|\[no verificado)/i.test(f.noRetorno.trim())) objectives.push({ id: `warn-${f.id}`, levelId, order: ++ord, kind: 'warning', title: 'Punto de no retorno', detail: f.noRetorno, phase: f.orden, reveals: [], relatedAchievements: [], noReturn: /^(inaccesible|sin retorno|no se puede volver|no hay retorno)/i.test(f.noRetorno) || /sin retorno|no se puede volver/i.test(f.noRetorno) && !/se puede volver a/i.test(f.noRetorno) });
   objectives.push({ id: `milestone-${f.id}`, levelId, order: ++ord, kind: 'main', title: `Completar: ${f.nombre}`, detail: `Marca esto al terminar esta fase del juego (${f.nombre}).`, phase: f.orden, reveals: milestoneReveals.get(f.id) ?? [], relatedAchievements: [] });
 }

@@ -18,6 +18,7 @@ export function Search({ open, onClose }: { open: boolean; onClose: () => void }
     return () => { clearTimeout(t); opener.current?.focus?.(); };
   }, [open]);
   useEffect(() => setIdx(0), [dq]);
+  useEffect(() => { document.getElementById(`sr-${idx}`)?.scrollIntoView?.({ block: 'nearest' }); }, [idx]);
   const results = useMemo(() => {
     if (!view || dq.trim().length < 2) return [];
     const n = norm(dq); const { cat, ctx } = view; const out: { id: string; label: string; kind: string; to: string }[] = [];

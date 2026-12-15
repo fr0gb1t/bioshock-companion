@@ -44,7 +44,7 @@ export function Seg<T extends string>({ value, options, onChange, label }: { val
 }
 
 export function Plate({ children, className = '', flat = false, fan = false }: { children: ReactNode; className?: string; flat?: boolean; fan?: boolean }) {
-  return <section className={`plate ${flat ? 'flat' : ''} ${className}`}>{fan && <span className="fan" aria-hidden="true" />}{children}</section>;
+  return <section className={`plate ${flat ? 'flat' : ''} ${className}`}>{fan && <span className="fan-clip" aria-hidden="true"><span className="fan" /></span>}{children}</section>;
 }
 
 export function Chip({ children, tone = '' }: { children: ReactNode; tone?: '' | 'warn' | 'bad' | 'good' }) {
