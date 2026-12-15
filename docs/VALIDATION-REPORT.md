@@ -30,7 +30,7 @@ Cada tarea la revisó un subagente independiente (modelo Sonnet) y no se avanzó
 
 ## Pruebas end-to-end (Playwright, Chromium y Firefox)
 
-`pnpm e2e` construye la app, la sirve en el puerto 4180 y ejecuta 9 pruebas en cada navegador (los 4 anchos de pantalla cuentan como 4 de ellas; **18 en total, todas en verde**):
+`pnpm e2e` construye la app, la sirve en el puerto 4180 y ejecuta 12 pruebas en cada navegador (los 4 anchos de pantalla cuentan como 4 de ellas; **24 en total, todas en verde**):
 
 - asistente → guía → escuchar un diario → la cronología lo inserta → deshacer lo retira;
 - el progreso sobrevive a una recarga (IndexedDB);
@@ -38,6 +38,7 @@ Cada tarea la revisó un subagente independiente (modelo Sonnet) y no se avanzó
 - búsqueda con Ctrl+K sin revelar diarios sin recoger;
 - sin desbordamiento horizontal y con la app a todo el ancho del viewport en 8 rutas a **390, 1280, 1920 y 2560 px**;
 - teclado: espacio marca, Ctrl+Z deshace;
+- movimiento: con efectos completos el sello carga GSAP bajo demanda y muestra los rayos; con `prefers-reduced-motion` o «Efectos: ninguno» el sello aparece sin cargar GSAP ni rayos (la ausencia se comprueba con una espera corta, no es determinista por naturaleza);
 - cada prueba falla si hay errores de consola o de página.
 
 Hallazgo real de esta fase: el `Suspense` de la carga diferida envolvía todo el marco de la aplicación, así que al entrar directamente a una ruta React ocultaba menú y barra superior (`display: none !important`) mientras cargaba el módulo. Se movió a rodear solo el contenido de la página.

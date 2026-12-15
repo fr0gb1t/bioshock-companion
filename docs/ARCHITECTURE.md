@@ -55,4 +55,4 @@ Rutas con `React.lazy`; el catálogo se importa dinámicamente; listas largas co
 
 ## Movimiento y accesibilidad
 
-Motion para transiciones de interfaz (inserción en cronología, sellos de logro, marcas). El selector «Efectos» (completos / reducidos / ninguno) y `prefers-reduced-motion` desactivan animaciones y partículas. Foco visible, roles ARIA en búsqueda (combobox/listbox), checks de 30 px, diseño a ancho completo del viewport.
+Motion para transiciones de interfaz (inserción en cronología, entrada del sello, marcas). **GSAP** solo donde una línea de tiempo secuenciada lo justifica: el sello de logro (abanico de 16 rayos art déco que parte del ícono oficial + texto escalonado). Se importa de forma diferida (paquete aparte de ~27 kB comprimidos) y nunca se carga con movimiento reducido ni con «Efectos: ninguno». El selector «Efectos» (completos / reducidos / ninguno) y `prefers-reduced-motion` desactivan animaciones y partículas. Foco visible, roles ARIA en búsqueda (combobox/listbox), checks de 30 px, diseño a ancho completo del viewport.

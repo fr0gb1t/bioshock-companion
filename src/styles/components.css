@@ -46,7 +46,7 @@ input:focus, select:focus { border-color: var(--brass-hi); outline: none; box-sh
 .kicker { font-family: var(--f-voice); font-style: italic; color: var(--brass-hi); }
 .sep { height: 1px; background: linear-gradient(90deg, transparent, var(--brass), transparent); margin: 1.2rem 0; border: 0; }
 .toast-layer { position: fixed; inset: 0; z-index: 50; pointer-events: none; display: grid; place-items: center; }
-.seal { display: grid; place-items: center; gap: 0.5rem; text-align: center; padding: 1.5rem 2.4rem; background: rgb(4 13 18 / 0.9); border: 1px solid var(--brass-hi); box-shadow: 0 0 80px rgb(201 162 75 / 0.35); }
+.seal { display: grid; place-items: center; gap: 0.5rem; text-align: center; padding: 1.5rem 2.4rem; background: rgb(4 13 18 / 0.97); backdrop-filter: blur(8px); border: 1px solid var(--brass-hi); box-shadow: 0 0 80px rgb(201 162 75 / 0.35); }
 .seal img { width: 96px; height: 96px; image-rendering: auto; }
 .seal .ring { position: absolute; inset: -10px; border: 1px solid var(--brass); clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px); }
 .ach-ico { width: 56px; height: 56px; object-fit: cover; background: var(--abyss-2); border: 1px solid var(--brass-lo); }
@@ -65,3 +65,10 @@ input:focus, select:focus { border-color: var(--brass-hi); outline: none; box-sh
 .compact { max-width: none; }
 .item { content-visibility: auto; contain-intrinsic-size: auto 96px; }
 @media (min-width: 1200px) { .compact { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); align-items: start; } }
+
+.seal { position: relative; }
+.seal .rays { position: absolute; left: 50%; top: 3.6rem; width: 0; height: 0; pointer-events: none; }
+.seal .ray-wrap { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.seal .ray { position: absolute; left: -1px; top: 58px; width: 2px; height: 64px; opacity: 0; background: linear-gradient(var(--brass-hi), transparent); transform-origin: 50% 0; }
+@media (prefers-reduced-motion: reduce) { .seal .rays { display: none; } }
+:root[data-fx='off'] .seal .rays { display: none; }

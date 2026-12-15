@@ -119,3 +119,47 @@ test('keyboard: Space toggles a check, its focus ring is visible, Ctrl+Z undoes'
   await page.keyboard.press('Control+z');
   await expect(page.getByText('Diario de audio n.º 1', { exact: true }).first()).toBeVisible();
 });
+
+async function confirmFirstAchievement(page: Page) {
+  await page.getByRole('link', { name: 'Logros', exact: true }).click();
+  await expect(page.locator('main.page h1').first()).toBeVisible();
+  await page.getByRole('button', { name: /sin restricciones/i }).click();
+  await page.getByRole('checkbox', { name: /Confirmar Completed Welcome/ }).click();
+  await expect(page.locator('.seal h2')).toHaveText('Completed Welcome');
+}
+
+test.describe('motion', () => {
+  test('full effects: the seal plays the GSAP sequence (lazy chunk is fetched)', async ({ page }) => {
+    const chunks: string[] = [];
+    page.on('request', (r) => { if (/assets\/gsap-.*\.js/.test(r.url())) chunks.push(r.url()); });
+    await startGame(page);
+    expect(chunks, 'gsap no debe cargarse antes de necesitarse').toHaveLength(0);
+    await confirmFirstAchievement(page);
+    await expect.poll(() => chunks.length).toBe(1);
+    await expect(page.locator('.seal .ray').first()).toBeVisible();
+  });
+
+  test.describe('prefers-reduced-motion', () => {
+    test.use({ reducedMotion: 'reduce' });
+    test('the seal still appears but GSAP is never loaded and rays are not shown', async ({ page }) => {
+      const chunks: string[] = [];
+      page.on('request', (r) => { if (/assets\/gsap-.*\.js/.test(r.url())) chunks.push(r.url()); });
+      await startGame(page);
+      await confirmFirstAchievement(page);
+      await expect(page.locator('.seal .rays')).toBeHidden();
+      await page.waitForTimeout(500);
+      expect(chunks).toHaveLength(0);
+    });
+  });
+
+  test('fx=off (selector) also skips the sequence', async ({ page }) => {
+    const chunks: string[] = [];
+    page.on('request', (r) => { if (/assets\/gsap-.*\.js/.test(r.url())) chunks.push(r.url()); });
+    await startGame(page);
+    await page.getByRole('combobox', { name: 'Efectos visuales' }).selectOption('off');
+    await confirmFirstAchievement(page);
+    await expect(page.locator('.seal .rays')).toBeHidden();
+    await page.waitForTimeout(500);
+    expect(chunks).toHaveLength(0);
+  });
+});

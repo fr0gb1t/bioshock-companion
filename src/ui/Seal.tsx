@@ -1,30 +1,56 @@
 import { AnimatePresence, motion } from 'motion/react';
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { useGame } from '../store/useGame';
 import { achievementRevealed } from '../engine/select';
 import { useView } from './useView';
+
+const RAYS = 16;
+
+/** ¿Hay que omitir las animaciones? (preferencia del sistema o selector «Efectos: ninguno») */
+const motionOff = (): boolean => matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.dataset.fx === 'off';
+
+/** Secuencia GSAP del sello: abanico de rayos art déco desde el icono + texto escalonado. GSAP se carga bajo demanda. */
+function useSealSequence(ref: React.RefObject<HTMLDivElement | null>, key: string) {
+  useEffect(() => {
+    const el = ref.current; if (!el || motionOff()) return;
+    let dead = false; let kill: (() => void) | undefined;
+    void import('gsap').then(({ gsap }) => {
+      if (dead) return;
+      const rays = el.querySelectorAll('.ray'); const lines = el.querySelectorAll('[data-seq]');
+      const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+      tl.fromTo(rays, { scaleY: 0, opacity: 0 }, { scaleY: 1, opacity: 0.9, duration: 0.45, transformOrigin: '50% 0%', stagger: { each: 0.02, from: 'center' } }, 0.1)
+        .to(rays, { opacity: 0, scaleY: 1.5, duration: 0.9, ease: 'power2.in' }, 0.55)
+        .fromTo(lines, { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.12 }, 0.4);
+      kill = () => { tl.kill(); gsap.set([rays, lines], { clearProps: 'all' }); };
+    });
+    return () => { dead = true; kill?.(); };
+  }, [ref, key]);
+}
 
 /** Sello de logro: usa el icono oficial de Steam; sin confeti. */
 export function SealLayer() {
   const queue = useGame((s) => s.unlockQueue); const shift = useGame((s) => s.shiftUnlock);
   const view = useView(); const head = queue[0];
   useEffect(() => { if (!head) return; const t = setTimeout(shift, 3400); return () => clearTimeout(t); }, [head, shift]);
+  const sealRef = useRef<HTMLDivElement>(null);
+  useSealSequence(sealRef, head ? head.id + head.kind : '');
   const a = head && view?.cat.achievements.find((x) => x.id === head.id);
   const shown = a && view ? achievementRevealed(a, view.ctx, head.kind === 'confirmed') : false;
   return (
     <div className="toast-layer" aria-live="polite">
       <AnimatePresence>
         {head && a && (
-          <motion.div key={head.id + head.kind} className="seal plate-like" role="status"
+          <motion.div ref={sealRef} key={head.id + head.kind} className="seal plate-like" role="status"
             initial={{ opacity: 0, scale: 0.6, rotate: -4 }} animate={{ opacity: 1, scale: 1, rotate: 0 }} exit={{ opacity: 0, y: 30, scale: 0.9 }}
             transition={{ type: 'spring', stiffness: 220, damping: 20 }}>
+            <span className="rays" aria-hidden="true">{Array.from({ length: RAYS }, (_, i) => <span key={i} className="ray-wrap" style={{ transform: `rotate(${(360 / RAYS) * i}deg)` }}><span className="ray" /></span>)}</span>
             <motion.span className="ring" initial={{ opacity: 0, scale: 1.3 }} animate={{ opacity: [0, 1, 0.5], scale: 1 }} transition={{ duration: 1.1 }} />
             <motion.div initial={{ rotateY: 90 }} animate={{ rotateY: 0 }} transition={{ delay: 0.15, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}>
               {a.iconUnlocked && shown ? <img src={a.iconUnlocked} alt="" width={96} height={96} referrerPolicy="no-referrer" /> : <div className="ach-ico ph" style={{ width: 96, height: 96 }}>✦</div>}
             </motion.div>
-            <span className="eyebrow">{head.kind === 'confirmed' ? 'Logro confirmado' : 'Requisitos cumplidos'}</span>
-            <h2>{shown ? a.nameEn : 'Logro secreto'}</h2>
-            {head.kind === 'met' && <span className="dim">Confírmalo en Steam y márcalo como obtenido.</span>}
+            <span data-seq className="eyebrow">{head.kind === 'confirmed' ? 'Logro confirmado' : 'Requisitos cumplidos'}</span>
+            <h2 data-seq>{shown ? a.nameEn : 'Logro secreto'}</h2>
+            {head.kind === 'met' && <span data-seq className="dim">Confírmalo en Steam y márcalo como obtenido.</span>}
           </motion.div>
         )}
       </AnimatePresence>

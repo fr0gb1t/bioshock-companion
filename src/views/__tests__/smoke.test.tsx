@@ -128,6 +128,19 @@ describe('Shell, search and onboarding', () => {
     expect(useGame.getState().saves[0]!.config).toMatchObject({ edition: 'legacy', difficulty: 'hard', spoilers: 'discovery' });
   });
 
+  it.each(['full', 'off'])('SealLayer runs the GSAP sequence without errors when fx=%s and cleans up on unmount', async (fx) => {
+    document.documentElement.dataset.fx = fx;
+    load(fresh('unrestricted'));
+    const a = catalog.achievements.find((x) => x.nameEn === 'Completed Welcome')!;
+    const { container, unmount } = render(<MemoryRouter><SealLayer /></MemoryRouter>);
+    act(() => useGame.getState().toggle('achievement-confirmed', a.id, true));
+    expect(await screen.findByText(a.nameEn)).toBeInTheDocument();
+    expect(container.querySelectorAll('.ray')).toHaveLength(16);
+    await new Promise((r) => setTimeout(r, 50)); // deja resolver el import diferido de gsap
+    expect(() => unmount()).not.toThrow();
+    delete document.documentElement.dataset.fx;
+  });
+
   it('SealLayer renders the pending achievement seal', async () => {
     load(fresh('unrestricted'));
     const a = catalog.achievements.find((x) => x.nameEn === 'Completed Welcome')!;
