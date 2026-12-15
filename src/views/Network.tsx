@@ -1,12 +1,13 @@
 import { AnimatePresence, motion } from 'motion/react';
 import { useMemo, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { visibleCharacters, visibleRelations } from '../engine/select';
 import { Plate } from '../ui/kit';
 import { useView } from '../ui/useView';
 
 /** Red de relaciones: disposición determinista en anillo (orden de fase) con nodos que aparecen al descubrirse. */
 export function Network() {
-  const v = useView(); const [hover, setHover] = useState<string | null>(null);
+  const v = useView(); const nav = useNavigate(); const [hover, setHover] = useState<string | null>(null);
   const chars = useMemo(() => (v ? visibleCharacters(v.cat.characters, v.ctx) : []), [v]);
   const rels = useMemo(() => (v ? visibleRelations(v.cat.relations, new Set(chars.map((c) => c.id)), v.ctx) : []), [v, chars]);
   if (!v) return null;
@@ -19,7 +20,7 @@ export function Network() {
       <p className="lede">Personajes y vínculos descubiertos hasta ahora. La red se construye con tu partida y respeta el modo de spoilers.</p>
       {chars.length === 0 ? <Plate><p className="voice">La red está vacía. Descubre personajes para que aparezcan.</p></Plate> : (
         <Plate flat className="cover">
-          <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Red de relaciones entre personajes" style={{ width: '100%', height: 'auto', maxHeight: '70vh' }}>
+          <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label="Red de relaciones entre personajes" style={{ width: '100%', height: 'auto', maxHeight: '70vh' }}>
             <AnimatePresence>
               {rels.map((r) => { const a = pos.get(r.from)!, b = pos.get(r.to)!; const on = hover === r.from || hover === r.to; return (
                 <motion.g key={r.id} initial={{ opacity: 0 }} animate={{ opacity: hover && !on ? 0.12 : 0.9 }} exit={{ opacity: 0 }}>
@@ -28,7 +29,7 @@ export function Network() {
                 </motion.g>); })}
               {sorted.map((c) => { const p = pos.get(c.id)!; return (
                 <motion.g key={c.id} initial={{ opacity: 0, scale: 0.3 }} animate={{ opacity: hover && hover !== c.id ? 0.5 : 1, scale: 1, x: p.x, y: p.y }} transition={{ type: 'spring', stiffness: 160, damping: 18 }} tabIndex={0} role="button" aria-label={c.nameEs}
-                  onPointerEnter={() => setHover(c.id)} onPointerLeave={() => setHover(null)} onFocus={() => setHover(c.id)} onBlur={() => setHover(null)} style={{ cursor: 'pointer' }}>
+                  onPointerEnter={() => setHover(c.id)} onPointerLeave={() => setHover(null)} onFocus={() => setHover(c.id)} onBlur={() => setHover(null)} onClick={() => nav(`/personajes?c=${c.id}`)} onKeyDown={(e) => e.key === 'Enter' && nav(`/personajes?c=${c.id}`)} style={{ cursor: 'pointer' }}>
                   <rect x={-9} y={-9} width={18} height={18} transform="rotate(45)" fill="#071820" stroke="#f0d78c" strokeWidth={1.5} />
                   <text y={26} textAnchor="middle" fill="#efe3c2" fontSize="14" fontFamily="Josefin Sans">{c.nameEs}</text>
                 </motion.g>); })}

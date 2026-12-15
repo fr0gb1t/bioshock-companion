@@ -1,10 +1,11 @@
 /* Placa art déco: esquinas escalonadas por clip-path + filete de latón */
-.plate { position: relative; overflow: clip; background: linear-gradient(160deg, rgb(18 54 68 / 0.62), rgb(7 24 32 / 0.82)); padding: 1rem 1.2rem;
-  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px);
-  box-shadow: inset 0 0 0 1px var(--brass-lo); transition: box-shadow var(--t-med), background var(--t-med); }
-.plate:hover { box-shadow: inset 0 0 0 1px var(--brass), inset 0 0 30px rgb(201 162 75 / 0.08); }
-.plate.flat:hover { box-shadow: inset 0 0 0 1px var(--brass-lo); }
-.fan { position: absolute; right: -40px; top: -40px; width: 160px; height: 160px; opacity: 0.18; pointer-events: none;
+.plate { position: relative; isolation: isolate; padding: 1.1rem 1.3rem; }
+.plate::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(160deg, rgb(18 54 68 / 0.62), rgb(7 24 32 / 0.82)); box-shadow: inset 0 0 0 1px var(--brass-lo);
+  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px); transition: box-shadow var(--t-med); }
+.plate:hover::before { box-shadow: inset 0 0 0 1px var(--brass), inset 0 0 30px rgb(201 162 75 / 0.08); }
+.plate.flat:hover::before { box-shadow: inset 0 0 0 1px var(--brass-lo); }
+.plate { overflow: visible; } .fan { clip-path: polygon(0 0, 100% 0, 100% 100%); position: absolute; right: -40px; top: -40px; width: 160px; height: 160px; opacity: 0.18; pointer-events: none;
   background: repeating-conic-gradient(from 180deg at 100% 0, var(--brass) 0 2deg, transparent 2deg 10deg); mask: radial-gradient(circle at 100% 0, #000 0 70%, transparent 71%); }
 .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
 .grid.tight { grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
@@ -18,10 +19,10 @@
 .btn { isolation: isolate; } .btn.ghost { border-color: var(--brass-lo); color: var(--paper-dim); } .btn[disabled] { opacity: 0.35; pointer-events: none; }
 .btn.danger { border-color: var(--oxblood); color: #f2b4ae; } .btn.danger::before { background: var(--oxblood); }
 
-.chip { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.65rem; letter-spacing: 0.14em; text-transform: uppercase; padding: 0.12rem 0.5rem; border: 1px solid var(--brass-lo); color: var(--paper-dim); }
+.chip { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.12rem 0.5rem; border: 1px solid var(--brass-lo); color: var(--paper-dim); }
 .chip.warn { border-color: var(--amber); color: var(--amber); } .chip.bad { border-color: var(--oxblood); color: #f2b4ae; } .chip.good { border-color: var(--verdigris); color: var(--verdigris); }
 
-.check { width: 26px; height: 26px; flex: none; border: 1px solid var(--brass); background: rgb(4 13 18 / 0.6); display: grid; place-items: center; position: relative; transition: background var(--t-med), box-shadow var(--t-med); transform: rotate(45deg) scale(0.78); }
+.check { width: 30px; height: 30px; margin: 4px; flex: none; border: 1px solid var(--brass); background: rgb(4 13 18 / 0.6); display: grid; place-items: center; position: relative; transition: background var(--t-med), box-shadow var(--t-med); transform: rotate(45deg) scale(0.78); }
 .check svg { transform: rotate(-45deg); width: 22px; height: 22px; stroke: var(--ink); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .check[aria-checked='true'] { background: var(--brass-hi); box-shadow: 0 0 14px rgb(240 215 140 / 0.55); }
 .check:active { transform: rotate(45deg) scale(0.7); }
@@ -56,3 +57,10 @@ input:focus, select:focus { border-color: var(--brass-hi); outline: none; box-sh
 .tl .node.hot::before { background: var(--brass-hi); box-shadow: 0 0 14px var(--brass); }
 .diff { background: rgb(184 68 59 / 0.12); border-left: 2px solid var(--oxblood); padding: 0.4rem 0.7rem; margin-top: 0.5rem; }
 .before { opacity: 0.7; border-left: 2px solid var(--brass-lo); padding: 0.3rem 0.7rem; margin-top: 0.4rem; }
+
+.plain-btn { all: unset; cursor: pointer; display: block; width: 100%; border-radius: 2px; }
+.plain-btn:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 4px; }
+.banner-error { background: rgb(184 68 59 / 0.25); border-bottom: 1px solid var(--oxblood); padding: 0.5rem var(--pad); display: flex; gap: 1rem; align-items: center; justify-content: space-between; }
+.compact { max-width: none; }
+.item { content-visibility: auto; contain-intrinsic-size: auto 96px; }
+@media (min-width: 1200px) { .compact { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); align-items: start; } }

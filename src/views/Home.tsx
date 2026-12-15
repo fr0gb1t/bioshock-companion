@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { eventTitle } from '../engine/select';
 import { useGame } from '../store/useGame';
 import { Chip, Meter, Plate } from '../ui/kit';
-import { atRiskItems, currentLevel, levelProgress, nextObjectives, overall, recent } from '../ui/stats';
+import { atRiskItems, currentLevel, levelObjectives, levelProgress, nextObjectives, overall, recent } from '../ui/stats';
 import { useView } from '../ui/useView';
 import { collectibleVisibility, maskedName } from '../engine/select';
 import { evaluatePlan } from '../engine/plan';
@@ -15,7 +15,7 @@ export function Home() {
   const next = nextObjectives(v, 4); const risk = atRiskItems(v); const rec = recent(v, 5);
   const plan = evaluatePlan(v.cat.achievements, v.save.config);
   const excluded = plan.items.filter((i) => i.reach === 'excluded').length;
-  const noReturn = v.cat.objectives.filter((x) => x.levelId === lvl.id && x.kind === 'warning' && x.noReturn);
+  const noReturn = levelObjectives(v, lvl.id).filter((x) => x.kind === 'warning' && x.noReturn);
   return (
     <LayoutGroup>
       <h1>Centro de operaciones</h1>
@@ -26,7 +26,7 @@ export function Home() {
           <h2>{lvl.nameEs}</h2>
           <label className="row" style={{ marginTop: '0.6rem' }}><span className="dim">Cambiar nivel</span>
             <select value={lvl.id} onChange={(e) => setCurrentLevel(e.target.value)} aria-label="Nivel actual">
-              {v.cat.levels.map((l) => <option key={l.id} value={l.id}>{l.order}. {l.nameEs}</option>)}
+              {v.cat.levels.filter((l) => v.ctx.mode === 'unrestricted' || l.order <= Math.max(v.ctx.phase, 1) + 1 || l.id === lvl.id).map((l) => <option key={l.id} value={l.id}>{l.order}. {l.nameEs}</option>)}
             </select></label>
           <p className="dim" style={{ marginTop: '0.6rem' }}>{lvl.returnable === 'no' ? 'No se puede volver tras completarlo.' : 'Se puede volver más adelante.'}</p>
         </Plate>

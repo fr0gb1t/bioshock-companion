@@ -12,6 +12,7 @@ export function Discovery() {
     const [kind, ...rest] = key.split(':'); const id = rest.join(':');
     if (kind === 'diary-heard') return `Diario: ${v.cat.collectibles.find((c) => c.id === id)?.nameEs ?? id}`;
     if (kind === 'objective') return v.cat.objectives.find((o) => o.id === id)?.title ?? id;
+    if (kind === 'collectible') return v.cat.collectibles.find((c) => c.id === id)?.nameEs ?? id;
     return key;
   };
   return (

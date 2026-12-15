@@ -2,7 +2,7 @@ import { LayoutGroup, motion } from 'motion/react';
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import type { Achievement, AchievementState } from '../domain/types';
-import { achievementRevealed } from '../engine/select';
+import { achievementRevealed, collectibleVisibility, maskedName } from '../engine/select';
 import { evaluatePlan } from '../engine/plan';
 import { useGame } from '../store/useGame';
 import { Check, Chip, Meter, Plate, Reveal } from '../ui/kit';
@@ -32,7 +32,7 @@ function Row({ a, v }: { a: Achievement; v: View }) {
         <div className="row" style={{ alignItems: 'flex-start', flexWrap: 'nowrap' }}>
           <Icon a={a} locked={!confirmed} hide={!shown} />
           <div style={{ flex: 1, minWidth: 0 }}>
-            <button onClick={() => setOpen((o) => !o)} aria-expanded={open} style={{ all: 'unset', cursor: 'pointer', display: 'block' }}>
+            <button onClick={() => setOpen((o) => !o)} aria-expanded={open} className="plain-btn">
               <h3>{shown ? a.nameEn : 'Logro secreto'}</h3>
               <div className="dim" style={{ fontSize: '0.88rem' }}>{shown ? a.descriptionEn : 'Descúbrelo jugando, o cambia el modo de spoilers para verlo.'}</div>
             </button>
@@ -40,14 +40,14 @@ function Row({ a, v }: { a: Achievement; v: View }) {
               <Chip tone={tone}>{label}</Chip><Chip>{CAT[a.category] ?? a.category}</Chip>{a.missable && <Chip tone="warn">perdible</Chip>}
               {a.editions.length === 1 && <Chip tone="good">solo Legacy</Chip>}{a.globalPercent != null && shown && <Chip>{a.globalPercent}% jugadores</Chip>}
             </div>
-            {p.target > 0 && p.state !== 'not-applicable' && <div className="row"><div style={{ flex: 1 }}><Meter value={p.current} max={p.target} label={`Progreso de ${a.nameEn}`} /></div><span className="dim" style={{ fontSize: '0.8rem' }}>{p.current}/{p.target}</span></div>}
+            {shown && p.target > 0 && p.state !== 'not-applicable' && <div className="row"><div style={{ flex: 1 }}><Meter value={p.current} max={p.target} label={`Progreso de ${a.nameEn}`} /></div><span className="dim" style={{ fontSize: '0.8rem' }}>{p.current}/{p.target}</span></div>}
             <Reveal open={open && shown}>
               <div className="stack" style={{ marginTop: '0.6rem' }}>
                 <div><span className="eyebrow">Cómo conseguirlo</span><p>{a.howTo}</p></div>
                 {a.bestMoment && <div className="m"><b>Momento recomendado:</b> {a.bestMoment}</div>}
                 {a.restrictions.length > 0 && <div><span className="eyebrow">Restricciones</span><ul>{a.restrictions.map((r) => <li key={r.id}>{r.label}</li>)}</ul></div>}
                 {incompat.length > 0 && <div className="m"><b>No compatible en la misma partida con:</b> {incompat.map((x) => x!.nameEn).join(', ')}. <span className="dim">(Distinta dificultad: no verificado si Survivor sin Vita-Cámaras también otorga Brass Balls.)</span></div>}
-                {p.missingIds.length > 0 && p.missingIds.length <= 8 && <div className="m"><b>Pendiente:</b> {p.missingIds.map((id) => <Link key={id} to={`/coleccionables?q=${encodeURIComponent(v.cat.collectibles.find((c) => c.id === id)?.nameEs ?? id)}`} style={{ marginRight: '0.5rem' }}>{v.cat.collectibles.find((c) => c.id === id)?.nameEs ?? id}</Link>)}</div>}
+                {p.missingIds.length > 0 && p.missingIds.length <= 8 && <div className="m"><b>Pendiente:</b> {p.missingIds.map((id) => { const c = v.cat.collectibles.find((x) => x.id === id); const label = c ? (collectibleVisibility(c, v.ctx, false) === 'full' ? c.nameEs : maskedName(c)) : id; return <Link key={id} to={`/coleccionables?q=${encodeURIComponent(label)}`} style={{ marginRight: '0.5rem' }}>{label}</Link>; })}</div>}
                 {p.missingIds.length > 8 && <div className="m"><Link to="/coleccionables?st=pending">Ver {p.missingIds.length} elementos pendientes</Link></div>}
                 {a.note && <div className="m dim">{a.note}</div>}
                 <div className="m dim">Fuentes: {a.sources.map((s) => v.cat.sources.find((x) => x.id === s)).filter(Boolean).slice(0, 4).map((s, i) => <a key={s!.id} href={s!.url} target="_blank" rel="noreferrer">{i ? ', ' : ''}{new URL(s!.url).hostname}</a>)}</div>

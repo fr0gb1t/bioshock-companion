@@ -12,7 +12,7 @@ export function Compact() {
   const lvl = currentLevel(v); const prog = levelProgress(v, lvl.id); const o = overall(v); const risk = atRiskItems(v);
   const items = prog.pending.slice(0, 6);
   return (
-    <div className="stack" style={{ maxWidth: 560, margin: '0 auto' }}>
+    <div className="stack compact">
       <div className="row" style={{ justifyContent: 'space-between' }}><div><span className="eyebrow">Nivel actual</span><h2>{lvl.nameEs}</h2></div><Link className="btn ghost" to="/guia">Guía</Link></div>
       <Meter value={prog.picked} max={prog.total} label="Progreso del nivel" /><span className="dim">{prog.picked}/{prog.total} · logros {o.ach.done}/{o.ach.total}</span>
       {nextObjectives(v, 2).map((x) => <div key={x.id} className="row"><button className="btn" onClick={() => toggle('objective', x.id, true)}>✓</button><span style={{ flex: 1 }}>{x.title}</span></div>)}

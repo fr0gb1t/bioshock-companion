@@ -13,6 +13,7 @@ export const DEFAULT_CONFIG: GameConfig = {
 
 interface GameState {
   ready: boolean;
+  error: string | null;
   catalog: FullCatalog | null;
   saves: Save[];
   activeId: string | null;
@@ -28,6 +29,8 @@ interface GameState {
   setSpoilers: (m: SpoilerMode) => void;
   setCurrentLevel: (id: string | null) => void;
   toggle: (kind: LogEntry['kind'], id: string, on: boolean) => void;
+  toggleMany: (entries: { kind: LogEntry['kind']; id: string; on: boolean }[]) => void;
+  dismissError: () => void;
   revealHint: (id: string) => void;
   undo: () => void;
   redo: () => void;
@@ -36,11 +39,33 @@ interface GameState {
   shiftUnlock: () => void;
 }
 
-const persist = (s: Save) => { void saveStore.put(s); };
-let backupTimer: ReturnType<typeof setTimeout> | undefined;
+/** Derivación compartida por identidad de Save: se calcula una vez por cambio, no una por consumidor. */
+const derivedCache = new WeakMap<Save, ReturnType<typeof deriveAll>>();
+export function deriveCached(save: Save, cat: Catalog): ReturnType<typeof deriveAll> {
+  let d = derivedCache.get(save);
+  if (!d) { d = deriveAll(save, cat); derivedCache.set(save, d); }
+  return d;
+}
+
+/** Escritura con debounce por partida; los errores se exponen al usuario, nunca se tragan. */
+const pending = new Map<string, Save>();
+let flushTimer: ReturnType<typeof setTimeout> | undefined;
+const flush = async () => {
+  const batch = [...pending.values()]; pending.clear();
+  for (const sv of batch) {
+    try { await saveStore.put(sv); useGame.setState({ error: null }); }
+    catch (e) { useGame.setState({ error: `No se pudo guardar la partida (¿almacenamiento lleno?): ${(e as Error).message}. Exporta tu partida como copia.` }); }
+  }
+};
+const persist = (s: Save) => { pending.set(s.id, s); clearTimeout(flushTimer); flushTimer = setTimeout(() => void flush(), 250); };
+if (typeof addEventListener === 'function') {
+  addEventListener('pagehide', () => void flush());
+  document.addEventListener('visibilitychange', () => { if (document.hidden) void flush(); });
+}
+const backupTimers = new Map<string, ReturnType<typeof setTimeout>>();
 const scheduleBackup = (s: Save) => {
-  clearTimeout(backupTimer);
-  backupTimer = setTimeout(() => void saveStore.backup(s), 30_000);
+  clearTimeout(backupTimers.get(s.id));
+  backupTimers.set(s.id, setTimeout(() => void saveStore.backup(s).catch(() => undefined), 30_000));
 };
 
 export const useGame = create<GameState>((set, get) => {
@@ -49,7 +74,7 @@ export const useGame = create<GameState>((set, get) => {
     set((st) => ({ saves: st.saves.map((x) => (x.id === next.id ? next : x)), unlockQueue: queue ? [...st.unlockQueue, ...queue] : st.unlockQueue }));
   };
   const diffUnlocks = (before: Save, after: Save, cat: Catalog) => {
-    const a = deriveAll(before, cat).achievements; const b = deriveAll(after, cat).achievements;
+    const a = deriveCached(before, cat).achievements; const b = deriveCached(after, cat).achievements;
     const out: GameState['unlockQueue'] = [];
     for (const [id, p] of b) {
       const prev = a.get(id)?.state;
@@ -59,11 +84,15 @@ export const useGame = create<GameState>((set, get) => {
     return out;
   };
   return {
-    ready: false, catalog: null, saves: [], activeId: null, unlockQueue: [],
+    ready: false, error: null, catalog: null, saves: [], activeId: null, unlockQueue: [],
     async init() {
-      const [{ catalog }, saves] = await Promise.all([import('../data/catalog'), saveStore.list()]);
-      const last = localStorage.getItem('bioshock:active');
-      set({ catalog, saves, activeId: saves.find((s) => s.id === last)?.id ?? saves[0]?.id ?? null, ready: true });
+      try {
+        const [{ catalog }, saves] = await Promise.all([import('../data/catalog'), saveStore.list()]);
+        const last = localStorage.getItem('bioshock:active');
+        set({ catalog, saves, activeId: saves.find((x) => x.id === last)?.id ?? saves[0]?.id ?? null, ready: true });
+      } catch (e) {
+        set({ ready: true, error: `No se pudo abrir el almacenamiento local: ${(e as Error).message}. Prueba otro navegador o desactiva el modo privado.` });
+      }
     },
     active: () => get().saves.find((s) => s.id === get().activeId) ?? null,
     async createSave(name, config) {
@@ -77,27 +106,35 @@ export const useGame = create<GameState>((set, get) => {
     selectSave(id) { localStorage.setItem('bioshock:active', id); set({ activeId: id }); },
     async deleteSave(id) {
       await saveStore.remove(id);
+      await saveStore.removeBackups(id).catch(() => undefined);
+      if (localStorage.getItem('bioshock:active') === id) localStorage.removeItem('bioshock:active');
       set((st) => { const saves = st.saves.filter((s) => s.id !== id); return { saves, activeId: st.activeId === id ? saves[0]?.id ?? null : st.activeId }; });
     },
     async resetProgress() {
       const s = get().active(); if (!s) return;
       await saveStore.backup(s); // copia antes de borrar
       replace({ ...s, log: [], cursor: 0, achievementDates: {}, hints: {}, updatedAt: Date.now() });
+      set({ unlockQueue: [] });
     },
     setConfig(patch) { const s = get().active(); if (s) replace({ ...s, config: { ...s.config, ...patch }, updatedAt: Date.now() }); },
     setSpoilers(m) { get().setConfig({ spoilers: m }); }, // no toca el log: el progreso real no cambia
     setCurrentLevel(id) { const s = get().active(); if (s) replace({ ...s, currentLevelId: id, updatedAt: Date.now() }); },
-    toggle(kind, id, on) {
+    toggle(kind, id, on) { get().toggleMany([{ kind, id, on }]); },
+    toggleMany(entries) {
       const s = get().active(); const cat = get().catalog; if (!s || !cat) return;
-      const next = appendAction(s, kind, id, on ? 'set' : 'unset');
-      const dates = { ...next.achievementDates };
-      if (kind === 'achievement-confirmed') { if (on) dates[id] = Date.now(); else delete dates[id]; }
+      let next = s; const dates = { ...s.achievementDates };
+      for (const { kind, id, on } of entries) {
+        next = appendAction(next, kind, id, on ? 'set' : 'unset');
+        if (kind === 'achievement-confirmed') { if (on) dates[id] = Date.now(); else delete dates[id]; }
+      }
       const finalSave = { ...next, achievementDates: dates };
-      replace(finalSave, diffUnlocks(s, finalSave, cat));
+      // Solo se celebran logros al MARCAR; desmarcar nunca dispara sellos.
+      replace(finalSave, entries.some((e) => e.on) ? diffUnlocks(s, finalSave, cat) : []);
     },
+    dismissError() { set({ error: null }); },
     revealHint(id) { const s = get().active(); if (!s) return; const cur = s.hints?.[id] ?? 0; if (cur >= 4) return; replace({ ...s, hints: { ...s.hints, [id]: cur + 1 }, updatedAt: Date.now() }); },
-    undo() { const s = get().active(); if (s) replace(undo(s)); },
-    redo() { const s = get().active(); if (s) replace(redo(s)); },
+    undo() { const s = get().active(); if (s) { replace(undo(s)); set({ unlockQueue: [] }); } },
+    redo() { const s = get().active(); if (s) { replace(redo(s)); set({ unlockQueue: [] }); } },
     exportActive() { const s = get().active(); return s ? exportSave(s) : null; },
     async importJson(json) {
       const imported = importSave(json, new Set(get().saves.map((x) => x.id)));
@@ -110,7 +147,7 @@ export const useGame = create<GameState>((set, get) => {
 
 /** Contexto de visibilidad derivado de la partida activa. */
 export function buildViewCtx(save: Save, cat: FullCatalog): { ctx: ViewCtx; derived: ReturnType<typeof deriveAll> } {
-  const derived = deriveAll(save, cat);
+  const derived = deriveCached(save, cat);
   const lvl = cat.levels.findIndex((l) => l.id === save.currentLevelId) + 1;
   const phase = Math.max(derived.reachedPhase, lvl, 0);
   return { derived, ctx: { mode: save.config.spoilers, phase, done: derived.done, knowledge: derived.knowledge } };

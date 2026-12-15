@@ -87,6 +87,9 @@ export const saveStore = {
     await set(`${BACKUP_PREFIX}${save.id}:${Date.now()}-${crypto.randomUUID().slice(0, 6)}`, save);
     for (const old of all.slice(0, Math.max(0, all.length + 1 - MAX_BACKUPS))) await del(old);
   },
+  async removeBackups(id: string): Promise<void> {
+    for (const k of await keys()) if (typeof k === 'string' && k.startsWith(`${BACKUP_PREFIX}${id}:`)) await del(k);
+  },
   async listBackups(id: string): Promise<{ key: string; save: Save }[]> {
     const ks = (await keys()).filter((k): k is string => typeof k === 'string' && k.startsWith(`${BACKUP_PREFIX}${id}:`)).sort().reverse();
     const out: { key: string; save: Save }[] = [];

@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { saveStore } from '../store/persistence';
+import { exportSave, saveStore } from '../store/persistence';
 import { useGame } from '../store/useGame';
 import { Chip, Plate, Reveal } from '../ui/kit';
 import { useView } from '../ui/useView';
@@ -31,7 +31,7 @@ export function Saves() {
             <h2>{x.name}</h2><div className="row" style={{ gap: '0.3rem', margin: '0.4rem 0' }}><Chip>{x.config.edition}</Chip><Chip>{x.config.difficulty}</Chip>{x.id === g.activeId && <Chip tone="good">activa</Chip>}</div>
             <p className="dim" style={{ fontSize: '0.8rem' }}>{x.log.slice(0, x.cursor).length} acciones · actualizada {new Date(x.updatedAt).toLocaleString()}</p>
             <div className="row"><button className="btn" onClick={() => g.selectSave(x.id)} disabled={x.id === g.activeId}>Usar</button>
-              <button className="btn ghost" onClick={() => { g.selectSave(x.id); const j = useGame.getState().exportActive(); if (j) download(`bioshock-${x.name.replace(/\W+/g, '_')}.json`, j); }}>Exportar</button>
+              <button className="btn ghost" onClick={() => download(`bioshock-${x.name.replace(/\W+/g, '_')}.json`, exportSave(x))}>Exportar</button>
               <button className="btn danger" onClick={() => { if (confirm(`¿Eliminar «${x.name}»? Esta acción no se puede deshacer.`)) void g.deleteSave(x.id); }}>Eliminar</button></div>
           </Plate>))}
       </div>
@@ -43,7 +43,7 @@ export function Saves() {
             <div className="stack"><PlanPanel cfg={s.config} />
               <Plate flat><h3>Copias de seguridad e historial</h3>
                 <div className="row" style={{ margin: '0.5rem 0' }}><button className="btn ghost" onClick={async () => { await saveStore.backup(s); setBackups(await saveStore.listBackups(s.id)); }}>Crear copia ahora</button><button className="btn ghost" onClick={async () => setBackups(await saveStore.listBackups(s.id))}>Ver copias</button></div>
-                <Reveal open={backups.length > 0}><ul>{backups.map((b) => <li key={b.key}>{new Date(b.save.updatedAt).toLocaleString()} · {b.save.log.length} acciones <button className="btn ghost" onClick={async () => { await g.importJson(JSON.stringify({ app: 'bioshock-companion', exportVersion: 1, save: { ...b.save, name: `${b.save.name} (copia)` } })); }}>Restaurar como nueva</button></li>)}</ul></Reveal>
+                <Reveal open={backups.length > 0}><ul>{backups.map((b) => <li key={b.key}>{new Date(b.save.updatedAt).toLocaleString()} · {b.save.log.length} acciones <button className="btn ghost" onClick={async () => { try { await g.importJson(JSON.stringify({ app: 'bioshock-companion', exportVersion: 1, save: { ...b.save, id: crypto.randomUUID(), name: `${b.save.name} (copia)` } })); setMsg('Copia restaurada como partida nueva.'); } catch (e) { setMsg(`No se pudo restaurar: ${(e as Error).message}`); } }}>Restaurar como nueva</button></li>)}</ul></Reveal>
                 <p className="eyebrow" style={{ marginTop: '0.8rem' }}>Últimas acciones</p>
                 <ol className="dim" style={{ fontSize: '0.8rem', maxHeight: 160, overflowY: 'auto' }}>{s.log.slice(0, s.cursor).slice(-12).reverse().map((e) => <li key={e.seq}>{e.op === 'set' ? 'Marcado' : 'Desmarcado'} {e.kind} · {e.targetId}</li>)}</ol>
               </Plate>

@@ -20,7 +20,8 @@ export function currentLevel(v: View) {
   return v.cat.levels.find((l) => l.id === v.save.currentLevelId) ?? v.cat.levels[0]!;
 }
 export function levelObjectives(v: View, levelId: string): Objective[] {
-  return v.cat.objectives.filter((o) => o.levelId === levelId && o.phase <= Math.max(v.ctx.phase, 1) + 0).sort((a, b) => a.order - b.order);
+  const all = v.ctx.mode === 'unrestricted';
+  return v.cat.objectives.filter((o) => o.levelId === levelId && (all || o.phase <= Math.max(v.ctx.phase, 1))).sort((a, b) => a.order - b.order);
 }
 export function nextObjectives(v: View, n = 3): Objective[] {
   const lvl = currentLevel(v);

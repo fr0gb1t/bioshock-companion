@@ -1,4 +1,3 @@
-import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import type { Collectible } from '../domain/types';
 import { collectibleVisibility, maskedName } from '../engine/select';
@@ -13,7 +12,7 @@ export const categoryLabel = (c: string) => CAT[c] ?? c;
 const TIERS = ['Zona general', 'Pista', 'Ubicación exacta', 'Referencia visual'] as const;
 
 export function ItemRow({ c, v }: { c: Collectible; v: View }) {
-  const { toggle, revealHint } = useGame.getState();
+  const { toggleMany, revealHint } = useGame.getState();
   const picked = isPicked(v, c); const heard = isHeard(v, c); const [open, setOpen] = useState(false);
   const vis = collectibleVisibility(c, v.ctx, picked);
   if (vis === 'hidden') return null;
@@ -21,22 +20,23 @@ export function ItemRow({ c, v }: { c: Collectible; v: View }) {
   const name = vis === 'masked' ? maskedName(c) : c.nameEs;
   const lvl = v.cat.levels.find((l) => l.id === c.levelId);
   // Desmarcar «recogido» no puede dejar «escuchado» huérfano: también se retira.
-  const setPicked = (on: boolean) => { toggle('collectible', c.id, on); if (!on && heard) toggle('diary-heard', c.id, false); };
-  const setHeard = (on: boolean) => { if (on && !picked) toggle('collectible', c.id, true); toggle('diary-heard', c.id, on); };
+  const setPicked = (on: boolean) => toggleMany([{ kind: 'collectible', id: c.id, on }, ...(!on && heard ? [{ kind: 'diary-heard' as const, id: c.id, on: false }] : [])]);
+  const setHeard = (on: boolean) => toggleMany([...(on && !picked ? [{ kind: 'collectible' as const, id: c.id, on: true }] : []), { kind: 'diary-heard', id: c.id, on }]);
+  const future = vis === 'masked' && c.phase > v.ctx.phase && v.ctx.mode !== 'unrestricted';
   const evs = c.reveals.map((r) => v.cat.events.find((e) => e.id === r.eventId)).filter(Boolean);
   const maxTier = c.hints.visual ? 4 : 3;
   return (
-    <motion.li layout className={`item ${picked ? 'done' : ''}`} style={{ listStyle: 'none' }} transition={{ type: 'spring', stiffness: 380, damping: 34 }}>
+    <li className={`item ${picked ? 'done' : ''}`} style={{ listStyle: 'none' }}>
       <Check checked={picked} onChange={setPicked} label={`${name}: obtenido`} />
       <div>
         <div className="t">{name}{vis === 'full' && c.nameEn !== c.nameEs && <span className="dim" style={{ fontSize: '0.8rem' }}> · {c.nameEn}</span>}</div>
         <div className="row" style={{ gap: '0.35rem', margin: '0.2rem 0' }}>
-          <Chip>{categoryLabel(c.category)}</Chip>{lvl && <Chip>{lvl.nameEs}</Chip>}
+          <Chip>{categoryLabel(c.category)}</Chip>{lvl && !future && <Chip>{lvl.nameEs}</Chip>}
           {c.missable && <Chip tone="warn">perdible</Chip>}{!c.recoverable && <Chip tone="bad">no recuperable</Chip>}
           {c.editions.length === 1 && c.editions[0] === 'legacy' && <Chip tone="good">solo Legacy</Chip>}
           {c.verification !== 'verified' && <Chip>{c.verification === 'probable' ? 'sin contrastar' : 'no verificado'}</Chip>}
         </div>
-        {c.missable && c.missableNote && <div className="m">⚠ {c.missableNote}</div>}
+        {c.missable && c.missableNote && !future && <div className="m">⚠ {c.missableNote}</div>}
         <div className="hintbar" role="group" aria-label="Ayuda para encontrarlo">
           {TIERS.slice(0, maxTier).map((label, i) => (
             <button key={label} className="btn ghost" disabled={tier > i ? false : tier !== i} onClick={() => tier === i && revealHint(c.id)} aria-pressed={tier > i}>{tier > i ? '✓ ' : ''}{label}</button>
@@ -58,7 +58,7 @@ export function ItemRow({ c, v }: { c: Collectible; v: View }) {
             </div>
             <Reveal open={heard && open}>
               <div className="stack" style={{ marginTop: '0.6rem', paddingLeft: '0.7rem', borderLeft: '2px solid var(--brass)' }}>
-                <div className="eyebrow">{c.diary.authorId}</div>
+                <div className="eyebrow">Grabado por {c.diary.authorId}</div>
                 {c.diary.contextNote && <div className="dim">{c.diary.contextNote}</div>}
                 <p className="voice">{c.diary.summary}</p>
                 {c.diary.interpretationAtDiscovery && <div className="m"><b>Lo que entiendes ahora:</b> {c.diary.interpretationAtDiscovery}</div>}
@@ -70,6 +70,6 @@ export function ItemRow({ c, v }: { c: Collectible; v: View }) {
         )}
       </div>
       <span className="dim" style={{ fontSize: '0.7rem' }}>{c.order ? `#${c.order}` : ''}</span>
-    </motion.li>
+    </li>
   );
 }

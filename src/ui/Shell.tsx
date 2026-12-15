@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { MotionConfig, motion } from 'motion/react';
 import { useEffect, useState } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import { canRedo, canUndo } from '../engine/actions';
@@ -20,19 +20,24 @@ export function Shell() {
   const save = useGame((s) => s.saves.find((x) => x.id === s.activeId) ?? null);
   const { undo, redo, setSpoilers } = useGame.getState();
   const [search, setSearch] = useState(false);
-  const [fx, setFx] = useState<'full' | 'low' | 'off'>(() => (localStorage.getItem('bioshock:fx') as 'full' | 'low' | 'off') ?? 'full');
-  const loc = useLocation();
+  const [fx, setFx] = useState<'full' | 'low' | 'off'>(() => { const x = localStorage.getItem('bioshock:fx'); return x === 'low' || x === 'off' ? x : 'full'; });
+  const loc = useLocation(); const error = useGame((s) => s.error); const dismissError = useGame((s) => s.dismissError);
+  useEffect(() => {
+    const t = NAV.find(([to]) => to === loc.pathname)?.[1] ?? (loc.pathname === '/compacto' ? 'Compacto' : 'Archivo');
+    document.title = `${t} · Rapture`; document.querySelector('.page')?.scrollTo(0, 0);
+  }, [loc.pathname]);
   useEffect(() => { document.documentElement.dataset.fx = fx; localStorage.setItem('bioshock:fx', fx); }, [fx]);
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
       const mod = e.ctrlKey || e.metaKey; const t = e.target as HTMLElement;
       if (mod && e.key.toLowerCase() === 'k') { e.preventDefault(); setSearch((v) => !v); }
-      else if (mod && e.key.toLowerCase() === 'z' && !/INPUT|TEXTAREA/.test(t.tagName)) { e.preventDefault(); (e.shiftKey ? useGame.getState().redo : useGame.getState().undo)(); }
+      else if (mod && e.key.toLowerCase() === 'z' && !/INPUT|TEXTAREA|SELECT/.test(t.tagName) && !t.isContentEditable) { e.preventDefault(); (e.shiftKey ? useGame.getState().redo : useGame.getState().undo)(); }
     };
     addEventListener('keydown', h); return () => removeEventListener('keydown', h);
   }, []);
   const compact = loc.pathname === '/compacto';
   return (
+    <MotionConfig reducedMotion={fx === 'off' ? 'always' : 'user'}>
     <div className={`app ${save ? 'has-log' : ''}`}>
       <Ambient fx={fx} />
       <nav className="rail" aria-label="Secciones">
@@ -57,11 +62,13 @@ export function Shell() {
             </label>
           </header>
         )}
+        {error && <div role="alert" className="banner-error"><span>{error}</span><button className="btn ghost" onClick={dismissError}>Cerrar</button></div>}
         <main className="page"><Outlet /></main>
       </div>
       {save && !compact && <aside className="bitacora" aria-label="Bitácora"><Bitacora /></aside>}
       <Search open={search} onClose={() => setSearch(false)} />
       <SealLayer />
     </div>
+    </MotionConfig>
   );
 }

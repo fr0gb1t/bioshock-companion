@@ -2,7 +2,7 @@ import { AnimatePresence, LayoutGroup, motion } from 'motion/react';
 import { useEffect, useRef } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import type { HistoricalEvent } from '../domain/types';
-import { eventTitle, visibleEvents } from '../engine/select';
+import { eventTitle, visibleCharacters, visibleEvents } from '../engine/select';
 import { Chip, Plate, Reveal } from '../ui/kit';
 import { useView, type View } from '../ui/useView';
 
@@ -15,10 +15,11 @@ export function EventCard({ e, v, open, onToggle }: { e: HistoricalEvent; v: Vie
   const prev = e.interpretations.find((i) => i.id === k?.previousInterpretationId);
   const sources = [...v.cat.collectibles.filter((c) => c.reveals.some((r) => r.eventId === e.id)), ...v.cat.objectives.filter((o) => o.reveals.some((r) => r.eventId === e.id))];
   const found = sources.filter((s) => ('diary' in s || 'category' in s) ? v.ctx.done.has(('category' in s && s.category === 'audio-diary') ? `diary-heard:${s.id}` : `collectible:${s.id}`) : v.ctx.done.has(`objective:${s.id}`));
-  const chars = e.characters.map((id) => v.cat.characters.find((c) => c.id === id)).filter(Boolean);
+  const seen = new Set(visibleCharacters(v.cat.characters, v.ctx).map((c) => c.id));
+  const chars = e.characters.filter((id) => seen.has(id)).map((id) => v.cat.characters.find((c) => c.id === id)).filter(Boolean);
   return (
     <Plate className="node" flat>
-      <button onClick={onToggle} aria-expanded={open} className="row" style={{ all: 'unset', cursor: 'pointer', display: 'block', width: '100%' }}>
+      <button onClick={onToggle} aria-expanded={open} className="plain-btn">
         <div className="row" style={{ justifyContent: 'space-between' }}><span className="eyebrow">{e.date.display}</span>{k ? <Chip tone={k.level === 'reinterpreted' ? 'bad' : k.complete ? 'good' : ''}>{LEVEL_ES[k.level]}</Chip> : <Chip>No descubierto</Chip>}</div>
         <h3>{eventTitle(e, v.ctx)}</h3>
       </button>
@@ -39,7 +40,7 @@ export function EventCard({ e, v, open, onToggle }: { e: HistoricalEvent; v: Vie
 
 export function Timeline() {
   const v = useView(); const [sp, setSp] = useSearchParams(); const sel = sp.get('e'); const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => { if (sel) ref.current?.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, [sel]);
+  useEffect(() => { if (sel) ref.current?.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }, [sel]);
   if (!v) return null;
   const list = visibleEvents(v.cat.events, v.ctx).sort((a, b) => a.chronoOrder - b.chronoOrder);
   const known = list.filter((e) => v.ctx.knowledge.has(e.id)).length;

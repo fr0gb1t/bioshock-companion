@@ -2,7 +2,7 @@ import { LayoutGroup, motion } from 'motion/react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import type { Objective } from '../domain/types';
-import { eventTitle } from '../engine/select';
+import { collectibleVisibility, eventTitle, maskedName } from '../engine/select';
 import { useGame } from '../store/useGame';
 import { ItemRow, categoryLabel } from '../ui/ItemRow';
 import { Check, Chip, Meter, Plate, Reveal } from '../ui/kit';
@@ -50,7 +50,7 @@ export function Guide() {
           <div key={act.id}><div className="eyebrow">Acto {act.order}{unrestricted || act.revealPhase <= reach ? ` · ${act.title}` : ''}</div>
             {ls.map((l) => { const p = levelProgress(v, l.id); return (
               <button key={l.id} className="nav" style={{ display: 'grid', gridTemplateColumns: '1fr auto', justifyItems: 'start', width: '100%', fontSize: '0.85rem', textTransform: 'none', letterSpacing: 0, padding: '0.5rem 0.6rem', border: 0, background: l.id === lvl.id ? 'rgb(201 162 75 / 0.14)' : 'none' }} aria-current={l.id === lvl.id ? 'page' : undefined} onClick={() => setSel(l.id)}>
-                <span>{l.order}. {l.nameEs}</span><span className="dim">{p.picked}/{p.total}</span><div style={{ gridColumn: '1 / -1', width: '100%' }}><Meter value={p.picked} max={p.total} /></div></button>); })}
+                <span>{l.order}. {l.nameEs}</span><span className="dim">{p.picked}/{p.total}</span><div style={{ gridColumn: '1 / -1', width: '100%' }}><Meter value={p.picked} max={p.total} label={`Progreso de ${l.nameEs}`} /></div></button>); })}
           </div>); })}
       </nav>
       <div className="stack" key={lvl.id}>
@@ -75,7 +75,7 @@ export function Guide() {
           <h2>Antes de abandonar el nivel</h2>
           {pending.length === 0 ? <p>Todo lo de este nivel está registrado. ✓</p> : <>
             <p>Quedan <b>{pending.length}</b> elementos sin marcar: {Object.entries(pending.reduce<Record<string, number>>((m, c) => ({ ...m, [c.category]: (m[c.category] ?? 0) + 1 }), {})).map(([k, n]) => `${n} ${categoryLabel(k).toLowerCase()}`).join(', ')}.</p>
-            {missable.length > 0 && <p><Chip tone="bad">perdibles</Chip> {missable.map((c) => c.nameEs).join(', ')}</p>}
+            {missable.length > 0 && <p><Chip tone="bad">perdibles</Chip> {missable.map((c) => (collectibleVisibility(c, v.ctx, false) === 'masked' ? maskedName(c) : c.nameEs)).join(', ')}</p>}
             <p className="dim">{lvl.returnable === 'no' ? 'Sin retorno: lo que falte aquí se pierde (hasta una nueva partida).' : 'Se puede volver: lo no perdible podrá recuperarse más tarde.'}</p></>}
           {warnings.filter((w) => w.noReturn).map((w) => <p key={w.id}><Chip tone="bad">sin retorno</Chip> {w.detail}</p>)}
         </Plate>

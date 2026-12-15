@@ -40,9 +40,9 @@ export function ConfigForm({ cfg, onChange }: { cfg: GameConfig; onChange: (p: P
 export function Setup({ onDone }: { onDone?: () => void }) {
   const create = useGame((s) => s.createSave); const nav = useNavigate();
   const [cfg, setCfg] = useState<GameConfig>(DEFAULT_CONFIG); const [name, setName] = useState('Mi partida'); const [profile, setProfile] = useState('max-efficiency');
-  const [level, setLevel] = useState('welcome-to-rapture'); const cat = useGame((s) => s.catalog);
+  const [level, setLevel] = useState('welcome-to-rapture'); const [busy, setBusy] = useState(false); const cat = useGame((s) => s.catalog);
   const pick = (id: string) => { const { label: _l, description: _d, ...rest } = PROFILES[id]!; setProfile(id); setCfg((c) => ({ ...c, ...rest })); };
-  const go = async () => { const id = await create(name, cfg); if (!cfg.startedFresh) useGame.getState().setCurrentLevel(level); onDone?.(); void id; nav('/'); };
+  const go = async () => { if (busy) return; setBusy(true); await create(name, cfg); if (!cfg.startedFresh) useGame.getState().setCurrentLevel(level); onDone?.(); nav('/'); };
   return (
     <div style={{ maxWidth: '100%' }}>
       <h1>Nueva partida</h1>
@@ -54,7 +54,7 @@ export function Setup({ onDone }: { onDone?: () => void }) {
             <button key={id} className="btn ghost" style={{ textAlign: 'left', borderColor: profile === id ? 'var(--brass-hi)' : undefined, color: profile === id ? 'var(--brass-hi)' : undefined }} onClick={() => pick(id)} aria-pressed={profile === id}><b>{p.label}</b><br /><span style={{ textTransform: 'none', letterSpacing: 0 }}>{p.description}</span></button>))}</div></Plate>
           {!cfg.startedFresh && cat && <Plate flat><label className="stack"><span className="eyebrow">¿Dónde estás ahora?</span><select value={level} onChange={(e) => setLevel(e.target.value)}>{cat.levels.map((l) => <option key={l.id} value={l.id}>{l.order}. {l.nameEs}</option>)}</select><span className="dim" style={{ fontSize: '0.8rem' }}>No se marcará nada como obtenido sin tu confirmación.</span></label></Plate>}
         </div>
-        <div className="stack"><Plate flat><ConfigForm cfg={cfg} onChange={(p) => { setProfile('custom'); setCfg((c) => ({ ...c, ...p })); }} /></Plate><PlanPanel cfg={cfg} /><button className="btn" onClick={go}>Comenzar partida</button></div>
+        <div className="stack"><Plate flat><ConfigForm cfg={cfg} onChange={(p) => { setProfile('custom'); setCfg((c) => ({ ...c, ...p })); }} /></Plate><PlanPanel cfg={cfg} /><button className="btn" onClick={go} disabled={busy}>Comenzar partida</button></div>
       </div>
     </div>
   );
