@@ -54,7 +54,7 @@ Hallazgo real de esta fase: el `Suspense` de la carga diferida envolvía todo el
 
 ## No verificado / pendiente
 
-- Safari/WebKit (no se probó; Chromium y Firefox sí).
+- Safari/WebKit: no se probó. Playwright puede ejecutar WebKit, pero en la máquina de desarrollo faltan librerías del sistema que requieren permisos de administrador (`pnpm exec playwright install-deps`). Una vez instaladas, basta añadir el proyecto `webkit` (`devices['Desktop Safari']`) en `playwright.config.ts`.
 - Cobertura de ramas ≥ 80 % (hoy 75,8 %).
 - Auditoría de movimiento reducido y lector de pantalla hechas por revisión de código, no con tecnología asistiva real.
 - El estado del dominio en el panel de Pages seguía en «pending» aunque el sitio ya respondía por HTTPS (ver [DEPLOY.md](./DEPLOY.md)).
