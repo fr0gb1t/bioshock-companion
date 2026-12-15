@@ -1,0 +1,23 @@
+import { LayoutGroup } from 'motion/react';
+import { Link } from 'react-router-dom';
+import { ItemRow } from '../ui/ItemRow';
+import { Chip, Meter } from '../ui/kit';
+import { atRiskItems, currentLevel, levelProgress, nextObjectives, overall } from '../ui/stats';
+import { useGame } from '../store/useGame';
+import { useView } from '../ui/useView';
+
+/** Modo acompañante para segundo monitor/móvil: objetivo, próximos coleccionables, avisos y progreso. */
+export function Compact() {
+  const v = useView(); const toggle = useGame((s) => s.toggle); if (!v) return null;
+  const lvl = currentLevel(v); const prog = levelProgress(v, lvl.id); const o = overall(v); const risk = atRiskItems(v);
+  const items = prog.pending.slice(0, 6);
+  return (
+    <div className="stack" style={{ maxWidth: 560, margin: '0 auto' }}>
+      <div className="row" style={{ justifyContent: 'space-between' }}><div><span className="eyebrow">Nivel actual</span><h2>{lvl.nameEs}</h2></div><Link className="btn ghost" to="/guia">Guía</Link></div>
+      <Meter value={prog.picked} max={prog.total} label="Progreso del nivel" /><span className="dim">{prog.picked}/{prog.total} · logros {o.ach.done}/{o.ach.total}</span>
+      {nextObjectives(v, 2).map((x) => <div key={x.id} className="row"><button className="btn" onClick={() => toggle('objective', x.id, true)}>✓</button><span style={{ flex: 1 }}>{x.title}</span></div>)}
+      {risk.length > 0 && <div className="row">{risk.slice(0, 4).map((c) => <Chip key={c.id} tone="warn">⚠ {c.category === 'audio-diary' ? `Diario ${c.order ?? ''}` : c.nameEs}</Chip>)}</div>}
+      <LayoutGroup><ul style={{ padding: 0, margin: 0 }}>{items.map((c) => <ItemRow key={c.id} c={c} v={v} />)}</ul></LayoutGroup>
+    </div>
+  );
+}

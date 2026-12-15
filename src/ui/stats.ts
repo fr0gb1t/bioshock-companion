@@ -1,0 +1,40 @@
+import type { Collectible, Objective } from '../domain/types';
+import { sourceKeyOf, discoveryOrder } from '../engine/derive';
+import { collectibleVisibility } from '../engine/select';
+import type { View } from './useView';
+
+export const isPicked = (v: View, c: Collectible) => v.ctx.done.has(`collectible:${c.id}`) || v.ctx.done.has(sourceKeyOf(c));
+export const isHeard = (v: View, c: Collectible) => v.ctx.done.has(`diary-heard:${c.id}`);
+
+/** Coleccionables aplicables a la edición de la partida. */
+export const applicable = (v: View) => v.cat.collectibles.filter((c) => c.editions.includes(v.save.config.edition));
+
+export function levelItems(v: View, levelId: string) {
+  return applicable(v).filter((c) => c.levelId === levelId && !c.researchReward);
+}
+export function levelProgress(v: View, levelId: string) {
+  const items = levelItems(v, levelId);
+  return { total: items.length, picked: items.filter((c) => isPicked(v, c)).length, pending: items.filter((c) => !isPicked(v, c)) };
+}
+export function currentLevel(v: View) {
+  return v.cat.levels.find((l) => l.id === v.save.currentLevelId) ?? v.cat.levels[0]!;
+}
+export function levelObjectives(v: View, levelId: string): Objective[] {
+  return v.cat.objectives.filter((o) => o.levelId === levelId && o.phase <= Math.max(v.ctx.phase, 1) + 0).sort((a, b) => a.order - b.order);
+}
+export function nextObjectives(v: View, n = 3): Objective[] {
+  const lvl = currentLevel(v);
+  return levelObjectives(v, lvl.id).filter((o) => o.kind === 'main' && !o.id.startsWith('milestone-') && !v.ctx.done.has(`objective:${o.id}`)).slice(0, n);
+}
+export function atRiskItems(v: View) {
+  const lvl = currentLevel(v);
+  return levelProgress(v, lvl.id).pending.filter((c) => c.missable && collectibleVisibility(c, v.ctx, false) !== 'hidden');
+}
+export function overall(v: View) {
+  const all = applicable(v); const picked = all.filter((c) => isPicked(v, c)).length;
+  const ach = [...v.derived.achievements.values()].filter((a) => a.state !== 'not-applicable');
+  return { items: { done: picked, total: all.length }, ach: { done: ach.filter((a) => a.state === 'confirmed').length, total: ach.length, met: ach.filter((a) => a.state === 'requirements-met').length } };
+}
+export function recent(v: View, n = 5) {
+  return discoveryOrder(v.save, v.cat, v.save.config.edition).slice(-n).reverse();
+}

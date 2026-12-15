@@ -1,0 +1,40 @@
+@import '@fontsource/poiret-one/400.css';
+@import '@fontsource/josefin-sans/400.css';
+@import '@fontsource/josefin-sans/600.css';
+@import '@fontsource/cormorant-garamond/500-italic.css';
+@import '@fontsource/cormorant-garamond/500.css';
+
+:root {
+  /* Abismo */
+  --abyss-0: #040d12;
+  --abyss-1: #071820;
+  --abyss-2: #0c2630;
+  --abyss-3: #123644;
+  --glass: rgb(18 54 68 / 0.55);
+  /* Latón y papel */
+  --brass: #c9a24b;
+  --brass-hi: #f0d78c;
+  --brass-lo: #7d6329;
+  --paper: #efe3c2;
+  --paper-dim: #b9ad8b;
+  --ink: #0b1d25;
+  /* Señales */
+  --oxblood: #b8443b;
+  --verdigris: #4fb39a;
+  --amber: #e8a33d;
+  --sea: #3b8ea5;
+  /* Tipografía */
+  --f-display: 'Poiret One', 'Josefin Sans', system-ui, sans-serif;
+  --f-ui: 'Josefin Sans', system-ui, sans-serif;
+  --f-voice: 'Cormorant Garamond', Georgia, serif;
+  /* Movimiento */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+  --t-fast: 140ms;
+  --t-med: 320ms;
+  --t-slow: 640ms;
+  --pad: clamp(1rem, 2vw, 2rem);
+  --rail: 76px;
+}
+html[data-fx='off'] { --t-fast: 0ms; --t-med: 0ms; --t-slow: 0ms; }
+@media (prefers-reduced-motion: reduce) { :root { --t-fast: 0ms; --t-med: 0ms; --t-slow: 0ms; } }

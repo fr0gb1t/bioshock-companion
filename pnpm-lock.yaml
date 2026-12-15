@@ -8,6 +8,15 @@ importers:
 
   .:
     dependencies:
+      '@fontsource/cormorant-garamond':
+        specifier: ^5.3.1
+        version: 5.3.1
+      '@fontsource/josefin-sans':
+        specifier: ^5.3.1
+        version: 5.3.1
+      '@fontsource/poiret-one':
+        specifier: ^5.3.1
+        version: 5.3.1
       gsap:
         specifier: ^3.15.1
         version: 3.15.1
@@ -336,6 +345,15 @@ packages:
     peerDependenciesMeta:
       '@noble/hashes':
         optional: true
+
+  '@fontsource/cormorant-garamond@5.3.1':
+    resolution: {integrity: sha512-p4s1hwOL1LRi3yttsa53gytDm1PwcBI7ImJ5K/IRtLOxajZCCaQKLsNPE6VBs4e2YL3WkB6vEMon5ocHqPeO6w==}
+
+  '@fontsource/josefin-sans@5.3.1':
+    resolution: {integrity: sha512-wjzZhlR2KVpMXxNiWjF89TpAKiPbz6IRcpJE/7cb9qTb+t8l0dQdLodaLiuTcH5+z/TvqOIHbFIqu5CbuCNXRA==}
+
+  '@fontsource/poiret-one@5.3.1':
+    resolution: {integrity: sha512-7Z6eXNe48NnhnxRvql/0aD2cW1XnOdJJrPFvjwwpVEneMXBt7a4E9Lo2zoc+vW2IzVo9o/30lAuKjU9CRXh+cA==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -1929,6 +1947,12 @@ snapshots:
     optional: true
 
   '@exodus/bytes@1.16.0': {}
+
+  '@fontsource/cormorant-garamond@5.3.1': {}
+
+  '@fontsource/josefin-sans@5.3.1': {}
+
+  '@fontsource/poiret-one@5.3.1': {}
 
   '@img/colour@1.1.0': {}
 

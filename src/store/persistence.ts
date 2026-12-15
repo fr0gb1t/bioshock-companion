@@ -31,6 +31,7 @@ export const saveSchema = z.object({
   createdAt: z.number().finite(), updatedAt: z.number().finite(), config, log: z.array(logEntry).max(MAX_LOG),
   cursor: z.number().int().nonnegative(), currentLevelId: z.string().nullable(),
   achievementDates: z.record(z.string().max(200), z.number().finite()),
+  hints: z.record(z.string().max(200), z.number().int().min(0).max(4)).optional(),
 });
 
 /** Migraciones: cada una lleva de la versión N a N+1. Nunca se descartan partidas. */

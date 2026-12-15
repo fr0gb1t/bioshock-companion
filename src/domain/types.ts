@@ -270,4 +270,6 @@ export interface Save {
   currentLevelId: string | null;
   /** Fecha por logro confirmado. */
   achievementDates: Record<string, number>;
+  /** Nivel de pista revelado (0-4) por coleccionable. */
+  hints?: Record<string, number>;
 }
