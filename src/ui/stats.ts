@@ -1,6 +1,7 @@
 import type { Collectible, Objective } from '../domain/types';
 import { sourceKeyOf, discoveryOrder } from '../engine/derive';
 import { collectibleVisibility } from '../engine/select';
+import { atExitRisk, byAppearance, lostItems, progressOf } from '../engine/lost';
 import type { View } from './useView';
 
 export const isPicked = (v: View, c: Collectible) => v.ctx.done.has(`collectible:${c.id}`) || v.ctx.done.has(sourceKeyOf(c));
@@ -10,7 +11,7 @@ export const isHeard = (v: View, c: Collectible) => v.ctx.done.has(`diary-heard:
 export const applicable = (v: View) => v.cat.collectibles.filter((c) => c.editions.includes(v.save.config.edition));
 
 export function levelItems(v: View, levelId: string) {
-  return applicable(v).filter((c) => c.levelId === levelId && !c.researchReward);
+  return applicable(v).filter((c) => c.levelId === levelId && !c.researchReward).sort(byAppearance(v.cat));
 }
 export function levelProgress(v: View, levelId: string) {
   const items = levelItems(v, levelId);
@@ -31,6 +32,20 @@ export function atRiskItems(v: View) {
   const lvl = currentLevel(v);
   return levelProgress(v, lvl.id).pending.filter((c) => c.missable && collectibleVisibility(c, v.ctx, false) !== 'hidden');
 }
+const visible = (v: View, c: Collectible) => collectibleVisibility(c, v.ctx, false) !== 'hidden';
+
+/** Pendientes de niveles que ya quedaron atrás y a los que no se puede volver (o no son recuperables). */
+export function lostNow(v: View): Collectible[] {
+  const p = progressOf(v.cat, v.ctx.done, v.save.currentLevelId);
+  return lostItems(v.cat, (c) => isPicked(v, c), p, v.save.config.edition).filter((c) => visible(v, c)).sort(byAppearance(v.cat));
+}
+export const lostIds = (v: View): ReadonlySet<string> => new Set(lostNow(v).map((c) => c.id));
+
+/** Lo que se perdería saliendo ahora del nivel actual (sin retorno o no recuperable). */
+export function exitRisk(v: View): Collectible[] {
+  return atExitRisk(v.cat, currentLevel(v).id, (c) => isPicked(v, c), v.save.config.edition).filter((c) => visible(v, c)).sort(byAppearance(v.cat));
+}
+
 export function overall(v: View) {
   const all = applicable(v); const picked = all.filter((c) => isPicked(v, c)).length;
   const ach = [...v.derived.achievements.values()].filter((a) => a.state !== 'not-applicable');

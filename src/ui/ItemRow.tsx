@@ -3,7 +3,7 @@ import type { Collectible } from '../domain/types';
 import { collectibleVisibility, maskedName } from '../engine/select';
 import { useGame } from '../store/useGame';
 import { Check, Chip, Reveal } from './kit';
-import { isHeard, isPicked } from './stats';
+import { isHeard, isPicked, lostIds } from './stats';
 import type { View } from './useView';
 import { useState } from 'react';
 
@@ -14,6 +14,7 @@ const TIERS = ['Zona general', 'Pista', 'Ubicación exacta', 'Referencia visual'
 export function ItemRow({ c, v }: { c: Collectible; v: View }) {
   const { toggleMany, revealHint } = useGame.getState();
   const picked = isPicked(v, c); const heard = isHeard(v, c); const [open, setOpen] = useState(false);
+  const lostSet = lostIds(v);
   const vis = collectibleVisibility(c, v.ctx, picked);
   if (vis === 'hidden') return null;
   const isDiary = c.category === 'audio-diary'; const tier = v.save.hints?.[c.id] ?? 0;
@@ -32,7 +33,7 @@ export function ItemRow({ c, v }: { c: Collectible; v: View }) {
         <div className="t">{name}{vis === 'full' && c.nameEn !== c.nameEs && <span className="dim" style={{ fontSize: '0.8rem' }}> · {c.nameEn}</span>}</div>
         <div className="row" style={{ gap: '0.35rem', margin: '0.2rem 0' }}>
           <Chip>{categoryLabel(c.category)}</Chip>{lvl && !future && <Chip>{lvl.nameEs}</Chip>}
-          {c.missable && <Chip tone="warn">perdible</Chip>}{!c.recoverable && <Chip tone="bad">no recuperable</Chip>}
+          {lostSet.has(c.id) && <Chip tone="bad">perdido: ya saliste del nivel</Chip>}{c.missable && !lostSet.has(c.id) && <Chip tone="warn">perdible</Chip>}{!c.recoverable && <Chip tone="bad">no recuperable</Chip>}
           {c.editions.length === 1 && c.editions[0] === 'legacy' && <Chip tone="good">solo Legacy</Chip>}
           {c.verification !== 'verified' && <Chip>{c.verification === 'probable' ? 'sin contrastar' : 'no verificado'}</Chip>}
         </div>

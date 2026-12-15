@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { eventTitle } from '../engine/select';
 import { useGame } from '../store/useGame';
 import { Chip, Meter, Plate } from '../ui/kit';
-import { atRiskItems, currentLevel, levelObjectives, levelProgress, nextObjectives, overall, recent } from '../ui/stats';
+import { atRiskItems, exitRisk, lostNow, currentLevel, levelObjectives, levelProgress, nextObjectives, overall, recent } from '../ui/stats';
 import { useView } from '../ui/useView';
 import { collectibleVisibility, maskedName } from '../engine/select';
 import { evaluatePlan } from '../engine/plan';
@@ -12,7 +12,7 @@ export function Home() {
   const v = useView(); const { setCurrentLevel, toggle } = useGame.getState();
   if (!v) return null;
   const lvl = currentLevel(v); const prog = levelProgress(v, lvl.id); const o = overall(v);
-  const next = nextObjectives(v, 4); const risk = atRiskItems(v); const rec = recent(v, 5);
+  const next = nextObjectives(v, 4); const risk = atRiskItems(v); const leaving = exitRisk(v); const lost = lostNow(v); const rec = recent(v, 5);
   const plan = evaluatePlan(v.cat.achievements, v.save.config);
   const excluded = plan.items.filter((i) => i.reach === 'excluded').length;
   const noReturn = levelObjectives(v, lvl.id).filter((x) => x.kind === 'warning' && x.noReturn);
@@ -48,6 +48,13 @@ export function Home() {
           {noReturn.map((w) => <p key={w.id} style={{ marginTop: '0.5rem' }}><Chip tone="bad">sin retorno</Chip> {w.detail}</p>)}
           {risk.length === 0 && noReturn.length === 0 ? <p className="dim" style={{ marginTop: '0.5rem' }}>Nada perdible pendiente en este nivel.</p> :
             risk.map((c) => <p key={c.id} style={{ margin: '0.4rem 0 0' }}><Chip tone="warn">perdible</Chip> {collectibleVisibility(c, v.ctx, false) === 'masked' ? maskedName(c) : c.nameEs}{c.missableNote ? <span className="dim"> — {c.missableNote}</span> : null}</p>)}
+                {leaving.length > 0 && <div role="alert" className="stack" style={{ marginTop: '0.8rem' }}>
+          <p style={{ margin: 0 }}><Chip tone="bad">antes de salir</Chip> Si dejas <b>{lvl.nameEs}</b> ahora, perderás {leaving.length === 1 ? 'este elemento' : `estos ${leaving.length} elementos`}{lvl.returnable === 'no' ? ' (el nivel no tiene retorno)' : ' (no se pueden recuperar)'}:</p>
+          <ul style={{ margin: 0 }}>{leaving.map((c) => <li key={c.id}>{collectibleVisibility(c, v.ctx, false) === 'masked' ? maskedName(c) : c.nameEs}</li>)}</ul>
+        </div>}
+        {lost.length > 0 && <div className="stack" style={{ marginTop: '0.8rem' }}>
+          <p style={{ margin: 0 }}><Chip tone="bad">ya perdidos</Chip> {lost.length} elemento(s) de niveles que dejaste atrás{v.save.config.edition === 'original' ? '' : ' (podrías recuperarlos en Nueva Partida+)'}. <Link to="/coleccionables?st=lost">Verlos</Link></p>
+        </div>}
         </Plate>
         <Plate>
           <span className="eyebrow">Mi objetivo del 100 %</span>

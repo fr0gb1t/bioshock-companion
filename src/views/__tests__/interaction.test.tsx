@@ -96,3 +96,26 @@ describe('Home and Saves', () => {
     expect(await screen.findByText('Mi partida de prueba')).toBeInTheDocument();
   });
 });
+
+describe('Home: lost and about-to-lose collectibles', () => {
+  it('warns before leaving a no-return level with pending items', () => {
+    load({ ...fresh({ edition: 'legacy', spoilers: 'unrestricted' }), currentLevelId: 'rapture-central-control' });
+    wrap(<Home />);
+    const alert = screen.getByRole('alert');
+    expect(within(alert).getByText(/antes de salir/i)).toBeInTheDocument();
+    expect(within(alert).getByText(/la vita cámara/i)).toBeInTheDocument();
+  });
+
+  it('lists items left behind in a no-return level once the player is past it', () => {
+    load({ ...fresh({ edition: 'legacy', spoilers: 'unrestricted' }), currentLevelId: 'olympus-heights' });
+    wrap(<Home />);
+    expect(screen.getByText(/ya perdidos/i)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /verlos/i })).toHaveAttribute('href', '/coleccionables?st=lost');
+  });
+
+  it('shows no loss warnings at the start of the game', () => {
+    load(fresh({ edition: 'legacy' }));
+    wrap(<Home />);
+    expect(screen.queryByText(/ya perdidos/i)).not.toBeInTheDocument();
+  });
+});
