@@ -30,7 +30,7 @@ Cada tarea la revisó un subagente independiente (modelo Sonnet) y no se avanzó
 
 ## Pruebas end-to-end (Playwright, Chromium y Firefox)
 
-`pnpm e2e` construye la app, la sirve en el puerto 4180 y ejecuta 9 escenarios en cada navegador (**18 pruebas, todas en verde**):
+`pnpm e2e` construye la app, la sirve en el puerto 4180 y ejecuta 9 pruebas en cada navegador (los 4 anchos de pantalla cuentan como 4 de ellas; **18 en total, todas en verde**):
 
 - asistente → guía → escuchar un diario → la cronología lo inserta → deshacer lo retira;
 - el progreso sobrevive a una recarga (IndexedDB);

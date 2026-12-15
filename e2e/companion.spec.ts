@@ -8,6 +8,21 @@ test.beforeEach(async ({ page }) => {
 });
 test.afterEach(async ({ page }) => { expect(errors.get(page), 'errores de consola/página').toEqual([]); });
 
+/** Espera de forma determinista a que el guardado (con debounce) llegue a IndexedDB. */
+async function waitForSaved(page: Page, needle: string) {
+  await expect.poll(() => page.evaluate((n) => new Promise<boolean>((resolve) => {
+    const open = indexedDB.open('keyval-store');
+    open.onerror = () => resolve(false);
+    open.onsuccess = () => {
+      const db = open.result;
+      if (!db.objectStoreNames.contains('keyval')) { db.close(); return resolve(false); }
+      const all = db.transaction('keyval').objectStore('keyval').getAll();
+      all.onsuccess = () => { db.close(); resolve(JSON.stringify(all.result).includes(n)); };
+      all.onerror = () => { db.close(); resolve(false); };
+    };
+  }), needle), { timeout: 5000 }).toBe(true);
+}
+
 async function startGame(page: Page) {
   await page.goto('/');
   await expect(page.getByRole('heading', { name: /nueva partida/i })).toBeVisible();
@@ -39,7 +54,7 @@ test('progress survives a reload (IndexedDB)', async ({ page }) => {
   await page.getByRole('link', { name: 'Archivo', exact: true }).click();
   await page.getByRole('checkbox', { name: 'Diario de audio n.º 1: escuchado' }).click();
   await expect(page.getByText('Nochevieja sola').first()).toBeVisible();
-  await page.waitForTimeout(600); // debounce de guardado (250 ms)
+  await waitForSaved(page, 'diary-heard');
   await page.reload();
   await page.getByRole('link', { name: 'Archivo', exact: true }).click();
   await expect(page.getByText('Nochevieja sola').first()).toBeVisible();
@@ -50,7 +65,7 @@ test('changing spoiler mode keeps progress and reveals names only when unrestric
   await page.getByRole('link', { name: 'Archivo', exact: true }).click();
   await expect(page.getByText('Diario de audio n.º 2', { exact: true }).first()).toBeVisible();
   await page.getByRole('button', { name: /sin restricciones/i }).click();
-  await expect(page.getByText('Diario de audio n.º 2', { exact: true }).first()).toHaveCount(0);
+  await expect(page.getByText('Diario de audio n.º 2', { exact: true })).toHaveCount(0);
   await page.getByRole('button', { name: /descubrimiento/i }).click();
   await expect(page.getByText('Diario de audio n.º 2', { exact: true }).first()).toBeVisible();
 });
@@ -76,7 +91,8 @@ for (const [name, width, height] of [['mobile', 390, 844], ['laptop', 1280, 800]
     await startGame(page);
     for (const route of ['/', '/guia', '/cronologia', '/coleccionables', '/logros', '/personajes', '/relaciones', '/compacto']) {
       await page.goto(route);
-      await expect(page.locator('main.page')).toBeVisible();
+      await expect(page.locator('main.page h1').first()).toBeVisible(); // la vista real, no el «Cargando…»
+      await expect(page.getByRole('status')).toHaveCount(0);
       const m = await page.evaluate(() => {
         const doc = document.documentElement; const main = document.querySelector('.app')!.getBoundingClientRect();
         return { overflow: doc.scrollWidth - doc.clientWidth, appWidth: Math.round(main.width), vw: doc.clientWidth };
@@ -87,11 +103,16 @@ for (const [name, width, height] of [['mobile', 390, 844], ['laptop', 1280, 800]
   });
 }
 
-test('keyboard: Ctrl+Z undoes the last action and focus ring is visible on checks', async ({ page }) => {
+test('keyboard: Space toggles a check, its focus ring is visible, Ctrl+Z undoes', async ({ page }) => {
   await startGame(page);
   await page.getByRole('link', { name: 'Archivo', exact: true }).click();
   const check = page.getByRole('checkbox', { name: 'Diario de audio n.º 1: obtenido' });
   await check.focus();
+  // Un usuario llega con el teclado: Shift+Tab y Tab activan :focus-visible (el focus() por script no).
+  await page.keyboard.press('Shift+Tab');
+  await page.keyboard.press('Tab');
+  await expect(check).toBeFocused();
+  await expect(check, 'el control enfocado debe mostrar un contorno').not.toHaveCSS('outline-style', 'none');
   await page.keyboard.press('Space');
   await expect(page.getByText('Nochevieja sola').first()).toBeVisible();
   await page.locator('body').click({ position: { x: 5, y: 5 } });
