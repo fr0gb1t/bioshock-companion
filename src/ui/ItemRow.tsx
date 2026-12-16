@@ -12,7 +12,7 @@ export const categoryLabel = (c: string) => CAT[c] ?? c;
 const TIERS = ['Zona general', 'Pista', 'Ubicación exacta', 'Referencia visual'] as const;
 
 export function ItemRow({ c, v }: { c: Collectible; v: View }) {
-  const { toggleMany, revealHint } = useGame.getState();
+  const { toggleMany, revealHint, setCollapsed } = useGame.getState();
   const picked = isPicked(v, c); const heard = isHeard(v, c); const [open, setOpen] = useState(false);
   const lostSet = lostIds(v);
   const vis = collectibleVisibility(c, v.ctx, picked);
@@ -21,11 +21,13 @@ export function ItemRow({ c, v }: { c: Collectible; v: View }) {
   const name = vis === 'masked' ? maskedName(c) : c.nameEs;
   const lvl = v.cat.levels.find((l) => l.id === c.levelId);
   // Desmarcar «recogido» no puede dejar «escuchado» huérfano: también se retira.
-  const setPicked = (on: boolean) => toggleMany([{ kind: 'collectible', id: c.id, on }, ...(!on && heard ? [{ kind: 'diary-heard' as const, id: c.id, on: false }] : [])]);
+  const setPicked = (on: boolean) => { setCollapsed(c.id, null); toggleMany([{ kind: 'collectible', id: c.id, on }, ...(!on && heard ? [{ kind: 'diary-heard' as const, id: c.id, on: false }] : [])]); };
   const setHeard = (on: boolean) => toggleMany([...(on && !picked ? [{ kind: 'collectible' as const, id: c.id, on: true }] : []), { kind: 'diary-heard', id: c.id, on }]);
   const future = vis === 'masked' && c.phase > v.ctx.phase && v.ctx.mode !== 'unrestricted';
   const evs = c.reveals.map((r) => v.cat.events.find((e) => e.id === r.eventId)).filter(Boolean);
   const maxTier = c.hints.visual ? 4 : 3;
+  // Lo obtenido se pliega solo; el jugador puede abrirlo o cerrar cualquier ayuda ya revelada.
+  const collapsed = v.save.collapsed?.[c.id] ?? picked;
   return (
     <li className={`item ${picked ? 'done' : ''}`} style={{ listStyle: 'none' }}>
       <Check checked={picked} onChange={setPicked} label={`${name}: obtenido`} />
@@ -37,20 +39,23 @@ export function ItemRow({ c, v }: { c: Collectible; v: View }) {
           {c.editions.length === 1 && c.editions[0] === 'legacy' && <Chip tone="good">solo Legacy</Chip>}
           {c.verification !== 'verified' && <Chip>{c.verification === 'probable' ? 'sin contrastar' : 'no verificado'}</Chip>}
         </div>
-        {c.missable && c.missableNote && !future && <div className="m">⚠ {c.missableNote}</div>}
-        <div className="hintbar" role="group" aria-label="Ayuda para encontrarlo">
-          {TIERS.slice(0, maxTier).map((label, i) => (
-            <button key={label} className="btn ghost" disabled={tier > i ? false : tier !== i} onClick={() => tier === i && revealHint(c.id)} aria-pressed={tier > i}>{tier > i ? '✓ ' : ''}{label}</button>
-          ))}
-        </div>
-        <Reveal open={tier > 0}>
-          <div className="hint">
-            {tier >= 1 && <div><b>Zona:</b> {c.hints.zone}</div>}
-            {tier >= 2 && <div><b>Pista:</b> {c.hints.hint}</div>}
-            {tier >= 3 && <div><b>Exacto:</b> {c.hints.exact}</div>}
-            {tier >= 4 && c.hints.visual && <img src={c.hints.visual.src} alt={c.hints.visual.alt} loading="lazy" style={{ maxWidth: '100%' }} />}
-          </div>
-        </Reveal>
+        {(tier > 0 || picked) && <button type="button" className="btn ghost" aria-expanded={!collapsed} aria-label={`${collapsed ? 'Mostrar' : 'Ocultar'} ayuda de ${name}`} onClick={() => setCollapsed(c.id, !collapsed)}>{collapsed ? 'Mostrar ayuda' : 'Ocultar ayuda'}</button>}
+        {!(collapsed && (tier > 0 || picked)) && <>
+            {c.missable && c.missableNote && !future && <div className="m">⚠ {c.missableNote}</div>}
+            <div className="hintbar" role="group" aria-label="Ayuda para encontrarlo">
+              {TIERS.slice(0, maxTier).map((label, i) => (
+                <button key={label} className="btn ghost" disabled={tier > i ? false : tier !== i} onClick={() => tier === i && revealHint(c.id)} aria-pressed={tier > i}>{tier > i ? '✓ ' : ''}{label}</button>
+              ))}
+            </div>
+            <Reveal open={tier > 0}>
+              <div className="hint">
+                {tier >= 1 && <div><b>Zona:</b> {c.hints.zone}</div>}
+                {tier >= 2 && <div><b>Pista:</b> {c.hints.hint}</div>}
+                {tier >= 3 && <div><b>Exacto:</b> {c.hints.exact}</div>}
+                {tier >= 4 && c.hints.visual && <img src={c.hints.visual.src} alt={c.hints.visual.alt} loading="lazy" style={{ maxWidth: '100%' }} />}
+              </div>
+            </Reveal>
+        </>}
         {isDiary && c.diary && (
           <>
             <div className="row" style={{ marginTop: '0.5rem', gap: '0.5rem' }}>

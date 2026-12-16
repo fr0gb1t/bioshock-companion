@@ -274,4 +274,6 @@ export interface Save {
   achievementDates: Record<string, number>;
   /** Nivel de pista revelado (0-4) por coleccionable. */
   hints?: Record<string, number>;
+  /** Ayuda plegada (true) o abierta (false) a mano. Sin entrada: plegada solo si ya está obtenido. */
+  collapsed?: Record<string, boolean>;
 }

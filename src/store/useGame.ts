@@ -32,6 +32,8 @@ interface GameState {
   toggleMany: (entries: { kind: LogEntry['kind']; id: string; on: boolean }[]) => void;
   dismissError: () => void;
   revealHint: (id: string) => void;
+  /** null vuelve al comportamiento automático. */
+  setCollapsed: (id: string, collapsed: boolean | null) => void;
   undo: () => void;
   redo: () => void;
   exportActive: () => string | null;
@@ -118,7 +120,7 @@ export const useGame = create<GameState>((set, get) => {
     async resetProgress() {
       const s = get().active(); if (!s) return;
       await saveStore.backup(s); // copia antes de borrar
-      replace({ ...s, log: [], cursor: 0, achievementDates: {}, hints: {}, updatedAt: Date.now() });
+      replace({ ...s, log: [], cursor: 0, achievementDates: {}, hints: {}, collapsed: {}, updatedAt: Date.now() });
       set({ unlockQueue: [] });
     },
     setConfig(patch) { const s = get().active(); if (s) replace({ ...s, config: { ...s.config, ...patch }, updatedAt: Date.now() }); },
@@ -137,6 +139,11 @@ export const useGame = create<GameState>((set, get) => {
       replace(finalSave, entries.some((e) => e.on) ? diffUnlocks(s, finalSave, cat) : []);
     },
     dismissError() { set({ error: null }); },
+    setCollapsed(id, collapsed) {
+      const s = get().active(); if (!s) return;
+      const rest = Object.fromEntries(Object.entries(s.collapsed ?? {}).filter(([k]) => k !== id));
+      replace({ ...s, collapsed: collapsed === null ? rest : { ...rest, [id]: collapsed }, updatedAt: Date.now() });
+    },
     revealHint(id) { const s = get().active(); if (!s) return; const cur = s.hints?.[id] ?? 0; if (cur >= 4) return; replace({ ...s, hints: { ...s.hints, [id]: cur + 1 }, updatedAt: Date.now() }); },
     undo() { const s = get().active(); if (s) { replace(undo(s)); set({ unlockQueue: [] }); } },
     redo() { const s = get().active(); if (s) { replace(redo(s)); set({ unlockQueue: [] }); } },

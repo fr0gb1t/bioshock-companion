@@ -11,9 +11,12 @@ import type { View } from './useView';
 const WHERE: Readonly<Record<string, string>> = Object.assign({}, ...CHECKPOINTS.map((cp) => cp.where));
 
 export function Pending({ items, v }: { items: Collectible[]; v: View }) {
-  const toggleMany = useGame((s) => s.toggleMany);
+  const toggleMany = useGame((s) => s.toggleMany); const setCollapsed = useGame((s) => s.setCollapsed);
   // Desmarcar no puede dejar un diario «escuchado» huérfano.
-  const setPicked = (c: Collectible, on: boolean) => toggleMany([{ kind: 'collectible', id: c.id, on }, ...(!on && isHeard(v, c) ? [{ kind: 'diary-heard' as const, id: c.id, on: false }] : [])]);
+  const setPicked = (c: Collectible, on: boolean) => {
+    setCollapsed(c.id, null);
+    toggleMany([{ kind: 'collectible', id: c.id, on }, ...(!on && isHeard(v, c) ? [{ kind: 'diary-heard' as const, id: c.id, on: false }] : [])]);
+  };
   return (
     <ul className="stop-list">
       {items.map((c) => {
@@ -21,7 +24,7 @@ export function Pending({ items, v }: { items: Collectible[]; v: View }) {
         return (
           <li key={c.id} className={picked ? 'done' : ''}>
             <Check checked={picked} onChange={(on) => setPicked(c, on)} label={`${c.nameEs}: obtenido`} />
-            <span><b>{c.nameEs}</b><span className="dim"> {WHERE[c.id] ?? c.hints.exact}</span></span>
+            <span><b>{c.nameEs}</b>{!picked && <span className="dim"> {WHERE[c.id] ?? c.hints.exact}</span>}</span>
           </li>
         );
       })}
