@@ -12,7 +12,7 @@ const MAX_LOG = 100_000;
 
 const logEntry = z.object({
   seq: z.number().int().positive(), at: z.number().finite(),
-  kind: z.enum(['objective', 'collectible', 'diary-heard', 'photo', 'achievement-confirmed', 'phase', 'violation']),
+  kind: z.enum(['objective', 'collectible', 'diary-heard', 'photo', 'achievement-confirmed', 'phase', 'violation', 'habit']),
   targetId: z.string().min(1).max(200), op: z.enum(['set', 'unset']),
 });
 

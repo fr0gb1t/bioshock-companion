@@ -12,7 +12,7 @@ import type { SpoilerMode } from '../domain/types';
 
 const NAV = [
   ['/', 'Centro', 'home'], ['/guia', 'Guía', 'guide'], ['/cronologia', 'Historia', 'history'], ['/descubrimiento', 'Diario', 'discover'],
-  ['/coleccionables', 'Archivo', 'items'], ['/logros', 'Logros', 'trophy'], ['/personajes', 'Personas', 'people'], ['/relaciones', 'Red', 'net'],
+  ['/coleccionables', 'Archivo', 'items'], ['/logros', 'Logros', 'trophy'], ['/rutinas', 'Rutinas', 'discover'], ['/personajes', 'Personas', 'people'], ['/relaciones', 'Red', 'net'],
   ['/partidas', 'Partidas', 'saves'],
 ] as const;
 

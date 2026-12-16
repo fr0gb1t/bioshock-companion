@@ -87,3 +87,9 @@ Alcance: axe y las pruebas de hover cubren texto en reposo y hover de botones. N
 - Auditoría de movimiento reducido y lector de pantalla hechas por revisión de código, no con tecnología asistiva real.
 - El estado del dominio en el panel de Pages seguía en «pending» aunque el sitio ya respondía por HTTPS (ver [DEPLOY.md](./DEPLOY.md)).
 - Datos con certeza limitada: ver [UNCERTAINTIES.md](./UNCERTAINTIES.md).
+
+## Rutinas y coleccionables perdibles (diciembre 2026)
+
+- **Rutinas** (`src/data/habits.ts`, vista `/rutinas`, panel en Inicio): hackeos (contador hasta 50), un hackeo de cada tipo, fotos de investigación (derivadas del archivo), foto de máximo grado por sujeto, munición inventada, mejora de armas y Little Sisters. El avance se guarda como acciones `habit` en el registro, por lo que se puede deshacer y exportar. Los logros enlazados se validan contra el catálogo en las pruebas; los objetivos (50 hackeos) salen de la descripción oficial del logro.
+- **Perdibles** (`src/engine/lost.ts`): orden de aparición, aviso antes de salir de un nivel y lista de lo ya perdido. Solo cuentan como salida el cambio de nivel actual o el hito de nivel completado.
+- Pruebas: 182 unitarias y 68 end-to-end (34 por navegador).

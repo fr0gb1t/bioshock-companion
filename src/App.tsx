@@ -5,6 +5,7 @@ import { Shell } from './ui/Shell';
 const Home = lazy(() => import('./views/Home').then((m) => ({ default: m.Home })));
 const Guide = lazy(() => import('./views/Guide').then((m) => ({ default: m.Guide })));
 const Collectibles = lazy(() => import('./views/Collectibles').then((m) => ({ default: m.Collectibles })));
+const Habits = lazy(() => import('./views/Habits').then((m) => ({ default: m.Habits })));
 const Achievements = lazy(() => import('./views/Achievements').then((m) => ({ default: m.Achievements })));
 const Timeline = lazy(() => import('./views/Timeline').then((m) => ({ default: m.Timeline })));
 const Discovery = lazy(() => import('./views/Discovery').then((m) => ({ default: m.Discovery })));
@@ -37,6 +38,7 @@ export default function App() {
           <Route path="cronologia" element={<Gate><Timeline /></Gate>} />
           <Route path="descubrimiento" element={<Gate><Discovery /></Gate>} />
           <Route path="coleccionables" element={<Gate><Collectibles /></Gate>} />
+          <Route path="rutinas" element={<Gate><Habits /></Gate>} />
           <Route path="logros" element={<Gate><Achievements /></Gate>} />
           <Route path="personajes" element={<Gate><Characters /></Gate>} />
           <Route path="relaciones" element={<Gate><Network /></Gate>} />

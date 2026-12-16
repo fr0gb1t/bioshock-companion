@@ -247,7 +247,7 @@ export interface GameConfig {
   startedFresh: boolean;
 }
 
-export type ActionKind = 'objective' | 'collectible' | 'diary-heard' | 'photo' | 'achievement-confirmed' | 'phase' | 'violation';
+export type ActionKind = 'objective' | 'collectible' | 'diary-heard' | 'photo' | 'achievement-confirmed' | 'phase' | 'violation' | 'habit';
 
 export interface LogEntry {
   seq: number;

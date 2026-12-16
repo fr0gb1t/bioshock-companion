@@ -7,12 +7,13 @@ import { atRiskItems, exitRisk, lostNow, currentLevel, levelObjectives, levelPro
 import { useView } from '../ui/useView';
 import { collectibleVisibility, maskedName } from '../engine/select';
 import { evaluatePlan } from '../engine/plan';
+import { habitsFor } from './Habits';
 
 export function Home() {
   const v = useView(); const { setCurrentLevel, toggle } = useGame.getState();
   if (!v) return null;
   const lvl = currentLevel(v); const prog = levelProgress(v, lvl.id); const o = overall(v);
-  const next = nextObjectives(v, 4); const risk = atRiskItems(v); const leaving = exitRisk(v); const lost = lostNow(v); const rec = recent(v, 5);
+  const next = nextObjectives(v, 4); const risk = atRiskItems(v); const habits = habitsFor(v).filter((x) => !x.p.complete).slice(0, 4); const leaving = exitRisk(v); const lost = lostNow(v); const rec = recent(v, 5);
   const plan = evaluatePlan(v.cat.achievements, v.save.config);
   const excluded = plan.items.filter((i) => i.reach === 'excluded').length;
   const noReturn = levelObjectives(v, lvl.id).filter((x) => x.kind === 'warning' && x.noReturn);
@@ -55,6 +56,13 @@ export function Home() {
         {lost.length > 0 && <div className="stack" style={{ marginTop: '0.8rem' }}>
           <p style={{ margin: 0 }}><Chip tone="bad">ya perdidos</Chip> {lost.length} elemento(s) de niveles que dejaste atrás{v.save.config.edition === 'original' ? '' : ' (podrías recuperarlos en Nueva Partida+)'}. <Link to="/coleccionables?st=lost">Verlos</Link></p>
         </div>}
+        </Plate>
+        <Plate>
+          <span className="eyebrow">Rutinas pendientes</span>
+          {habits.length === 0 ? <p className="dim" style={{ marginTop: '0.5rem' }}>No tienes rutinas pendientes.</p> :
+            <div className="stack" style={{ marginTop: '0.5rem' }}>{habits.map(({ h, p }) => (
+              <div key={h.id}><div className="row" style={{ justifyContent: 'space-between' }}><span>{h.title}</span><b>{p.done}/{p.total}</b></div><Meter value={p.done} max={Math.max(p.total, 1)} label={h.title} /></div>))}</div>}
+          <Link className="btn" to="/rutinas" style={{ marginTop: '0.6rem' }}>Abrir rutinas</Link>
         </Plate>
         <Plate>
           <span className="eyebrow">Mi objetivo del 100 %</span>

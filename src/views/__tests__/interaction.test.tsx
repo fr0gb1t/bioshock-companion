@@ -6,6 +6,7 @@ import type { Save } from '../../domain/types';
 import { DEFAULT_CONFIG, useGame } from '../../store/useGame';
 import { Ambient } from '../../ui/Ambient';
 import { Achievements } from '../Achievements';
+import { Habits } from '../Habits';
 import { Home } from '../Home';
 import { Saves } from '../Saves';
 import { Setup } from '../Setup';
@@ -117,5 +118,36 @@ describe('Home: lost and about-to-lose collectibles', () => {
     load(fresh({ edition: 'legacy' }));
     wrap(<Home />);
     expect(screen.queryByText(/ya perdidos/i)).not.toBeInTheDocument();
+  });
+});
+
+describe('Habits view', () => {
+  const doneKeys = () => new Set(useGame.getState().saves[0]!.log.slice(0, useGame.getState().saves[0]!.cursor).filter((e) => e.op === 'set').map((e) => `${e.kind}:${e.targetId}`));
+
+  it('counter adds one and five, subtracts, and undo restores', () => {
+    load(fresh({ edition: 'legacy' }));
+    wrap(<Habits />);
+    fireEvent.click(screen.getByRole('button', { name: /sumar cinco a hackeos exitosos/i }));
+    expect(screen.getByText('5 / 50')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /sumar uno a hackeos exitosos/i }));
+    expect(screen.getByText('6 / 50')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /restar uno a hackeos exitosos/i }));
+    expect(screen.getByText('5 / 50')).toBeInTheDocument();
+    act(() => useGame.getState().undo());
+    expect(screen.getByText('6 / 50')).toBeInTheDocument();
+    expect(doneKeys().has('habit:hacks-total#6')).toBe(true);
+  });
+
+  it('checklist step is saved as a habit action', () => {
+    load(fresh({ edition: 'legacy' }));
+    wrap(<Habits />);
+    fireEvent.click(screen.getByRole('checkbox', { name: /torreta/i }));
+    expect(doneKeys().has('habit:hack-types:turret')).toBe(true);
+  });
+
+  it('Home lists pending habits with a link to the view', () => {
+    load(fresh({ edition: 'legacy' }));
+    wrap(<Home />);
+    expect(screen.getByRole('link', { name: /abrir rutinas/i })).toHaveAttribute('href', '/rutinas');
   });
 });
