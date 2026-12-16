@@ -1,0 +1,307 @@
+{
+ "EV-ryan-nacimiento": {
+  "title": "Andrew Ryan is born in the Russian Empire",
+  "note": "Information from outside BioShock 1 (novel/DLC/other). Wikipedia confirms his origin in the Russian Empire, with no date.",
+  "date.display": "1911 according to sources outside BS1; BS1 gives no date",
+  "place": "Russian Empire"
+ },
+ "EV-ryan-huida": {
+  "title": "The Russian Revolution ruins Ryan's family; he emigrates to the US",
+  "date.display": "No date in the sources consulted",
+  "place": "Russia / United States"
+ },
+ "EV-rapture-fundacion": {
+  "title": "Ryan founds Rapture after World War II",
+  "note": "Wikipedia (BioShock) says 'built in the 1940s'.",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "A chance accident. Ryan presents himself as a visionary fleeing the parasites of the surface.",
+  "place": "Rapture"
+ },
+ "EV-mcdonagh-conoce-ryan": {
+  "title": "Bill McDonagh meets Ryan and joins the project",
+  "date.display": "Before or during construction",
+  "place": "The surface"
+ },
+ "EV-rapture-completada": {
+  "title": "Construction of the city is completed",
+  "date.display": "1951 (fan source)",
+  "place": "Rapture"
+ },
+ "EV-prohibicion-superficie": {
+  "title": "Ryan bans contact with the surface; smuggling is punished",
+  "note": "The ban is VERIFIED. That the death penalty applies to smuggling is PROBABLE, based on the audio diary title.",
+  "date.display": "1950s",
+  "place": "Rapture"
+ },
+ "EV-fontaine-contrabando": {
+  "title": "Frank Fontaine sets up a smuggling ring from Fontaine Fisheries",
+  "date.display": "1950s",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "Fontaine was a gangster who rivaled Ryan, now dead.",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "A gangster from the past.",
+  "place": "Neptune's Bounty"
+ },
+ "EV-fontaine-base-pobres": {
+  "title": "Fontaine gains power among the lower classes",
+  "date.display": "1950s",
+  "place": "Rapture"
+ },
+ "EV-tenenbaum-babosa": {
+  "title": "Tenenbaum discovers the sea slug that produces ADAM",
+  "date.display": "1950s",
+  "place": "Rapture"
+ },
+ "EV-fontaine-recluta-cientificos": {
+  "title": "Fontaine recruits Tenenbaum and Suchong; Fontaine Futuristics is born",
+  "date.display": "1950s",
+  "interpretations.0.title": "Initial interpretation",
+  "interpretations.0.text": "A gangster from the past."
+ },
+ "EV-plasmidos-mercado": {
+  "title": "Plasmids and Gene Tonics go on sale; demand for ADAM soars",
+  "date.display": "1950s"
+ },
+ "EV-little-sisters-creacion": {
+  "title": "Mass production of ADAM by implanting slugs in orphaned girls (Little Sisters)",
+  "date.display": "1950s, before Fontaine's fall",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "A scientist protects the girls. Atlas insists they are not children.",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "Atlas says they are not children.",
+  "interpretations.2.title": "Initial interpretation",
+  "interpretations.2.text": "Savior."
+ },
+ "EV-masha-reclutada": {
+  "title": "Masha, daughter of Mariska Lutz, ends up in the Little Sister program",
+  "date.display": "No date"
+ },
+ "EV-sullivan-investiga": {
+  "title": "Sullivan (head of security) investigates the smuggling ring",
+  "date.display": "Before the raid on Fontaine"
+ },
+ "EV-jasmine-embarazo": {
+  "title": "A hidden pregnancy in Ryan's circle",
+  "fullTitle": "Jasmine Jolene, Ryan's lover, gets pregnant and sells the embryo",
+  "date.display": "Before 1958; exact year disputed",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "Ryan's lover finds out she is pregnant.",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "Ryan's crime of passion.",
+  "interpretations.2.title": "Reinterpreted",
+  "interpretations.2.text": "She was Jack's mother.",
+  "interpretations.2.whatChanged": "She was Jack's mother.",
+  "place": "Eve's Garden"
+ },
+ "EV-jack-creacion": {
+  "title": "A secret genetic project",
+  "fullTitle": "Jack is developed with accelerated aging and mental conditioning (Suchong and Tenenbaum, commissioned by Fontaine)",
+  "date.display": "Between the pregnancy and the trip to the surface",
+  "interpretations.0.title": "What you know",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "Savior.",
+  "interpretations.0.text": "No details yet."
+ },
+ "EV-jack-superficie": {
+  "title": "A secret trip to the surface",
+  "fullTitle": "Jack is smuggled to the surface with false memories",
+  "date.display": "Before 1960",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "No details yet."
+ },
+ "EV-jasmine-asesinato": {
+  "title": "The death of Jasmine Jolene",
+  "fullTitle": "Ryan murders Jasmine Jolene",
+  "date.display": "No date",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "Ryan is capable of killing his lover.",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "Ryan's crime of passion.",
+  "interpretations.2.title": "Reinterpreted",
+  "interpretations.2.text": "She was Jack's mother.",
+  "interpretations.2.whatChanged": "She was Jack's mother.",
+  "place": "Eve's Garden"
+ },
+ "EV-fontaine-redada": {
+  "title": "Raid on Fontaine",
+  "fullTitle": "Raid on Fontaine: he is presumed dead after a shootout",
+  "note": "Wikipedia (Atlas) gives 'late 1958'; Wikipedia (BioShock) mentions a shootout with police.",
+  "date.display": "Late 1958",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "Fontaine was a gangster who rivaled Ryan, now dead.",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "Ally.",
+  "interpretations.2.title": "Initial interpretation",
+  "interpretations.2.text": "Presumed dead.",
+  "interpretations.3.title": "Reinterpreted",
+  "interpretations.3.text": "He faked it.",
+  "interpretations.3.whatChanged": "He faked it.",
+  "interpretations.4.title": "Confirmed"
+ },
+ "EV-ryan-confisca-ff": {
+  "title": "Ryan seizes Fontaine Futuristics and the Little Sisters",
+  "date.display": "After the raid",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "Ryan breaks his own creed by seizing a private company.",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "Ryan, antagonist.",
+  "interpretations.2.title": "Reinterpreted",
+  "interpretations.2.text": "He is still a tyrant, but not the manipulator.",
+  "interpretations.2.whatChanged": "He is still a tyrant, but not the manipulator."
+ },
+ "EV-suchong-cambia-bando": {
+  "title": "Suchong goes to work for Ryan",
+  "date.display": "After Fontaine's 'death'"
+ },
+ "EV-big-daddies": {
+  "title": "Ryan creates the Big Daddies to protect the Little Sisters",
+  "date.display": "After taking control of the Little Sisters"
+ },
+ "EV-atlas-aparece": {
+  "title": "'Atlas' appears, leader of the poor against Ryan",
+  "date.display": "Late 1958, after Fontaine's apparent death",
+  "interpretations.0.title": "Initial interpretation",
+  "interpretations.0.text": "Ally.",
+  "place": "Apollo Square"
+ },
+ "EV-nochevieja-1958": {
+  "title": "New Year's Eve 1958: attack at the Kashmir Restaurant. The civil war begins",
+  "fullTitle": "New Year's Eve 1958: attack by Atlas's followers (Kashmir Restaurant). The civil war begins",
+  "date.display": "December 31, 1958",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "A party cut short by a catastrophe.",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "Ally.",
+  "interpretations.2.title": "Reinterpreted",
+  "interpretations.2.text": "Fontaine ordered the attack behind the mask of Atlas.",
+  "interpretations.2.whatChanged": "Fontaine ordered the attack behind the mask of Atlas.",
+  "place": "Kashmir Restaurant"
+ },
+ "EV-guerra-civil": {
+  "title": "Civil war: splicers on both sides, social collapse",
+  "date.display": "From New Year's Eve 1958 to 1960",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "Ryan is the antagonist: he believes Jack is an agent from the surface.",
+  "place": "Rapture"
+ },
+ "EV-diane-con-atlas": {
+  "title": "Diane McClintock after the New Year's Eve attack",
+  "fullTitle": "Diane McClintock, disfigured in the attack, joins Atlas",
+  "place": "Apollo Square"
+ },
+ "EV-diane-muerte": {
+  "title": "Diane McClintock dies during a raid",
+  "note": "The corpse is VERIFIED; that she died in the raid is PROBABLE, based on the audio diary title.",
+  "place": "Apollo Square"
+ },
+ "EV-culpepper": {
+  "title": "Anna Culpepper criticizes Ryan; Sullivan asks whether to get rid of her",
+  "date.display": "No date"
+ },
+ "EV-represion-ryan": {
+  "title": "Ryan displays and executes 'genetic traitors' (pillars in Hephaestus, hangings in Apollo Square)",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "Ryan is a tyrant.",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "Ryan, antagonist.",
+  "interpretations.2.title": "Reinterpreted",
+  "interpretations.2.text": "He is still a tyrant, but not the manipulator.",
+  "interpretations.2.whatChanged": "He is still a tyrant, but not the manipulator.",
+  "place": "Apollo Square"
+ },
+ "EV-suchong-muerte": {
+  "title": "A Big Daddy kills Suchong in his clinic",
+  "date.display": "Before 1960",
+  "place": "Suchong's Free Clinic"
+ },
+ "EV-1960-avion": {
+  "title": "Jack's plane goes down in the Atlantic",
+  "fullTitle": "Jack reads a letter containing 'would you kindly' and causes the plane to crash",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "A chance accident. Ryan presents himself as a visionary fleeing the parasites of the surface.",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "Accident.",
+  "place": "Atlantic Ocean"
+ },
+ "EV-1960-llegada": {
+  "title": "Jack descends to Rapture; Atlas contacts him by radio",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "A friendly survivor with an Irish accent who asks for help to save his family.",
+  "place": "Welcome to Rapture"
+ },
+ "EV-1960-steinman": {
+  "title": "Jack kills Dr. Steinman",
+  "place": "Medical Pavilion"
+ },
+ "EV-1960-wilkins": {
+  "title": "Peach Wilkins accuses Jack of working for Fontaine and ambushes him",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "A splicer's paranoia.",
+  "place": "Neptune's Bounty"
+ },
+ "EV-1960-submarino": {
+  "title": "Destruction of Atlas's family's submarine",
+  "fullTitle": "Ryan destroys the submarine where Atlas's family supposedly was",
+  "interpretations.0.title": "What you know",
+  "interpretations.0.text": "Ryan murders an innocent family; Atlas has legitimate reasons for revenge.",
+  "interpretations.1.title": "Initial interpretation",
+  "interpretations.1.text": "Atlas asks for help to save his family.",
+  "interpretations.2.title": "Initial interpretation",
+  "interpretations.2.text": "Ally.",
+  "interpretations.3.title": "Initial interpretation",
+  "interpretations.3.text": "Ryan murders them.",
+  "interpretations.4.title": "Reinterpreted",
+  "interpretations.4.text": "Probably Fontaine's invention.",
+  "interpretations.4.whatChanged": "Probably Fontaine's invention.",
+  "place": "Smuggler's Hideout"
+ },
+ "EV-1960-langford": {
+  "title": "Ryan poisons the trees of Arcadia and gasses Julie Langford",
+  "interpretations.0.title": "Initial interpretation",
+  "interpretations.0.text": "Ryan, antagonist.",
+  "interpretations.1.title": "Reinterpreted",
+  "interpretations.1.text": "He is still a tyrant, but not the manipulator.",
+  "interpretations.1.whatChanged": "He is still a tyrant, but not the manipulator.",
+  "place": "Arcadia"
+ },
+ "EV-1960-cohen": {
+  "title": "Sander Cohen forces Jack to complete his masterpiece with photos of his former disciples",
+  "place": "Fort Frolic"
+ },
+ "EV-1960-ryan-muerte": {
+  "title": "The death of Andrew Ryan",
+  "fullTitle": "Ryan uses the control phrase on Jack and orders Jack to kill him with a golf club",
+  "place": "Rapture Central Control"
+ },
+ "EV-1960-revelacion-fontaine": {
+  "title": "Atlas reveals himself as Frank Fontaine and leaves Jack to the security bots",
+  "place": "Rapture Central Control"
+ },
+ "EV-1960-tenenbaum-rescate": {
+  "title": "Tenenbaum rescues Jack and undoes part of the conditioning",
+  "place": "Olympus Heights"
+ },
+ "EV-1960-code-yellow": {
+  "title": "The “Code Yellow” attack",
+  "fullTitle": "Fontaine triggers 'Code Yellow' against Jack; Lot 192 neutralizes it",
+  "place": "Olympus Heights"
+ },
+ "EV-1960-big-daddy": {
+  "title": "Jack becomes a Big Daddy so a Little Sister will lead him to Fontaine",
+  "place": "Point Prometheus"
+ },
+ "EV-1960-fontaine-muerte": {
+  "title": "Fontaine, transformed by ADAM, is stabbed to death by the Little Sisters",
+  "place": "Fontaine's Lair"
+ },
+ "EV-epilogo-bueno": {
+  "title": "An ending: Jack's choice regarding the Little Sisters (rescue)",
+  "fullTitle": "Good ending: Jack takes the Little Sisters to the surface, adopts five and dies an old man surrounded by them",
+  "date.display": "Decades after 1960"
+ },
+ "EV-epilogo-malo": {
+  "title": "An ending: Jack's choice regarding the Little Sisters (harvest)",
+  "fullTitle": "Bad ending: Jack harvests the Little Sisters and, with splicers, seizes a submarine carrying nuclear weapons",
+  "date.display": "After 1960"
+ }
+}

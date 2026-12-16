@@ -18,7 +18,6 @@ out('SOURCES.md', s);
 let u = '# Incertidumbres y conflictos entre fuentes\n\n> Generado por `pnpm docs:gen` desde `src/data/conflicts.json`.\n\nNivel de certeza: **VERIFICADO** (≥2 fuentes concordantes o fuente oficial), **PROBABLE** (1 fuente fiable o inferencia razonable), **NO_VERIFICADO** (sin fuente suficiente; la app lo marca como tal).\n\n';
 for (const c of conflicts) u += `### ${c.id} · ${c.tema} — ${c.certeza}\n\n${c.detalle}\n\nFuentes: ${c.fuentes?.length ? c.fuentes.map((f) => `\`${f}\``).join(', ') : '—'}\n\n`;
 u += `## Incertidumbres de producto (no cubiertas por conflictos de historia)\n
-- **¿Survivor sin Vita-Cámaras también otorga Brass Balls?** NO VERIFICADO. El planificador lo muestra como aviso y asume 2 partidas.
 - **Brought a Wrench to a Gun Fight (Legacy)**: Steam dice «solo llave, plásmidos y torretas hackeadas para daño directo». No se verificó si la cámara de investigación está permitida.
 - **Valedictorian y Prolific Photographer**: criterio impreciso en las fuentes; el progreso se estima y se marca como tal.
 - **Íconos de los 3 logros nuevos de Legacy**: la CDN de Steam responde 404; la app muestra un marcador. Se corrige añadiendo los hashes de ícono en \`research/01-logros.json\` y ejecutando \`pnpm catalog\` cuando Valve los publique.

@@ -1,0 +1,1348 @@
+{
+ "plasmid-electro-bolt": {
+  "method": "Bienvenido a Rapture: Jardín de las Recolectoras (Lounge); nv2 Arcadia 120; nv3 Hephaestus 150",
+  "hints.hint": "Bienvenido a Rapture: Jardín de las Recolectoras (Lounge); nv2 Arcadia 120; nv3 Hephaestus 150",
+  "hints.exact": "Bienvenido a Rapture: Jardín de las Recolectoras (Lounge); nv2 Arcadia 120; nv3 Hephaestus 150"
+ },
+ "diary-new-year-s-eve-alone": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Bienvenido a Rapture — Sobre una mesa en la zona inundada del Kashmir Restaurant.",
+  "hints.hint": "Sobre una mesa en la zona inundada del Kashmir Restaurant.",
+  "hints.exact": "Después de encontrar el revólver, entra en el Kashmir Restaurant. La entrada de diario está sobre una mesa en la zona inundada, cerca de la estatua de abajo.",
+  "diary.contextNote": "Grabado por Diane McClintock la noche del ataque de Nochevieja en el Kashmir Restaurant; la grabación captura el momento mismo del atentado."
+ },
+ "diary-hole-in-bathroom-wall": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Bienvenido a Rapture — En la pared del fondo del baño del Kashmir.",
+  "hints.hint": "En la pared del fondo del baño del Kashmir.",
+  "hints.exact": "Sube al piso superior del restaurante y ve al baño de \"Dames\". La entrada de diario está sobre un montón de escombros al fondo de la sala."
+ },
+ "plasmid-incinerate": {
+  "method": "Pabellón médico: Eternal Flame Crematorium (oficina de arriba); nv2 FF; nv3 Olympus Heights",
+  "hints.hint": "Pabellón médico: Eternal Flame Crematorium (oficina de arriba); nv2 FF; nv3 Olympus Heights",
+  "hints.exact": "Pabellón médico: Eternal Flame Crematorium (oficina de arriba); nv2 FF; nv3 Olympus Heights"
+ },
+ "plasmid-telekinesis": {
+  "method": "Pabellón médico: Jardín de las Recolectoras dentro de Dandy Dental (Telekinesis Testing), junto al diario Ensayos de Telequinesis",
+  "hints.hint": "Pabellón médico: Jardín de las Recolectoras dentro de Dandy Dental (Telekinesis Testing), junto a la entrada de diario Ensayos de Telequinesis",
+  "hints.exact": "Pabellón médico: Jardín de las Recolectoras dentro de Dandy Dental (Telekinesis Testing), junto a la entrada de diario Ensayos de Telequinesis"
+ },
+ "plasmid-enrage": {
+  "method": "Pabellón médico: comprar en el Jardín de las Recolectoras (60 ADAM)",
+  "hints.hint": "Pabellón médico: comprar en el Jardín de las Recolectoras (60 ADAM)",
+  "hints.exact": "Pabellón médico: comprar en el Jardín de las Recolectoras (60 ADAM)"
+ },
+ "little-sister-medical-pavilion-1": {
+  "method": "Derrotar al Big Daddy asociado (Gorila) y rescatar o cosechar",
+  "hints.hint": "Gorila (solo la 2ª tiene BD; la 1ª se resuelve tras Steinman)",
+  "hints.exact": "Gorila (solo la 2ª tiene BD; la 1ª se resuelve tras Steinman)"
+ },
+ "little-sister-medical-pavilion-2": {
+  "method": "Derrotar al Big Daddy asociado (Gorila) y rescatar o cosechar",
+  "hints.hint": "Gorila (solo la 2ª tiene BD; la 1ª se resuelve tras Steinman)",
+  "hints.exact": "Gorila (solo la 2ª tiene BD; la 1ª se resuelve tras Steinman)"
+ },
+ "reel-behind-the-pitch": {
+  "hints.hint": "Junto al Jardín de las Recolectoras del Lounge",
+  "hints.exact": "Junto al Jardín de las Recolectoras del Lounge"
+ },
+ "tonic-hacker-s-delight": {
+  "nameEs": "Deleite de pirata",
+  "hints.hint": "Eternal Flame Crematorium: incinera el cadáver del horno (el tónico aparece entre las cenizas); comprable (20) en NB",
+  "hints.exact": "Eternal Flame Crematorium: incinera el cadáver del horno (el tónico aparece entre las cenizas); comprable (20) en NB"
+ },
+ "tonic-security-expert": {
+  "nameEs": "Segurata"
+ },
+ "diary-released-today": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Vestíbulo",
+  "hints.hint": "en el mostrador de recepción.",
+  "hints.exact": "En el vestíbulo, acércate al mostrador de recepción bajo las escaleras. La entrada de diario está en ese mostrador, cerca de unas flores moradas."
+ },
+ "tonic-wrench-jockey": {
+  "nameEs": "Rompecráneos"
+ },
+ "diary-adam-s-changes": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Acceso de emergencia",
+  "hints.hint": "sobre el escritorio.",
+  "hints.exact": "Al entrar en el Acceso de emergencia verás un escritorio justo delante, bajo una luz. La entrada de diario está sobre el escritorio.",
+  "reveals.0.text": "Serie de Steinman (Cambios de ADAM, Mayor exigencia, El Picasso de la cirugía, Simetría, Afrodita camina, No es lo que ella quería...)"
+ },
+ "tonic-speedy-hacker": {
+  "nameEs": "Pirata veloz",
+  "hints.hint": "Painless Dental, mismo escritorio que la entrada de diario Los plásmidos son la pintura; comprable (20) desde Arcadia",
+  "hints.exact": "Painless Dental, mismo escritorio que la entrada de diario Los plásmidos son la pintura; comprable (20) desde Arcadia"
+ },
+ "diary-higher-standards": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Pabellón médico",
+  "hints.hint": "cerca de la entrada (a cirugía), en la pared.",
+  "hints.exact": "Cuando pulses el control de la puerta y entres en la sala posterior al vestíbulo, encontrarás la entrada de diario justo delante, junto a una camilla ensangrentada.",
+  "reveals.0.text": "Serie de Steinman (Cambios de ADAM, Mayor exigencia, El Picasso de la cirugía, Simetría, Afrodita camina, No es lo que ella quería...)"
+ },
+ "tonic-static-discharge": {
+  "nameEs": "Descarga estática",
+  "hints.hint": "Surgery Foyer, pasillo siguiente a la entrada de diario Simetría (suelo, frente a la pared que hace cortocircuito)",
+  "hints.exact": "Surgery Foyer, pasillo siguiente a la entrada de diario Simetría (suelo, frente a la pared que hace cortocircuito)"
+ },
+ "diary-parasite-expectations": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Pabellón médico",
+  "hints.hint": "en el mostrador de Enwell Life and Health Group.",
+  "hints.exact": "Frente a la torreta, volviendo hacia el cartel “Is Your Family Protected”, hay un mostrador de recepción con esta entrada de diario encima."
+ },
+ "tonic-armored-shell": {
+  "nameEs": "Casco blindado",
+  "hints.hint": "Jardín de las Recolectoras (20 ADAM), primera disponibilidad en el Pabellón médico",
+  "hints.exact": "Jardín de las Recolectoras (20 ADAM), primera disponibilidad en el Pabellón médico"
+ },
+ "diary-love-for-science": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Pabellón médico",
+  "hints.hint": "cerca de la Health Station.",
+  "hints.exact": "Dobla la esquina desde la torreta y entra en la zona pequeña con una Health Station y un cartel grande sobre plásmidos. La entrada de diario está sobre un arcón, en el rincón derecho bajo el cartel.",
+  "reveals.0.text": "Pasión por la ciencia"
+ },
+ "tonic-eve-link": {
+  "nameEs": "Enlace EVE",
+  "hints.hint": "Jardín de las Recolectoras (20) desde el Pabellón médico",
+  "hints.exact": "Jardín de las Recolectoras (20) desde el Pabellón médico"
+ },
+ "diary-limits-of-imagination": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Pabellón médico",
+  "hints.hint": "a la izquierda de la entrada de Twilight Fields Funeral Homes.",
+  "hints.exact": "Ve a la izquierda desde esta sala y sigue los carteles de servicios funerarios. La entrada de diario está cerca de la puerta congelada de Twilight Fields, colgada de la pared junto a un cartel informativo sobre el Pabellón médico."
+ },
+ "diary-vandalism": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Un hueco inundado con máquinas expendedoras.",
+  "hints.hint": "Un hueco inundado con máquinas expendedoras.",
+  "hints.exact": "Ahora ve al extremo derecho de esta gran sala y entra en la pequeña sala inundada con dos máquinas expendedoras. La entrada de diario está en una silla cerca del Circus of Values.",
+  "diary.interpretationAtDiscovery": "Enseña que Ryan vigila y castiga cualquier infracción, aun pequeña, y que el pirateo existe como práctica entre los ciudadanos."
+ },
+ "diary-freezing-pipes": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Pabellón médico",
+  "hints.hint": "en la entrada congelada de la zona de servicios dentales.",
+  "hints.exact": "Ve al fondo de la sala grande y baja las escaleras hacia la zona de servicios dentales. La entrada de diario está encima del montículo helado del pasillo."
+ },
+ "diary-surgery-s-picasso": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en la entrada, cerca del monumento conmemorativo.",
+  "hints.exact": "Entra en el Eternal Flame Crematorium y gira a la izquierda hacia la foto de Winston Hoffner. La entrada de diario está debajo del soporte de la foto.",
+  "reveals.0.text": "Serie de Steinman (Cambios de ADAM, Mayor exigencia, El Picasso de la cirugía, Simetría, Afrodita camina, No es lo que ella quería...)"
+ },
+ "diary-enrage-trial": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en un rincón de la sala principal.",
+  "hints.exact": "Vuelve a la zona de abajo de la sala grande y derrite el hielo que bloquea el paso a la zona de servicios dentales. En Kure-All, cruza la puerta central y entra en la sala alicatada. Justo enfrente hay una mesa de operaciones ensangrentada y la entrada de diario está en el suelo, a su lado.",
+  "reveals.0.text": "Suchong registra un ensayo clínico para Fontaine Futuristics, el lote 44, con un sujeto llamado Roland Wallace. Lo bautiza '¡Enfurecer!' por su efecto. En cuanto el sujeto empieza a gritar, el doctor pide a una enfermera que lo sujete, y la grabación termina con su descontrol.",
+  "diary.summary": "Suchong registra un ensayo clínico para Fontaine Futuristics, el lote 44, con un sujeto llamado Roland Wallace. Lo bautiza '¡Enfurecer!' por su efecto. En cuanto el sujeto empieza a gritar, el doctor pide a una enfermera que lo sujete, y la grabación termina con su descontrol."
+ },
+ "diary-useless-experiments": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el suelo, cerca de la entrada.",
+  "hints.exact": "Sal de Kure-All y avanza por la zona grande de abajo. Ve a la izquierda y encontrarás esta entrada de diario justo a la salida de Dandy Dental."
+ },
+ "diary-testing-telekinesis": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el suelo, junto al Jardín de las Recolectoras.",
+  "hints.exact": "En Dandy Dental, ve a la sala Telekinesis Testing; la entrada de diario está junto al sistema de control."
+ },
+ "diary-plasmids-are-the-paint": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "sobre el escritorio del rincón.",
+  "hints.exact": "En Painless Dental, cuélate por la ventana y entra en el quirófano. Cuando se despeje el aire, ve a la derecha y encontrarás la entrada de diario y un tónico sobre un pequeño escritorio de madera."
+ },
+ "diary-symmetry": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Vestíbulo de cirugía",
+  "hints.hint": "en la pared, junto al cadáver en la silla de ruedas.",
+  "hints.exact": "Cruza el puente a través de Dr. Steinman’s Aesthetic Ideals y entra en el Surgical Foyer. Usa Telequinesis y destruye los escombros para seguir al Dr. Steinman. La entrada de diario cuelga de la pared, justo detrás de donde estaban los escombros.",
+  "reveals.0.text": "Serie de Steinman (Cambios de ADAM, Mayor exigencia, El Picasso de la cirugía, Simetría, Afrodita camina, No es lo que ella quería...)"
+ },
+ "diary-aphrodite-walking": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Cirugía",
+  "hints.hint": "en el armario junto a la mesa de operaciones del quirófano norte.",
+  "hints.exact": "En el mismo pasillo, entra en la primera sala de la derecha. La entrada de diario está sobre un armario en el centro de la sala, junto a una mesa de operaciones.",
+  "reveals.0.text": "Serie de Steinman (Cambios de ADAM, Mayor exigencia, El Picasso de la cirugía, Simetría, Afrodita camina, No es lo que ella quería...)"
+ },
+ "diary-not-what-she-wanted": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Pabellón médico — Cirugía",
+  "hints.hint": "en el cadáver de la mesa.",
+  "hints.exact": "Cuando hayas matado al Dr. Steinman, vuelve a la paciente a la que estaba operando. Lleva encima la entrada de diario.",
+  "reveals.0.text": "Serie de Steinman (Cambios de ADAM, Mayor exigencia, El Picasso de la cirugía, Simetría, Afrodita camina, No es lo que ella quería...)"
+ },
+ "diary-gatherer-vulnerability": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el suelo, junto al Jardín de las Recolectoras.",
+  "hints.exact": "Después de ocuparte de la Little Sister, acércate al Jardín de las Recolectoras recién activado; la entrada de diario está en el suelo, delante."
+ },
+ "little-sister-neptunes-bounty-1": {
+  "hints.exact": "Posible bug de LS extra (+1)"
+ },
+ "little-sister-neptunes-bounty-2": {
+  "hints.exact": "Posible bug de LS extra (+1)"
+ },
+ "little-sister-neptunes-bounty-3": {
+  "hints.exact": "Posible bug de LS extra (+1)"
+ },
+ "research-houdini-splicer": {
+  "nameEs": "Investigación: Splicer houdini",
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "hints.exact": "Arcadia, Fort Frolic, Olympus Heights (bailarines de Cohen). Recompensas: Nv1: +10% daño; Nv2: Camuflaje natural; Nv3: +25% daño; Nv4: Facilita ver dónde reaparece; Nv5: +45% daño",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "research-leadhead-splicer": {
+  "nameEs": "Investigación: Splicer escupeplomo",
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "hints.zone": "Del Pabellón médico en adelante; muy abundante en Neptune's Bounty",
+  "hints.hint": "Del Pabellón médico en adelante; muy abundante en Neptune's Bounty",
+  "hints.exact": "Del Pabellón médico en adelante; muy abundante en Neptune's Bounty. Recompensas: Nv1: +10%; Nv2: Gorrón; Nv3: +25%; Nv4: Descarga estática 2; Nv5: +45%",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "research-nitro-splicer": {
+  "nameEs": "Investigación: Splicer nitro",
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "hints.zone": "Raro; aparece desde el Pabellón médico",
+  "hints.hint": "Raro; aparece desde el Pabellón médico",
+  "hints.exact": "Raro; aparece desde el Pabellón médico. Recompensas: Nv1: +10%; Nv2: 15% de granadas enemigas fallan; Nv3: +25%; Nv4: 35% de granadas fallan; Nv5: +45%",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "research-spider-splicer": {
+  "nameEs": "Investigación: Splicer araña",
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "hints.exact": "Neptune's Bounty (fotos de Peach), Fort Frolic. Recompensas: Nv1: +10%; Nv2: Órganos -> botiquines; Nv3: +25%; Nv4: Nutrición extra 3; Nv5: +45%",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "research-thuggish-splicer": {
+  "nameEs": "Investigación: Splicer matón",
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "hints.exact": "Todo el juego. Recompensas: Nv1: +10%; Nv2: Potencia deportiva; Nv3: +25%; Nv4: Potencia deportiva 2; Nv5: +45%",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "research-security-bot": {
+  "nameEs": "Investigación: Bot de seguridad",
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "hints.zone": "Del Pabellón médico en adelante (se pueden provocar con alarma de cámara)",
+  "hints.hint": "Del Pabellón médico en adelante (se pueden provocar con alarma de cámara)",
+  "hints.exact": "Del Pabellón médico en adelante (se pueden provocar con alarma de cámara). Recompensas: Nv1: +10%; Nv2: Segurata 2; Nv3: +25%; Nv4: Pirateo instantáneo/automático; Nv5: +45%",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "research-security-camera": {
+  "nameEs": "Investigación: Cámara de seguridad",
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "hints.exact": "Todo el juego. Recompensas: Nv1: +10%; Nv2: x2 de película al destruir; Nv3: +25%; Nv4: Flujo más lento al piratear; Nv5: +45%",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "research-turret": {
+  "nameEs": "Investigación: Torreta",
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "hints.zone": "Todo el juego (abundantes en Arcadia y la Feria agrícola)",
+  "hints.hint": "Todo el juego (abundantes en Arcadia y la Feria agrícola)",
+  "hints.exact": "Todo el juego (abundantes en Arcadia y la Feria agrícola). Recompensas: Nv1: +10%; Nv2: x2 Auto Rounds; Nv3: +25%; Nv4: Pirateo instantáneo; Nv5: +45%",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "research-bouncer": {
+  "nameEs": "Investigación: Gorila",
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "hints.exact": "Primer encuentro investigable en Fort Frolic (la cámara llega en NB, después de MP). Recompensas: Nv1: +10%; Nv2: Rompecráneos 2; Nv3: +25%; Nv4: +50% daño base de llave; Nv5: +45%",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "research-rosie": {
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "hints.zone": "Neptune's Bounty (normal), Arcadia, Feria agrícola; Elite desde Olympus Heights",
+  "hints.hint": "Neptune's Bounty (normal), Arcadia, Feria agrícola; Elite desde Olympus Heights",
+  "hints.exact": "Neptune's Bounty (normal), Arcadia, Feria agrícola; Elite desde Olympus Heights. Recompensas: Nv1: +10%; Nv2: Ojo de fotógrafo 2; Nv3: +25%; Nv4: Cadáveres con piezas raras; Nv5: +45%",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "research-little-sister": {
+  "method": "Fotografiar con la cámara de investigación hasta completar los 5 niveles",
+  "prerequisites.0": "Cámara de investigación (Neptune's Bounty)"
+ },
+ "reel-the-deeper-shooter": {
+  "hints.hint": "Estante del último congelador de Pescaderías Fontaine",
+  "hints.exact": "Estante del último congelador de Pescaderías Fontaine"
+ },
+ "pttp-01-neptunes-bounty": {
+  "nameEs": "Poder para el pueblo #1",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "hints.hint": "Pescaderías Fontaine > Congelador, piso inferior (frente a la escalera, junto a la caja fuerte y el diario Apretando las tuercas)",
+  "hints.exact": "Pescaderías Fontaine > Congelador, piso inferior (frente a la escalera, junto a la caja fuerte y el diario Apretando las tuercas)",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "tonic-medical-expert": {
+  "nameEs": "Experto médico"
+ },
+ "tonic-scrounger": {
+  "nameEs": "Gorrón",
+  "method": "investigación",
+  "hints.hint": "Investiga al splicer escupeplomo hasta el nivel 2",
+  "hints.exact": "Investiga al splicer escupeplomo hasta el nivel 2"
+ },
+ "tonic-static-discharge-2": {
+  "nameEs": "Descarga estática 2",
+  "method": "investigación",
+  "hints.hint": "Investiga al splicer escupeplomo hasta el nivel 4",
+  "hints.exact": "Investiga al splicer escupeplomo hasta el nivel 4"
+ },
+ "tonic-shorten-alarms": {
+  "nameEs": "Abreviar alarmas"
+ },
+ "tonic-wrench-lurker": {
+  "nameEs": "Golpeador furtivo",
+  "hints.hint": "Repisa/barandilla de la sala con el Banco genético + el Jardín de las Recolectoras antes de Pescaderías Fontaine (2ª visita a NB); comprable (20) desde Arcadia",
+  "hints.exact": "Repisa/barandilla de la sala con el Banco genético + el Jardín de las Recolectoras antes de Pescaderías Fontaine (2ª visita a NB); comprable (20) desde Arcadia"
+ },
+ "tonic-extra-nutrition": {
+  "nameEs": "Nutrición extra",
+  "hints.hint": "Jardín de las Recolectoras (20) desde NB",
+  "hints.exact": "Jardín de las Recolectoras (20) desde NB"
+ },
+ "tonic-photographer-s-eye-2": {
+  "nameEs": "Ojo de fotógrafo 2",
+  "method": "investigación",
+  "hints.hint": "Investiga a Rosie hasta el nivel 2",
+  "hints.exact": "Investiga a Rosie hasta el nivel 2"
+ },
+ "tonic-focused-hacker": {
+  "nameEs": "Pirata concentrado",
+  "hints.hint": "Entrada de Pescaderías Fontaine, congelado en hielo junto al tubo neumático (derrítelo con ¡Incineración!); comprable (20) desde Arcadia",
+  "hints.exact": "Entrada de Pescaderías Fontaine, congelado en hielo junto al tubo neumático (derrítelo con ¡Incineración!); comprable (20) desde Arcadia"
+ },
+ "tonic-extra-nutrition-3": {
+  "nameEs": "Nutrición extra 3",
+  "method": "investigación",
+  "hints.hint": "Investiga al splicer araña hasta el nivel 4 (la guía de Steam lo incluye en Guarida de Contrabandistas por orden de aparición)",
+  "hints.exact": "Investiga al splicer araña hasta el nivel 4 (la guía de Steam lo incluye en Guarida de Contrabandistas por orden de aparición)"
+ },
+ "tonic-sportboost": {
+  "nameEs": "Potencia deportiva",
+  "method": "investigación",
+  "hints.hint": "Investiga al splicer matón hasta el nivel 2",
+  "hints.exact": "Investiga al splicer matón hasta el nivel 2"
+ },
+ "tonic-sportboost-2": {
+  "nameEs": "Potencia deportiva 2",
+  "method": "investigación",
+  "hints.hint": "Investiga al splicer matón hasta el nivel 4",
+  "hints.exact": "Investiga al splicer matón hasta el nivel 4"
+ },
+ "tonic-natural-camouflage": {
+  "nameEs": "Camuflaje natural",
+  "method": "investigación",
+  "hints.hint": "Investiga al splicer houdini hasta el nivel 2",
+  "hints.exact": "Investiga al splicer houdini hasta el nivel 2"
+ },
+ "diary-bathysphere-keys": {
+  "nameEs": "Llaves de la batisfera",
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "bajo el extremo sur de la pasarela.",
+  "hints.exact": "En Lower Wharf, al otro extremo de la sala, hay otra pasarela. Debajo, detrás de la torreta, está la entrada de diario.",
+  "reveals.0.text": "Sullivan anuncia que todas las batisferas quedan bloqueadas hasta nuevo aviso. Ryan ordenó instalar un dispositivo genético para que solo él y su círculo íntimo puedan usarlas. Sus hombres le advierten que las llaves son poco fiables: cualquier pariente cercano genéticamente podrá usarlas.",
+  "diary.contextNote": "Grabado por Sullivan, jefe de seguridad de Ryan, tras la orden de restringir las batisferas.",
+  "diary.summary": "Sullivan anuncia que todas las batisferas quedan bloqueadas hasta nuevo aviso. Ryan ordenó instalar un dispositivo genético para que solo él y su círculo íntimo puedan usarlas. Sus hombres le advierten que las llaves son poco fiables: cualquier pariente cercano genéticamente podrá usarlas."
+ },
+ "tonic-security-expert-2": {
+  "nameEs": "Segurata 2",
+  "method": "investigación",
+  "hints.hint": "Investiga el bot de seguridad hasta el nivel 2",
+  "hints.exact": "Investiga el bot de seguridad hasta el nivel 2"
+ },
+ "diary-timmy-h-interrogation": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el agua de la sala de interrogatorios.",
+  "hints.exact": "En la zona previa a Pescaderías Fontaine, baja las escaleras junto al Circus of Values hasta el sótano inundado. Gira a la derecha y atraviesa la zona hasta ver la entrada de diario tras una puerta cerrada. Puedes piratearla o usar el código 5380.",
+  "diary.contextNote": "Grabado por Sullivan durante el interrogatorio bajo Pescaderías Fontaine."
+ },
+ "diary-fontaine-must-go": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "arrástrate bajo la rejilla metálica junto a las tuberías después de luchar contra el splicer araña.",
+  "hints.exact": "Cuando recibas la misión de buscar la cámara de investigación, cruza la puerta frente a la estación Gene Swap en la zona previa a Pescaderías Fontaine. Al doblar la esquina verás una rejilla abierta a la derecha. Déjate caer y sigue el túnel; encontrarás la entrada de diario en el cruce."
+ },
+ "diary-finding-the-sea-slug": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en una mesa junto a la entrada de la escalera.",
+  "hints.exact": "Entra en Upper Wharf; justo enfrente de la entrada, sobre una mesa, está la entrada de diario."
+ },
+ "diary-masha-come-home": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Neptune's Bounty — Camino de Lower Wharf a Upper Wharf",
+  "hints.hint": "gira a la izquierda: está en el rincón, cerca de un cadáver.",
+  "hints.exact": "En Upper Wharf, entra en la sala siguiente a la de la última entrada de diario y ve a la izquierda. La entrada de diario está en el suelo, junto al conducto de las Little Sisters."
+ },
+ "diary-picked-up-timmy-h": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Neptune's Bounty — En Upper Wharf, en un cadáver cerca de las escaleras a Lower Wharf",
+  "hints.hint": "cerca del conducto de las Little Sisters.",
+  "hints.exact": "Justo al lado de la última entrada de diario hay un cadáver de splicer en el suelo junto al conducto de las Little Sisters. La entrada de diario está en el cadáver.",
+  "reveals.0.text": "Sullivan cuenta que han capturado a Timmy H. pasada la medianoche. La situación se define: o Ryan derriba a Fontaine, o Fontaine derriba a Ryan. Van a 'entrevistarlo' bajo Pescaderías Fontaine y, para quien quiera presenciarlo, da el código de acceso.",
+  "diary.summary": "Sullivan cuenta que han capturado a Timmy H. pasada la medianoche. La situación se define: o Ryan derriba a Fontaine, o Fontaine derriba a Ryan. Van a 'entrevistarlo' bajo Pescaderías Fontaine y, para quien quiera presenciarlo, da el código de acceso."
+ },
+ "diary-watch-fontaine": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "junto a la máquina Circus of Values.",
+  "hints.exact": "Después de romper la cerradura de la verja metálica, puedes encontrar la siguiente entrada de diario."
+ },
+ "diary-have-my-badge": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Neptune's Bounty — Oficina del jefe del muelle",
+  "hints.hint": "sobre el escritorio.",
+  "hints.exact": "Entra en la siguiente zona cerrada con candado, la de las torretas. Ocúpate de ellas y vuelve al rincón del fondo a la izquierda. Junto a una puerta rota hay un conducto; arrástrate por él y encontrarás la entrada de diario en un escritorio a la izquierda."
+ },
+ "diary-adam-discovery": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en una caja debajo de la oficina del jefe del muelle.",
+  "hints.exact": "Después de recoger la cámara de investigación, sal de la zona y déjate caer por la ventana rota. A la derecha encontrarás la entrada de diario en una caja entre dos cintas transportadoras."
+ },
+ "diary-eden-leaking": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el pasillo que va hacia Jet-Postal.",
+  "hints.exact": "Sigue por la puerta después de la última entrada de diario y encontrarás la siguiente justo delante, detrás de unas tuberías con fugas."
+ },
+ "diary-fontaine-s-smugglers": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Neptune's Bounty — Pasarela junto a Jet-Postal",
+  "hints.hint": "en el banco junto al cenicero.",
+  "hints.exact": "Cruza el túnel de cristal con vistas al océano; la siguiente entrada de diario está debajo de una cámara de seguridad, a la derecha."
+ },
+ "tonic-wrench-jockey-2": {
+  "nameEs": "Rompecráneos 2",
+  "method": "investigación",
+  "hints.hint": "Investiga al gorila hasta el nivel 2 (los gorilas se pueden investigar desde Fort Frolic)",
+  "hints.exact": "Investiga al gorila hasta el nivel 2 (los gorilas se pueden investigar desde Fort Frolic)"
+ },
+ "diary-death-penalty-in-rapture": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en un escritorio junto a la máquina expendedora.",
+  "hints.exact": "Entra en Jet Postal; la entrada de diario está justo a tu izquierda, sobre una mesa."
+ },
+ "diary-meeting-ryan": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "arrástrate por el conducto de ventilación lleno de agua hacia el Banco genético.",
+  "hints.exact": "Desde la entrada de la taberna Fighting McDonagh's, gira a la derecha y métete en la zona inundada. Entra en el pequeño conducto y mira justo a la derecha de la entrada para encontrar la entrada de diario."
+ },
+ "diary-smuggling-ring": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en la mesa central del bar.",
+  "hints.exact": "Vuelve a subir por la entrada de la taberna y entra en la zona principal. La entrada de diario está en una mesa bajo el cartel 123 Beer."
+ },
+ "diary-working-late-again": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en la mesa del bar junto a la ventana.",
+  "hints.exact": "Ve a la izquierda de la taberna y encontrarás la entrada de diario en una mesa cerca de las escaleras que suben al piso superior."
+ },
+ "diary-rapture-changing": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el escritorio de la oficina del sótano.",
+  "hints.exact": "Rodea la barra y usa ElectroRayo para abrir la puerta. Cruza la siguiente puerta y encontrarás la entrada de diario en una mesa del rincón del fondo."
+ },
+ "diary-arresting-fontaine": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "habitación n.º 6, arriba.",
+  "hints.exact": "En el piso superior de la taberna, abre la habitación 6 con ElectroRayo y encontrarás la entrada de diario junto a un cadáver encadenado."
+ },
+ "diary-saw-masha-today": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "habitación n.º 7, arriba.",
+  "hints.exact": "Ve ahora a la habitación 7; puedes piratear la puerta o abrirla con el código 7533. La entrada de diario está en una cama con dos cadáveres.",
+  "reveals.0.text": "Mariska cuenta que ella y su marido Sam vieron a Masha cerca de Pescaderías Fontaine. Apenas la reconocieron: estaba extrayendo sangre de un cadáver y luego se fue de la mano de un Big Daddy. Sam insiste en que es ella y Mariska no puede creerlo.",
+  "reveals.1.text": "Mariska cuenta que ella y su marido Sam vieron a Masha cerca de Pescaderías Fontaine. Apenas la reconocieron: estaba extrayendo sangre de un cadáver y luego se fue de la mano de un Big Daddy. Sam insiste en que es ella y Mariska no puede creerlo.",
+  "diary.summary": "Mariska cuenta que ella y su marido Sam vieron a Masha cerca de Pescaderías Fontaine. Apenas la reconocieron: estaba extrayendo sangre de un cadáver y luego se fue de la mano de un Big Daddy. Sam insiste en que es ella y Mariska no puede creerlo."
+ },
+ "diary-putting-the-screws-on": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Neptune's Bounty — Congelador, piso inferior",
+  "hints.hint": "junto a la caja fuerte.",
+  "hints.exact": "A la izquierda de la estación Poder para el pueblo, entra en el congelador. Encontrarás la entrada de diario sobre unas cajas junto a la caja fuerte."
+ },
+ "tonic-machine-buster": {
+  "nameEs": "Machacamáquinas",
+  "hints.hint": "Jardín de las Recolectoras de NB (20) (Plasmid Pack; sin # en la guía de Steam)",
+  "hints.exact": "Jardín de las Recolectoras de NB (20) (Plasmid Pack; sin # en la guía de Steam)"
+ },
+ "diary-meeting-with-fontaine": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Guarida de Contrabandistas — Cueva de almacenamiento",
+  "hints.hint": "en el suelo, junto a las cajas.",
+  "hints.exact": "Ve a la zona Storage Cave; apoyada en unas cajas a la derecha de una torreta está la entrada de diario.",
+  "reveals.0.text": "Reunión con Fontaine / Ofrecido un trato"
+ },
+ "diary-kraut-scientist": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Guarida de Contrabandistas — Sala de control",
+  "hints.hint": "en el piso inferior, en una cueva de almacenamiento cerrada.",
+  "hints.exact": "Sal de la sala de control después de ayudar a Atlas y baja por la pasarela. Al llegar al pie de las escaleras, mira a la derecha: hay una puerta con candado. La entrada de diario está justo dentro."
+ },
+ "diary-offered-a-deal": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Guarida de Contrabandistas — Muelle del submarino",
+  "hints.hint": "en el muelle hacia Arcadia.",
+  "hints.exact": "Justo antes del puente sobre el agua que lleva a Arcadia, encontrarás la última entrada de diario de esta zona junto a una caja volcada.",
+  "reveals.1.text": "Reunión con Fontaine / Ofrecido un trato"
+ },
+ "little-sister-arcadia-1": {
+  "hints.exact": "Posible bug de LS extra (+1)"
+ },
+ "little-sister-arcadia-2": {
+  "hints.exact": "Posible bug de LS extra (+1)"
+ },
+ "pttp-02-arcadia": {
+  "nameEs": "Poder para el pueblo #2",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "hints.hint": "Tree Farm, camino a la Feria agrícola",
+  "hints.exact": "Tree Farm, camino a la Feria agrícola: a la izquierda tras subir las escaleras de piedra",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "tonic-security-evasion": {
+  "nameEs": "Escurridizo",
+  "hints.hint": "Waterfall Grotto, en el suelo junto a tres splicers matones que golpean a un houdini muerto (misión de la muestra de rosa); comprable (20) desde Fort Frolic",
+  "hints.exact": "Waterfall Grotto, en el suelo junto a tres splicers matones que golpean a un houdini muerto (misión de la muestra de rosa); comprable (20) desde Fort Frolic"
+ },
+ "tonic-hacking-expert": {
+  "nameEs": "Experto pirata",
+  "hints.hint": "Escritorio justo dentro de la entrada de los Research Laboratories (tras enviar la muestra de rosa)",
+  "hints.exact": "Escritorio justo dentro de la entrada de los Research Laboratories (tras enviar la muestra de rosa)"
+ },
+ "tonic-safecracker": {
+  "nameEs": "Desvalijador",
+  "method": "regalo de las Little Sisters (2.º regalo, 6.ª LS)"
+ },
+ "tonic-human-inferno": {
+  "nameEs": "Infierno humano",
+  "hints.hint": "Jardín de las Recolectoras (20) desde Arcadia; solo con Plasmid Pack/parche 1.1 en el original (integrado en Remastered)",
+  "hints.exact": "Jardín de las Recolectoras (20) desde Arcadia; solo con Plasmid Pack/parche 1.1 en el original (integrado en Remastered)"
+ },
+ "diary-seeing-ghosts": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el suelo, a la izquierda de la entrada.",
+  "hints.exact": "Entra en el Tea Garden y ve a la izquierda por el puente de madera. La entrada de diario está a la izquierda de la entrada a Arcadia Glens."
+ },
+ "diary-big-night-out": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el suelo, cerca del banco del fantasma (entra por cualquiera de las puertas de Arcadia Glens que rodean la cascada).",
+  "hints.exact": "La siguiente entrada de diario está al cruzar la puerta de Arcadia Glens, junto a un banco justo delante, donde verás unos fantasmas."
+ },
+ "diary-mass-producing-adam": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "al otro lado de la sala respecto al banco del fantasma (cerca de las puertas).",
+  "hints.exact": "En la misma sala que la última entrada de diario, la siguiente está en el rincón derecho, junto a una silla dorada y la otra entrada de la zona."
+ },
+ "diary-arcadia-closed": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en una mesa cerca del Banco genético.",
+  "hints.exact": "Sube por la única zona disponible hasta el segundo piso del Tea Garden. La siguiente entrada de diario está en la sala donde luchas contra el splicer houdini, en una mesa a la izquierda de la estación Gene Swap.",
+  "reveals.0.text": "Serie de Langford (Arcadia cerrada, Pruebas iniciales prometedoras, Los saturninos, El vector Lázaro, Fórmula del vector Lázaro, Arcadia y oxígeno...)"
+ },
+ "diary-the-market-is-patient": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en un banco cerca de la U-Invent.",
+  "hints.exact": "Entra en Waterfall Grotto; en la primera zona hay un banco con un cartel de Waterfall Grotto justo encima. La entrada de diario está en el banco."
+ },
+ "diary-heroes-and-criminals": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en la sala de máquinas cerrada.",
+  "hints.exact": "Cuando pases el Circus of Values roto y la cámara de seguridad en Waterfall Grotto, gira a la izquierda. Hay una puerta que se abre con ElectroRayo; dentro encontrarás la entrada de diario al doblar la esquina, bajo un póster de “Who Is Atlas?”.",
+  "reveals.0.text": "Diane McClintock cuenta que tras salir de la consulta del doctor Steinman no reconoce Rapture. Oyó que están deteniendo gente en la Plaza Apollo, y le preguntó a Ryan cómo podía hacerlo con inocentes. Ryan respondió que quien no haya elegido defender Rapture se ha puesto del lado de Atlas, de modo que no hay inocentes: sólo héroes y criminales.",
+  "diary.summary": "Diane McClintock cuenta que tras salir de la consulta del doctor Steinman no reconoce Rapture. Oyó que están deteniendo gente en la Plaza Apollo, y le preguntó a Ryan cómo podía hacerlo con inocentes. Ryan respondió que quien no haya elegido defender Rapture se ha puesto del lado de Atlas, de modo que no hay inocentes: sólo héroes y criminales."
+ },
+ "diary-offer-a-better-product": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "cerca de la rueda hidráulica.",
+  "hints.exact": "En Waterfall Grotto, la siguiente entrada de diario está justo delante de las escaleras, sobre un bloque de hormigón en el primer nivel inundado."
+ },
+ "diary-early-tests-promising": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "cerca de la rueda hidráulica.",
+  "hints.exact": "La última entrada de diario de Waterfall Grotto está junto a la rueda hidráulica, sobre una caja de almacenaje.",
+  "reveals.0.text": "Serie de Langford (Arcadia cerrada, Pruebas iniciales prometedoras, Los saturninos, El vector Lázaro, Fórmula del vector Lázaro, Arcadia y oxígeno...)"
+ },
+ "diary-shouldn-t-have-come": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en un banco cerca de las escaleras.",
+  "hints.exact": "Entra en Rolling Hills y baja por el camino pasando la torreta lanzacohetes. La entrada de diario está en un banco justo debajo de un cartel de Rolling Hills.",
+  "reveals.0.text": "No debería haber venido"
+ },
+ "diary-the-saturnine": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "una cueva detrás de la cascada.",
+  "hints.exact": "Cuando Ryan suelte la toxina en el aire y recibas la siguiente misión de Langford, sal de Rolling Hills. Justo antes de las escaleras que suben a la torreta lanzacohetes se habrá abierto una cueva con dos muñecos ardiendo fuera. La entrada de diario está justo en la entrada de la cueva.",
+  "reveals.0.text": "Serie de Langford (Arcadia cerrada, Pruebas iniciales prometedoras, Los saturninos, El vector Lázaro, Fórmula del vector Lázaro, Arcadia y oxígeno...)"
+ },
+ "diary-what-won-t-they-steal": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Arcadia — Laboratorios de investigación",
+  "hints.hint": "cerca de la entrada.",
+  "hints.exact": "Detrás del escritorio donde encontraste el tónico, esta entrada de diario está en el suelo, cerca de un archivador."
+ },
+ "diary-teaching-an-old-hound": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Arcadia — Laboratorios de investigación",
+  "hints.hint": "la mesa de la segunda sala.",
+  "hints.exact": "Entra en la siguiente sala del laboratorio; la entrada de diario está en una mesa justo a la izquierda, cerca de unas macetas."
+ },
+ "diary-the-lazarus-vector": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Arcadia — Oficina de Langford",
+  "hints.hint": "en su cadáver.",
+  "hints.exact": "Esta entrada de diario está en el cadáver de Langford después de que Ryan la elimine con la toxina en el aire.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]",
+  "reveals.0.text": "Serie de Langford (Arcadia cerrada, Pruebas iniciales prometedoras, Los saturninos, El vector Lázaro, Fórmula del vector Lázaro, Arcadia y oxígeno...)"
+ },
+ "diary-lazarus-vector-formula": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Arcadia — Oficina de Langford",
+  "hints.hint": "en su caja fuerte de pared.",
+  "hints.exact": "En la oficina de Langford, abre su caja fuerte detrás del cuadro de flores para conseguir esta entrada de diario. El código escrito en la ventana es 9457.",
+  "reveals.0.text": "Serie de Langford (Arcadia cerrada, Pruebas iniciales prometedoras, Los saturninos, El vector Lázaro, Fórmula del vector Lázaro, Arcadia y oxígeno...)",
+  "diary.summary": "Langford, harta de que sólo la rodeen splicers, dice que ha descifrado el Vector con un 99% de certeza. Sólo necesita un capullo de rosa gálica para confirmarlo. Enumera la fórmula: agua destilada, algo de clorofila y enzimas extraídas de abeja melífera, saliva de abeja."
+ },
+ "diary-arcadia-and-oxygen": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "cerca de una caja en la entrada.",
+  "hints.exact": "Cuando hayas terminado todo en Arcadia, entra en el Tree Farm y ve al fondo de la zona, detrás de la pequeña torre de agua. Subiendo las escaleras, cerca de unos sacos de fertilizante y una caja de almacenaje, está la entrada de diario.",
+  "reveals.0.text": "Serie de Langford (Arcadia cerrada, Pruebas iniciales prometedoras, Los saturninos, El vector Lázaro, Fórmula del vector Lázaro, Arcadia y oxígeno...)"
+ },
+ "diary-maternal-instinct": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en los escalones hacia la Feria agrícola.",
+  "hints.exact": "La última entrada de diario de Arcadia está en lo alto del último tramo de escaleras que lleva a la Feria agrícola, justo fuera de la taquilla."
+ },
+ "diary-the-great-chain": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Arcadia — Estación de metro de Arcadia",
+  "hints.hint": "en el banco a la derecha de la entrada. (*solo aparece tras volver de la Feria agrícola)",
+  "hints.exact": "Ve a la estación de batisfera que sale de Arcadia. Nada más entrar en la sala, encontrarás la entrada de diario a tu derecha, en un banco junto a un regalo.",
+  "prerequisites.0": "Solo aparece al volver de la Feria agrícola a Arcadia (su aparición depende de esa vuelta)."
+ },
+ "tonic-vending-expert": {
+  "nameEs": "Regateador experto",
+  "hints.hint": "Jardín de las Recolectoras (20) (Plasmid Pack; sin # en la guía de Steam)",
+  "hints.exact": "Jardín de las Recolectoras (20) (Plasmid Pack; sin # en la guía de Steam)"
+ },
+ "tonic-eve-saver": {
+  "nameEs": "Ahorra-EVE",
+  "hints.hint": "Jardín de las Recolectoras (20) (Plasmid Pack; sin # en la guía de Steam)",
+  "hints.exact": "Jardín de las Recolectoras (20) (Plasmid Pack; sin # en la guía de Steam)"
+ },
+ "plasmid-insect-swarm": {
+  "method": "Feria agrícola: comprar (60); nv2 FF (80); nv3 Olympus Heights (120)",
+  "hints.hint": "Feria agrícola: comprar (60); nv2 FF (80); nv3 Olympus Heights (120)",
+  "hints.exact": "Feria agrícola: comprar (60); nv2 FF (80); nv3 Olympus Heights (120)"
+ },
+ "little-sister-farmers-market-1": {
+  "hints.exact": "Posible bug de LS extra (+1)"
+ },
+ "newspaper-stadium-blaze-kills-dozens": {
+  "hints.zone": "En la Feria agrícola",
+  "hints.hint": "En la Feria agrícola",
+  "hints.exact": "En la Feria agrícola, bajo los carteles de 'Worley Winery' y 'Colmenar Silverwing' (la guía lo agrupa bajo Arcadia) [emparejado por orden de lista]"
+ },
+ "reel-the-creative-process": {
+  "hints.hint": "Sala trampa con un tónico en el sótano de Worley Winery",
+  "hints.exact": "Sala trampa con un tónico en el sótano de Worley Winery"
+ },
+ "pttp-03-farmers-market": {
+  "nameEs": "Poder para el pueblo #3",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "tonic-eve-link-2": {
+  "nameEs": "Enlace EVE 2"
+ },
+ "tonic-photographer-s-eye": {
+  "nameEs": "Ojo de fotógrafo",
+  "hints.hint": "Choza de chatarra en el sótano de Worley Winery (junto a la mesa PttP #3 y el Banco genético); comprable (20) desde Fort Frolic",
+  "hints.exact": "Choza de chatarra en el sótano de Worley Winery (junto a la mesa PttP #3 y el Banco genético); comprable (20) desde Fort Frolic"
+ },
+ "diary-bee-enzyme": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Feria agrícola — Feria agrícola",
+  "hints.hint": "en el suelo, cerca del tubo neumático.",
+  "hints.exact": "Nada más empezar este nivel encontrarás la entrada de diario delante de la entrada de la Feria agrícola, junto a un tubo neumático.",
+  "diary.contextNote": "Grabado por Denu, apicultora del Colmenar Silverwing, dirigido a Langford.",
+  "diary.interpretationAtDiscovery": "Te orienta hacia la enzima de las abejas de la Feria agrícola, necesaria para Langford."
+ },
+ "diary-pulling-together": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Feria agrícola — Feria agrícola",
+  "hints.hint": "en el mostrador de la carnicería.",
+  "hints.exact": "Baja a la siguiente zona. A tu derecha habrá una torreta lanzacohetes y a tu izquierda, más abajo, una cámara de seguridad. Frente a la cámara está el puesto Paddon Meats; la entrada de diario está a la izquierda de la vitrina."
+ },
+ "diary-first-encounter": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Feria agrícola — Feria agrícola inferior",
+  "hints.hint": "almacén cerca del cadáver de un Big Daddy (*tras recogerlo aparece bajo Neptune's Bounty-Guarida de Contrabandistas en el menú de mensajes)",
+  "hints.exact": "Sigue más allá de estas máquinas expendedoras hasta la zona del mercado con el árbol y el césped. Salta el mostrador principal a la sala Employees Only; la entrada de diario está delante de una Rosie muerta.",
+  "prerequisites.0": "Tras recogerlo, el menú de Mensajes lo muestra bajo 'Neptune's Bounty–Guarida de Contrabandistas' (fallo inofensivo, 2 fuentes).",
+  "reveals.0.text": "Ryan cuenta su primer encuentro con una pareja: un Gorila en un traje de buzo apestoso y una Little Sister con bata rosa sucia y palidez verdosa, que parecía estar en otro mundo. Entiende la necesidad de tales criaturas, pero desearía que fueran más presentables.",
+  "diary.summary": "Ryan cuenta su primer encuentro con una pareja: un Gorila en un traje de buzo apestoso y una Little Sister con bata rosa sucia y palidez verdosa, que parecía estar en otro mundo. Entiende la necesidad de tales criaturas, pero desearía que fueran más presentables."
+ },
+ "diary-hatred": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Feria agrícola — Feria agrícola",
+  "hints.hint": "escritorio del almacén inferior.",
+  "hints.exact": "En la misma sala que la última entrada de diario, dobla la esquina a la izquierda hacia el agua; la siguiente está en un escritorio cerca de una lámpara.",
+  "reveals.1.text": "ADAM explicado / Niñas funcionales / Odio"
+ },
+ "diary-desperate-times": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Feria agrícola — Feria agrícola",
+  "hints.hint": "en el hueco de acceso del congelador.",
+  "hints.exact": "Sal de la sala y sube las escaleras a la izquierda del árbol. Entra en la sala Employees Only del piso superior y ve directo a la pared del fondo, donde hay un hueco para arrastrarse. Dentro está la entrada de diario, apoyada en una caja de almacenaje."
+ },
+ "diary-water-in-wine": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Feria agrícola — Feria agrícola",
+  "hints.hint": "cerca del cartel de la bodega.",
+  "hints.exact": "Sal de la zona del mercado hacia Worley Winery y el Colmenar Silverwing; esta entrada de diario está justo delante de las puertas de salida.",
+  "diary.contextNote": "Grabado por Gobbi, de carácter quejica, sobre la bodega de la Feria agrícola."
+ },
+ "diary-adam-explained": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Feria agrícola — Colmenar Silverwing",
+  "hints.hint": "en el mostrador de la entrada.",
+  "hints.exact": "Entra en el Colmenar Silverwing; esta entrada de diario está en el mostrador de recepción.",
+  "reveals.1.text": "ADAM explicado / Niñas funcionales / Odio"
+ },
+ "diary-functional-children": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Feria agrícola — Bodega",
+  "hints.hint": "en la mesa del fondo.",
+  "hints.exact": "Entra en Worley's Winery y ve al lado derecho de la sala principal. La entrada de diario está en una mesa del salón.",
+  "reveals.1.text": "ADAM explicado / Niñas funcionales / Odio"
+ },
+ "little-sister-fort-frolic-1": {
+  "method": "Derrotar al Big Daddy asociado (Gorila de élite) y rescatar o cosechar",
+  "hints.hint": "Gorila de élite",
+  "hints.exact": "Posible bug de LS extra (+1)"
+ },
+ "little-sister-fort-frolic-2": {
+  "method": "Derrotar al Big Daddy asociado (Gorila de élite) y rescatar o cosechar",
+  "hints.hint": "Gorila de élite",
+  "hints.exact": "Posible bug de LS extra (+1)"
+ },
+ "little-sister-fort-frolic-3": {
+  "method": "Derrotar al Big Daddy asociado (Gorila de élite) y rescatar o cosechar",
+  "hints.hint": "Gorila de élite",
+  "hints.exact": "Posible bug de LS extra (+1)"
+ },
+ "reel-community-theatre": {
+  "hints.hint": "Escritorio de la cabina de proyección del Salón de la Flota (tras el Quadtych)",
+  "hints.exact": "Escritorio de la cabina de proyección del Salón de la Flota (tras el Quadtych)"
+ },
+ "pttp-04-fort-frolic": {
+  "nameEs": "Poder para el pueblo #4",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "pttp-05-fort-frolic": {
+  "nameEs": "Poder para el pueblo #5",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "tonic-booze-hound": {
+  "nameEs": "Gran bebedor"
+ },
+ "tonic-alarm-expert": {
+  "nameEs": "Experto en alarmas",
+  "hints.hint": "Teatro del Salón de la Flota: balcón/palcos (salta desde el balcón a la cabina abierta); comprable (20) desde Hephaestus",
+  "hints.exact": "Teatro del Salón de la Flota: balcón/palcos (salta desde el balcón a la cabina abierta); comprable (20) desde Hephaestus"
+ },
+ "tonic-frozen-field": {
+  "nameEs": "Campo gélido",
+  "method": "botín de enemigo",
+  "hints.hint": "Cadáver de Martin Finnegan en el Frozen Tunnel",
+  "hints.exact": "Cadáver de Martin Finnegan en el Frozen Tunnel"
+ },
+ "tonic-extra-nutrition-2": {
+  "nameEs": "Nutrición extra 2"
+ },
+ "tonic-hacker-s-delight-2": {
+  "nameEs": "Deleite de pirata 2"
+ },
+ "tonic-medical-expert-2": {
+  "nameEs": "Experto médico 2"
+ },
+ "tonic-electric-flesh": {
+  "nameEs": "Piel eléctrica",
+  "hints.hint": "Projection Room del Salón de la Flota; solo accesible tras completar el Quadtych de Cohen; comprable (20) desde Hephaestus",
+  "hints.exact": "Projection Room del Salón de la Flota; solo accesible tras completar el Quadtych de Cohen; comprable (20) desde Hephaestus"
+ },
+ "tonic-hacking-expert-2": {
+  "nameEs": "Experto pirata 2",
+  "hints.hint": "Jardín de las Recolectoras de Fort Frolic (50)",
+  "hints.exact": "Jardín de las Recolectoras de Fort Frolic (50)"
+ },
+ "diary-stood-up-again": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en las escaleras cerca de la entrada del Salón de la Flota.",
+  "hints.exact": "En el Atrium principal, sube las escaleras hasta el teatro del Salón de la Flota. Encontrarás la entrada de diario junto a una papelera, entre escombros, justo antes del arco en lo alto de las escaleras.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]",
+  "reveals.0.text": "Diane McClintock está harta de que la planten, por segunda vez esta semana. Su rostro cambió desde que Steinman la operó tras la explosión. Piensa en quién la odiaría tanto, y su rabia se dirige a los bandidos y terroristas encerrados en la Plaza Apollo. Quisiera enfrentarlos, y quizá se sentiría mejor.",
+  "diary.summary": "Diane McClintock está harta de que la planten, por segunda vez esta semana. Su rostro cambió desde que Steinman la operó tras la explosión. Piensa en quién la odiaría tanto, y su rabia se dirige a los bandidos y terroristas encerrados en la Plaza Apollo. Quisiera enfrentarlos, y quizá se sentiría mejor."
+ },
+ "diary-musical-insult": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Fort Frolic — Projection Room (sube las escaleras del teatro del Salón de la Flota, en el lado noreste).",
+  "hints.hint": "Projection Room (sube las escaleras del teatro del Salón de la Flota, en el lado noreste).",
+  "hints.exact": "En el teatro del Salón de la Flota entrarás en el vestíbulo principal, con una cámara de seguridad sobre las puertas del teatro. Sube las escaleras a su derecha hasta un almacén. La siguiente entrada de diario está junto a una guitarra.",
+  "reveals.0.text": "Insulto musical / El conejo salvaje / Los escépticos / Réquiem por Andrew Ryan"
+ },
+ "diary-the-doubters": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Fort Frolic — Cohen's Collection (sala sur del Upper Atrium)",
+  "hints.hint": "antes de las escaleras, en una mesa pequeña.",
+  "hints.exact": "Sube desde el Atrium a Cohen's Collection; encontrarás la entrada de diario en una mesa de la trastienda, junto a unas botellas de Arcadian Merlot.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]",
+  "reveals.0.text": "Insulto musical / El conejo salvaje / Los escépticos / Réquiem por Andrew Ryan"
+ },
+ "diary-the-iceman-cometh": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "a la izquierda del vestíbulo de entrada.",
+  "hints.exact": "Al entrar en la congelada Poseidon Plaza verás enseguida una entrada de diario incrustada en la pared a tu izquierda, cerca de un cadáver congelado en el techo."
+ },
+ "diary-fontaine-s-army": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Fort Frolic — Sir Prize (desde el atrio inferior por Poseidon Plaza) (al norte de Eve's Garden)",
+  "hints.hint": "en una caja entre las escaleras, la coctelería y la mesa de billar.",
+  "hints.exact": "Vuelve a Poseidon Plaza y entra en Sir Prize “Games of Chance”, en el primer piso. La entrada de diario está en una caja a la derecha de la barra, al fondo de la sala.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]"
+ },
+ "diary-bump-culpepper": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Fort Frolic — Pharaoh's Fortune (cerca de Rapture Records)",
+  "hints.hint": "en la mesa de billar de arriba.",
+  "hints.exact": "Sube al segundo piso de Poseidon Plaza y entra en Pharaoh’s Fortune. La entrada de diario está en una mesa de billar del segundo piso de este casino."
+ },
+ "diary-ryan-s-stableboy": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "detrás del mostrador de la entrada.",
+  "hints.exact": "Ve ahora a Rapture Records. Al entrar, gira a la izquierda y encontrarás la entrada de diario debajo de un mostrador de recepción."
+ },
+ "diary-guns-blazing": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Fort Frolic — Robertson's Tobaccoria (al sur de Sir Prize)",
+  "hints.hint": "Pasado Sinclair Spirits, a la izquierda antes de Eve's Garden, en una mesa cerca de la entrada.",
+  "hints.exact": "En el primer nivel de Poseidon Plaza, entra en Robertson's Tobbacoria, justo al salir de Eve’s Garden. La entrada de diario está en una mesa justo delante al entrar. Si quieres dinero extra en la tienda, el código de la puerta cerrada es 7774."
+ },
+ "diary-pregnancy": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Fort Frolic — Detrás de Eve's Garden (en el pasillo de la esquina sureste de la planta baja de Poseidon's Plaza), escenario",
+  "hints.hint": "debajo de la cama.",
+  "hints.exact": "Entra ahora en Eve's Garden y sigue el pasillo pasado el escenario. Al fondo hay una habitación con la entrada de diario bajo la cama."
+ },
+ "diary-it-s-all-grift": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en la barra, al entrar en la trastienda.",
+  "hints.exact": "Después de recoger la última entrada de diario, la siguiente aparece en la mesa del bar de Eve's Garden.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]"
+ },
+ "diary-come-to-the-record-store": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "(Cocktail Lounge) en la mesa fuera de los baños, junto a las sillas en llamas.",
+  "hints.exact": "Antes de entregar el último retrato para la obra maestra de Cohen, ve al Southern Mall, en el primer piso del Atrium. (Si entregas la foto, llegará el propio Cohen y puede volverse hostil si andamos haciendo recados y le disparamos sin querer en una emboscada). Quizá ya hayas recogido esta entrada de diario; si no, está justo enfrente del Circus of Values."
+ },
+ "diary-the-wild-bunny": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el cuartito detrás del mostrador, junto a un cadáver cubierto de yeso.",
+  "hints.exact": "Sigue hasta el Southern Mall y entra en Sophia Salon, a la derecha del Banco genético. La entrada de diario está en el armario del fondo, detrás del hombre cubierto de yeso en una silla.",
+  "reveals.0.text": "Insulto musical / El conejo salvaje / Los escépticos / Réquiem por Andrew Ryan"
+ },
+ "diary-artist-s-feud": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en la barra.",
+  "hints.exact": "En el Cocktail Lounge, bajando las escaleras desde Sophia Salon en el Southern Mall, encontrarás la entrada de diario sobre la barra."
+ },
+ "diary-fancy-cigarettes": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "(Cocktail Lounge) abajo, cerca de un cadáver.",
+  "hints.exact": "Esta entrada de diario está en el suelo, justo enfrente de la última estación Poder para el pueblo en Le Marquis D’Epoque."
+ },
+ "diary-requiem-for-andrew-ryan": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Fort Frolic — Cabina de proyección (sube las escaleras del teatro del Salón de la Flota, en el lado noreste)",
+  "hints.hint": "sobre la mesa de oficina (tras completar el Quadtych).",
+  "hints.exact": "Esta entrada de diario también está en la Projection Room, en una mesa a la derecha del estante donde estaba el tónico.",
+  "reveals.0.text": "Insulto musical / El conejo salvaje / Los escépticos / Réquiem por Andrew Ryan"
+ },
+ "tonic-vending-expert-2": {
+  "nameEs": "Regateador experto 2",
+  "hints.hint": "Jardín de las Recolectoras desde FF (50) (Plasmid Pack; sin # en la guía de Steam)",
+  "hints.exact": "Jardín de las Recolectoras desde FF (50) (Plasmid Pack; sin # en la guía de Steam)"
+ },
+ "little-sister-hephaestus-1": {
+  "method": "Derrotar al Big Daddy asociado (Gorila de élite) y rescatar o cosechar",
+  "hints.hint": "Gorila de élite",
+  "hints.exact": "Gorila de élite"
+ },
+ "little-sister-hephaestus-2": {
+  "method": "Derrotar al Big Daddy asociado (Gorila de élite) y rescatar o cosechar",
+  "hints.hint": "Gorila de élite",
+  "hints.exact": "Gorila de élite"
+ },
+ "little-sister-hephaestus-3": {
+  "method": "Derrotar al Big Daddy asociado (Gorila de élite) y rescatar o cosechar",
+  "hints.hint": "Gorila de élite",
+  "hints.exact": "Gorila de élite"
+ },
+ "newspaper-king-of-rapture-revealed-ryan-seizes-fontaine-empire": {
+  "hints.exact": "Central control, sala derecha, sobre una litera [la guía dice \"Central control\"; no está claro si es Hephaestus Core]"
+ },
+ "reel-reality-check": {
+  "hints.hint": "Hueco de acceso de la bomba EMP en los Workshops",
+  "hints.exact": "Hueco de acceso de la bomba EMP en los Workshops"
+ },
+ "pttp-06-hephaestus": {
+  "nameEs": "Poder para el pueblo #6",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "hints.exact": "Hephaestus Core / Heat Loss Monitoring: frente al Jardín de las Recolectoras, esquina SO del core (discrepancia fandom: \"Core\"; Steam: \"Heat Loss Monitoring\")",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "pttp-07-hephaestus": {
+  "nameEs": "Poder para el pueblo #7",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "hints.hint": "Kyburz' Office (código 0126), fondo norte, frente al escritorio de la entrada de diario Sangre en las calles",
+  "hints.exact": "Kyburz' Office (código 0126), fondo norte, frente al escritorio de la entrada de diario Sangre en las calles",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "tonic-frozen-field-2": {
+  "nameEs": "Campo gélido 2",
+  "hints.hint": "Escritorio de la oficina lateral de la sala de trofeos de Ryan (junto a la entrada de diario Un hombre o un parásito); comprable (50) desde Olympus Heights",
+  "hints.exact": "Escritorio de la oficina lateral de la sala de trofeos de Ryan (junto a la entrada de diario Un hombre o un parásito); comprable (50) desde Olympus Heights"
+ },
+ "tonic-wrench-lurker-2": {
+  "nameEs": "Golpeador furtivo 2",
+  "hints.hint": "Jardín de las Recolectoras de Hephaestus (50)",
+  "hints.exact": "Jardín de las Recolectoras de Hephaestus (50)"
+ },
+ "tonic-security-evasion-2": {
+  "nameEs": "Escurridizo 2",
+  "hints.hint": "Lower Heat Loss Monitoring, escritorio junto a la entrada de diario Conseguir un descanso; comprable (50) desde Olympus Heights",
+  "hints.exact": "Lower Heat Loss Monitoring, escritorio junto a la entrada de diario Conseguir un descanso; comprable (50) desde Olympus Heights"
+ },
+ "tonic-bloodlust": {
+  "nameEs": "Ansia de sangre",
+  "hints.hint": "U-Invent de los Workshops (Glue x5, Enzyme Sample x4, Empty Hypo x3)",
+  "hints.exact": "U-Invent de los Workshops (Glue x5, Enzyme Sample x4, Empty Hypo x3)"
+ },
+ "tonic-damage-research": {
+  "nameEs": "Estudioso",
+  "hints.hint": "Lower Workshops (mesa; tras gatear en el pasillo de abajo junto a la entrada de diario Montando la bomba); luego comprable (20) desde Olympus Heights",
+  "hints.exact": "Lower Workshops (mesa; tras gatear en el pasillo de abajo junto a la entrada de diario Montando la bomba); luego comprable (20) desde Olympus Heights"
+ },
+ "tonic-shorten-alarms-2": {
+  "nameEs": "Abreviar alarmas 2"
+ },
+ "diary-ryan-takes-f-futuristics": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Hephaestus — Está en un arcón de almacenaje junto al segundo Circus of Values (esquina noroeste). Tendrás que agacharte bajo la tubería rota para llegar al arcón.",
+  "hints.hint": "Está en un arcón de almacenaje junto al segundo Circus of Values (esquina noroeste). Tendrás que agacharte bajo la tubería rota para llegar al arcón.",
+  "hints.exact": "Cuando entres en la sala con la pancarta “No Gods or Kings. Only Man.”, ve a la izquierda de la torreta hacia el Circus of Values. La entrada de diario está dentro de la caja de almacenaje que hay justo al lado."
+ },
+ "diary-scoping-the-gate": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Hephaestus — En la sala con un Circus of Values y una Vita-Cámara.",
+  "hints.hint": "En la sala con un Circus of Values y una Vita-Cámara.",
+  "hints.exact": "Desde la última entrada de diario, entra en la siguiente sala y gira bruscamente a la izquierda. La entrada de diario está junto a otra máquina Circus of Values."
+ },
+ "diary-going-to-heat-loss": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Hephaestus — En la sala con la entrada a la oficina de Ryan",
+  "hints.hint": "en el cadáver de la tercera columna de la derecha.",
+  "hints.exact": "Después de intentar accionar el disyuntor para entrar en la oficina de Ryan, date la vuelta y registra el cadáver femenino que brilla justo a tu izquierda. Lleva encima la entrada de diario.",
+  "diary.interpretationAtDiscovery": "El jugador ve que alguien más intentó el mismo camino hacia Ryan y que acabó mal: la entrada de diario está sobre su cadáver colgado en la sala de trofeos."
+ },
+ "diary-stopping-ryan": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Hephaestus — En la sala con la entrada a la oficina de Ryan",
+  "hints.hint": "en el cadáver de la primera columna de la derecha.",
+  "hints.exact": "En el mismo lado de la sala, avanza tres columnas desde la última entrada de diario. La siguiente entrada está en el cadáver del hombre.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]"
+ },
+ "diary-a-man-or-a-parasite": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Hephaestus — En la sala con la entrada a la oficina de Ryan",
+  "hints.hint": "en un escritorio de la sala de la derecha.",
+  "hints.exact": "Desde el cadáver, sube el pequeño tramo de escaleras detrás de la columna y entra en la salita de la pared izquierda. La entrada de diario está sobre un escritorio en el centro.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]"
+ },
+ "diary-fontaine-s-legacy": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "sube a las escaleras sobre \"Workshops\" y el Bot Shutdown Panel.",
+  "hints.exact": "En lo alto de las escaleras donde te encuentras por primera vez con un gorila, la entrada de diario está junto a una silla, frente a una Vita-Cámara."
+ },
+ "diary-running-short-on-r-34s": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Hephaestus — En un escritorio fuera de la entrada de los Workshops.",
+  "hints.hint": "En un escritorio fuera de la entrada de los Workshops.",
+  "hints.exact": "Ahora baja las escaleras y gira a la izquierda."
+ },
+ "diary-impossible-anywhere-else": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el escritorio al pie de la pasarela.",
+  "hints.exact": "Desde la entrada de los Workshops, baja por las escaleras de la derecha y vuelve a girar a la derecha por la siguiente escalera. Esta entrada de diario está al fondo del todo de Hephaestus Core, en un escritorio frente a un Circus of Values.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]"
+ },
+ "diary-assassin": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "cerca del Jardín de las Recolectoras.",
+  "hints.exact": "Esta entrada de diario está justo a la izquierda de este Jardín de las Recolectoras en Hephaestus Core."
+ },
+ "diary-kyburz-door-code": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el suelo, en el rincón.",
+  "hints.exact": "Sigue el marcador de misión hasta Heat Loss Monitoring. La entrada de diario está en el rincón del fondo a la derecha del primer piso, cerca de una lata de Ionic Gel.",
+  "diary.summary": "Pablo Navarro cuenta que emborrachó a Kyburz y éste le reveló que la clave de su oficina corresponde a la fecha del Día de Australia. Desde entonces, cada semana roba un par de dólares de la caja sin que el australiano lo note, y deja caer que algún día podría ser más ambicioso. La entrada de diario revela así el código de la oficina."
+ },
+ "diary-getting-a-break": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el escritorio cerca del tónico.",
+  "hints.exact": "Ahora baja en Heat Loss Monitoring. Frente a la sección inundada llena de electricidad hay otro nivel inferior parecido. La entrada de diario está donde señala tu marcador de misión, en un escritorio junto a un tónico."
+ },
+ "diary-genetic-arms-race": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en la zona inundada, sobre el escritorio.",
+  "hints.exact": "Ve al otro nivel inferior electrificado de Heat Loss Monitoring. A la izquierda hay un balcón sobre la zona con un panel de control que puedes piratear para cortar la electricidad. La entrada de diario está en un escritorio en el rincón del fondo a la izquierda de ese nivel.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]"
+ },
+ "diary-device-almost-finished": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el escritorio frente al pie de las escaleras.",
+  "hints.exact": "En los Workshops, baja las escaleras y piratea o destruye las torretas. Justo delante de las escaleras por las que bajaste hay una pequeña oficina con un Banco genético. La entrada de diario está en uno de los escritorios."
+ },
+ "diary-market-maintenance-code": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Hephaestus — Debajo de las escaleras",
+  "hints.hint": "al final del corto hueco escondido tras la pared a la izquierda de la entrada de la oficina de Kyburz, entre la escalera y la torreta.",
+  "hints.exact": "Esta entrada de diario está debajo de las escaleras por las que bajaste. En la pared izquierda hay un hueco escondido entre la torreta y una pantalla que parpadea “Please Stand By”. Cuesta verlo porque queda oculto en las sombras contra la pared.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]",
+  "diary.summary": "Pablo Navarro explica que localizó un bloqueo en los tubos y siguió el problema hasta la Feria agrícola, en el otro extremo de Rapture. Lo arregló, cambió juntas y recuerda la clave de acceso por si hace falta volver a hacer mantenimiento."
+ },
+ "diary-the-dream": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en un cadáver tendido entre dos escritorios en la mitad delantera de la sala del fondo.",
+  "hints.exact": "Sigue el marcador de misión por el pasillo de los Workshops de Hephaestus y encontrarás un cadáver en medio de la sala, frente a una Healing Station. La entrada de diario está en su cuerpo. ¿Kyburz?...",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]"
+ },
+ "diary-assembling-the-bomb": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Hephaestus — En el taller secreto al otro lado del túnel de acceso",
+  "hints.hint": "en el escritorio frente al artefacto.",
+  "hints.exact": "El marcador de misión te llevará por un hueco al fondo de los Workshops. Esta entrada de diario forma parte de la historia y está en una mesa de trabajo cerca de un tónico."
+ },
+ "diary-great-chain-moves-slowly": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Hephaestus — Oficina de Kyburz",
+  "hints.hint": "en el escritorio del fondo de la sala.",
+  "hints.exact": "Ve a la oficina de Kyburz, la puerta cerrada entre las dos torretas. El código es 0126. Cuélate entre los cables trampa y encontrarás esta entrada de diario en un escritorio al fondo. (El interruptor de la nitroglicerina está en el lado de este escritorio que mira a la estación Poder para el pueblo)."
+ },
+ "diary-the-vita-chamber": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Control central de Rapture — Sala de control",
+  "hints.hint": "el escritorio junto a la Vita-Cámara.",
+  "hints.exact": "Al entrar en la sala de control, gira a la izquierda hacia la Vita-Cámara. La entrada de diario está en una mesa justo al lado.",
+  "diary.contextNote": "Yi Suchong anota la primera fase de las pruebas de la Vita-Cámara.",
+  "diary.summary": "Suchong informa del despliegue inicial de la Vita-Cámara para Ryan Industries. Dice que Sinclair y Alexander intentaron explicarle la ciencia, hablando de reconstrucción por plásmidos y entrelazamiento cuántico, pero que él no los cree. Anota que Ryan sólo permite sintonizarla con su propia frecuencia genética durante las pruebas."
+ },
+ "diary-mind-control-test": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Control central de Rapture — En la sala de control (tras el hueco de acceso), sobre la mesa.",
+  "hints.hint": "En la sala de control (tras el hueco de acceso), sobre la mesa.",
+  "hints.exact": "Después de arrastrarte por el conducto y dejarte caer, la siguiente entrada de diario está en una mesa debajo del… proyecto de fin de semana de Ryan."
+ },
+ "diary-baby-status": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Control central de Rapture — En la sala de control (tras el hueco de acceso), sobre la mesa.",
+  "hints.hint": "En la sala de control (tras el hueco de acceso), sobre la mesa.",
+  "hints.exact": "Junto a la última entrada de diario, en la misma mesa, antes de enfrentarte a Ryan."
+ },
+ "little-sister-olympus-heights-1": {
+  "method": "Derrotar al Big Daddy asociado (Rosie de élite) y rescatar o cosechar",
+  "hints.hint": "Rosie de élite"
+ },
+ "little-sister-olympus-heights-2": {
+  "method": "Derrotar al Big Daddy asociado (Rosie de élite) y rescatar o cosechar",
+  "hints.hint": "Rosie de élite"
+ },
+ "journal-clive-beauchamp": {
+  "hints.exact": "Mercury Suites, 2.º piso, apartamento Este, mesa de la sala de TV"
+ },
+ "pttp-08-olympus-heights": {
+  "nameEs": "Poder para el pueblo #8",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "hints.hint": "Vestíbulo de Mercury Suites",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "pttp-09-olympus-heights": {
+  "nameEs": "Poder para el pueblo #9",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "missableNote": "sí: requiere dejar vivo a Cohen en Fort Frolic"
+ },
+ "tonic-armored-shell-2": {
+  "nameEs": "Casco blindado 2",
+  "method": "regalo de las Little Sisters (5.º regalo, 15.ª LS rescatada)",
+  "hints.hint": "Regalo de Tenenbaum en el Jardín de las Recolectoras",
+  "hints.exact": "Regalo de Tenenbaum en el Jardín de las Recolectoras"
+ },
+ "tonic-speedy-hacker-2": {
+  "nameEs": "Pirata veloz 2",
+  "hints.hint": "Jardín de las Recolectoras desde Olympus Heights (50)",
+  "hints.exact": "Jardín de las Recolectoras desde Olympus Heights (50)"
+ },
+ "tonic-clever-inventor": {
+  "nameEs": "Inventor inteligente",
+  "hints.hint": "Apartamento de Suchong (zona inundada) junto a la entrada de diario Antídoto de control mental; comprable (50) en PP",
+  "hints.exact": "Apartamento de Suchong (zona inundada) junto a la entrada de diario Antídoto de control mental; comprable (50) en PP"
+ },
+ "tonic-electric-flesh-2": {
+  "nameEs": "Piel eléctrica 2"
+ },
+ "diary-mozart-of-genetics": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "Snack bar de Bistro Square, cerca del mamparo hacia la Plaza Apollo.",
+  "hints.exact": "Esta entrada de diario está dentro del Bistro, encima del mostrador que mira hacia la salida con la torreta, no la de la cámara de seguridad.",
+  "reveals.1.text": "La gramola de Fontaine / Mozart de la genética / Antídoto de control mental",
+  "reveals.2.text": "La gramola de Fontaine / Mozart de la genética / Antídoto de control mental"
+ },
+ "diary-fontaine-s-human-jukebox": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Olympus Heights — Apartamento de Suchong",
+  "hints.hint": "primer piso, en la sala sur.",
+  "hints.exact": "Sigue el marcador de misión hasta la suite del Dr. Suchong. Al entrar, baja por el pasillo de la izquierda; la entrada de diario está detrás de una barricada, entre escombros.",
+  "reveals.1.text": "La gramola de Fontaine / Mozart de la genética / Antídoto de control mental"
+ },
+ "diary-mind-control-antidote": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Olympus Heights — Apartamento de Suchong",
+  "hints.hint": "primer piso, en la sala más al sur.",
+  "hints.exact": "Entra en la zona inundada de la suite de Suchong y gira a la izquierda. La entrada de diario está en un escritorio junto a un tónico. Forma parte de la historia.",
+  "reveals.0.text": "La gramola de Fontaine / Mozart de la genética / Antídoto de control mental",
+  "reveals.1.text": "La gramola de Fontaine / Mozart de la genética / Antídoto de control mental",
+  "diary.summary": "El autor describe a Fontaine como una especie de fantasma que usa su mito como poder, aunque en el fondo es un estafador. Teme acabar del lado perdedor del timo, así que encargó el Lot 192, un antídoto contra el plásmido de control mental. Le dijo a Suchong que no lo contara ni a Tenenbaum, y Suchong obedece."
+ },
+ "diary-artist-woman": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Olympus Heights — Apartamento de Culpepper",
+  "hints.hint": "primer piso, a la derecha de la entrada.",
+  "hints.exact": "Sigue hasta la siguiente suite a la izquierda, la de Anna Culpepper. La entrada de diario está justo pasado el recibidor, a tu derecha, sobre una mesa pequeña."
+ },
+ "diary-fontaine-s-breakup": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "en el tercer piso, cerca de la U-Invent y la cámara del fotógrafo.",
+  "hints.exact": "Sube al tercer piso de Mercury Suites. Si aún no la has recogido, coge la entrada de diario de la historia que está justo enfrente de la U-Invent, con vistas al vestíbulo. Te dará el código del ascensor de Fontaine: 5744."
+ },
+ "diary-sad-saps": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "Apartamento de Fontaine, en una mesita entre dos sofás.",
+  "hints.exact": "Sube en ascensor al apartamento de Fontaine. Al entrar en la suite principal, ve a la derecha antes de las escaleras. Encontrarás la entrada de diario en una mesa de centro cerca de un estante de puros.",
+  "reveals.0.text": "Pobres diablos",
+  "diary.summary": "Fontaine se burla de los recién llegados que creen que serán magnates y olvidan que alguien debe fregar los baños. Les da una cama y sopa y ellos le entregan sus vidas. Se pregunta quién necesita un ejército teniendo la Casa de Fontaine para los Pobres."
+ },
+ "tonic-machine-buster-2": {
+  "nameEs": "Machacamáquinas 2",
+  "hints.hint": "Jardín de las Recolectoras de Olympus Heights (50) (Plasmid Pack; sin # en la guía de Steam)",
+  "hints.exact": "Jardín de las Recolectoras de Olympus Heights (50) (Plasmid Pack; sin # en la guía de Steam)"
+ },
+ "little-sister-apollo-square-1": {
+  "method": "Derrotar al Big Daddy asociado (Rosie de élite) y rescatar o cosechar",
+  "hints.hint": "Rosie de élite",
+  "hints.exact": "Rosie de élite"
+ },
+ "little-sister-apollo-square-2": {
+  "method": "Derrotar al Big Daddy asociado (Rosie de élite) y rescatar o cosechar",
+  "hints.hint": "Rosie de élite",
+  "hints.exact": "Rosie de élite"
+ },
+ "newspaper-atlas-raids-again": {
+  "hints.exact": "Artemis Suites, 3.er piso, mostrador de una sala oscura"
+ },
+ "pttp-10-apollo-square": {
+  "nameEs": "Poder para el pueblo #10",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "tonic-medical-expert-3": {
+  "nameEs": "Experto médico 3"
+ },
+ "tonic-focused-hacker-2": {
+  "nameEs": "Pirata concentrado 2",
+  "hints.hint": "Hestia Chambers, 4.º piso (Atlas HQ), junto a la caja fuerte y a la entrada de diario El timo más largo; comprable (50) en PP",
+  "hints.exact": "Hestia Chambers, 4.º piso (Atlas HQ), junto a la caja fuerte y a la entrada de diario El timo más largo; comprable (50) en PP"
+ },
+ "tonic-prolific-inventor": {
+  "nameEs": "Inventor prolífico",
+  "method": "regalo de las Little Sisters (6.º regalo, 18.ª LS)"
+ },
+ "diary-what-s-happening-here": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Plaza Apollo — Plaza Apollo",
+  "hints.hint": "en el suelo, junto al mamparo de Olympus Heights.",
+  "hints.exact": "Esta entrada de diario está poco después de entrar en la Plaza Apollo, cerca del Circus of Values de la izquierda.",
+  "reveals.0.text": "Diane McClintock llegó furiosa a la Plaza Apollo, pero se encuentra con hombres armados por todas partes. Ve a una mujer intentar escapar por la valla y a un guardia de Ryan prenderle fuego con un gesto. No entiende qué está pasando allí.",
+  "reveals.1.text": "Diane McClintock llegó furiosa a la Plaza Apollo, pero se encuentra con hombres armados por todas partes. Ve a una mujer intentar escapar por la valla y a un guardia de Ryan prenderle fuego con un gesto. No entiende qué está pasando allí.",
+  "reveals.2.text": "¿Qué está pasando? / Atlas vive",
+  "diary.contextNote": "Diane McClintock, recién llegada a la Plaza Apollo.",
+  "diary.summary": "Diane McClintock llegó furiosa a la Plaza Apollo, pero se encuentra con hombres armados por todas partes. Ve a una mujer intentar escapar por la valla y a un guardia de Ryan prenderle fuego con un gesto. No entiende qué está pasando allí."
+ },
+ "diary-atlas-lives": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Plaza Apollo — Plaza Apollo",
+  "hints.hint": "cerca del Jardín de las Recolectoras.",
+  "hints.exact": "Cuando entres en la gran sala de las horcas, ve a la derecha hacia el Jardín de las Recolectoras; la entrada de diario está a la izquierda, cerca de una caja de almacenaje.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]",
+  "reveals.0.text": "Diane sobornó a un guardia para entrar en la Plaza Apollo. Describe un lugar terrible: una mujer muerta en la calle que la gente ignora, y por todas partes pintadas con 'Atlas vive'. No sabe qué significa, pero percibe que es importante para esa gente.",
+  "reveals.1.text": "Diane sobornó a un guardia para entrar en la Plaza Apollo. Describe un lugar terrible: una mujer muerta en la calle que la gente ignora, y por todas partes pintadas con 'Atlas vive'. No sabe qué significa, pero percibe que es importante para esa gente.",
+  "diary.contextNote": "Diane McClintock, durante su visita a la Plaza Apollo.",
+  "diary.summary": "Diane sobornó a un guardia para entrar en la Plaza Apollo. Describe un lugar terrible: una mujer muerta en la calle que la gente ignora, y por todas partes pintadas con 'Atlas vive'. No sabe qué significa, pero percibe que es importante para esa gente."
+ },
+ "diary-protection-bond": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Plaza Apollo — Artemis, segundo piso",
+  "hints.hint": "En la clínica de Suchong, cerca de la dosis de Lot 192.",
+  "hints.exact": "Sigue el marcador de misión hasta la oficina de Suchong. La siguiente entrada de diario está en el suelo junto a… bueno… Suchong."
+ },
+ "diary-meeting-atlas": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Plaza Apollo — Hestia Chambers, primer piso",
+  "hints.hint": "Casa de Fontaine para los Pobres (frente al primer tramo de escaleras), a la derecha de la entrada, dentro de un baúl de viaje.",
+  "hints.exact": "Antes de seguir el marcador de misión bajando en el ascensor, sigue la calle hasta la Casa de Fontaine para los Pobres. Al entrar, gira a la derecha y verás una choza de chatarra con un cadáver y un baúl de viaje dentro. La entrada de diario está en el baúl.",
+  "reveals.0.text": "Diane cuenta que la gente de la Plaza Apollo confía en ella, aunque es la amante de Ryan, y que la llevaron ante Atlas. Le preguntó si iba a liderar un levantamiento y él respondió que no es un libertador, que los libertadores no existen y que la gente se liberará sola. Añade que creyó que Ryan era un gran hombre y que fue una tonta.",
+  "reveals.1.text": "Diane cuenta que la gente de la Plaza Apollo confía en ella, aunque es la amante de Ryan, y que la llevaron ante Atlas. Le preguntó si iba a liderar un levantamiento y él respondió que no es un libertador, que los libertadores no existen y que la gente se liberará sola. Añade que creyó que Ryan era un gran hombre y que fue una tonta.",
+  "diary.summary": "Diane cuenta que la gente de la Plaza Apollo confía en ella, aunque es la amante de Ryan, y que la llevaron ante Atlas. Le preguntó si iba a liderar un levantamiento y él respondió que no es un libertador, que los libertadores no existen y que la gente se liberará sola. Añade que creyó que Ryan era un gran hombre y que fue una tonta."
+ },
+ "diary-the-longest-con": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Plaza Apollo — Hestia Chambers, cuarto piso",
+  "hints.hint": "Cuartel general de Atlas, en el escritorio junto al tónico.",
+  "hints.exact": "Desde la estación Poder para el pueblo del cuartel general de Atlas, ve por el pasillo y encontrarás esta entrada de diario en un escritorio cerca de un tónico.",
+  "reveals.2.text": "El timo más largo",
+  "reveals.3.text": "El timo más largo"
+ },
+ "diary-today-s-raid": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Plaza Apollo — Hestia Chambers, cuarto piso",
+  "hints.hint": "Cuartel general de Atlas, en un cadáver cerca de la caja fuerte.",
+  "hints.exact": "Frente a la entrada de diario n.º 112 y al tónico n.º 47 habrá un cadáver. Lleva encima la siguiente entrada de diario. ¿Podría ser la pobre Diane McClintock?",
+  "reveals.2.text": "La incursión de hoy"
+ },
+ "little-sister-point-prometheus-1": {
+  "method": "Derrotar al Big Daddy asociado (Rosie de élite) y rescatar o cosechar",
+  "hints.hint": "Rosie de élite",
+  "hints.exact": "Rosie de élite"
+ },
+ "little-sister-point-prometheus-2": {
+  "method": "Derrotar al Big Daddy asociado (Rosie de élite) y rescatar o cosechar",
+  "hints.hint": "Rosie de élite",
+  "hints.exact": "Rosie de élite"
+ },
+ "little-sister-point-prometheus-3": {
+  "method": "Derrotar al Big Daddy asociado (Rosie de élite) y rescatar o cosechar",
+  "hints.hint": "Rosie de élite",
+  "hints.exact": "Rosie de élite"
+ },
+ "journal-babcock-twins": {
+  "hints.exact": "Little Wonders, sala de autopsias, almacenamiento de residuos al fondo a la izquierda [emparejado por orden de lista]"
+ },
+ "newspaper-disappearances-in-rapture": {
+  "hints.exact": "Suit Assembly, piso superior, escritorios con vistas al canal de Escoltas Blindadas Failsafe [emparejado por orden de lista]"
+ },
+ "pttp-11-point-prometheus": {
+  "nameEs": "Poder para el pueblo #11",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "pttp-12-point-prometheus": {
+  "nameEs": "Poder para el pueblo #12",
+  "method": "usar la máquina (1 uso, 1 mejora a elegir)",
+  "hints.exact": "Optimized Eugenics > Eugenic Analysis: pared del fondo, junto al Banco genético",
+  "missableNote": "no (1 uso por máquina; puedes volver si no la usaste)"
+ },
+ "tonic-safecracker-2": {
+  "nameEs": "Desvalijador 2",
+  "hints.hint": "Centro de Educación Little Wonders, sala de autopsias (escritorio junto a un vial de feromonas)",
+  "hints.exact": "Centro de Educación Little Wonders, sala de autopsias (escritorio junto a un vial de feromonas)"
+ },
+ "tonic-damage-research-2": {
+  "nameEs": "Estudioso 2",
+  "hints.hint": "Mendel Family Library, cerca de las botas de Big Daddy (tras la torreta lanzacohetes)",
+  "hints.exact": "Mendel Family Library, cerca de las botas de Big Daddy (tras la torreta lanzacohetes)"
+ },
+ "tonic-alarm-expert-2": {
+  "nameEs": "Experto en alarmas 2"
+ },
+ "tonic-hacker-s-delight-3": {
+  "nameEs": "Deleite de pirata 3",
+  "hints.hint": "Escoltas Blindadas Failsafe > Candidate Induction, mesa del fondo junto a cascos de Rosie",
+  "hints.exact": "Escoltas Blindadas Failsafe > Candidate Induction, mesa del fondo junto a cascos de Rosie"
+ },
+ "tonic-human-inferno-2": {
+  "nameEs": "Infierno humano 2",
+  "hints.hint": "Jardín de las Recolectoras de Point Prometheus (50) (Plasmid Pack)",
+  "hints.exact": "Jardín de las Recolectoras de Point Prometheus (50) (Plasmid Pack)"
+ },
+ "diary-why-just-girls": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Point Prometheus — Centro de Educación Little Wonders",
+  "hints.hint": "segundo piso, en un escritorio.",
+  "hints.exact": "En el piso superior del centro educativo, ve al pasillo que está sobre las celdas 1-4. A la izquierda habrá dos escritorios; el más alejado tiene la entrada de diario y un osito de peluche."
+ },
+ "diary-changing-employers": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Point Prometheus — Main Hall, en el segundo piso",
+  "hints.hint": "derrite el hielo cerca de la entrada de Optimized Eugenics; estará en la primera papelera de la derecha.",
+  "hints.exact": "En el piso superior del segundo atrio, ve hacia la sección Optimized Eugenics. Antes de llegar a la entrada habrá una puerta congelada frente a un Circus of Values. Quema el hielo y encontrarás la entrada de diario en una papelera a tu derecha.",
+  "note": "1 fuente (es.bioshock.fandom); emparejado por título/orden [título ES sin 2.ª fuente]"
+ },
+ "diary-extra-munitions": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "Plasmid Prototyping, en el suelo cerca de la torreta lanzacohetes.",
+  "hints.exact": "Ve ahora a la siguiente sala, Plasmid Prototyping. La entrada de diario está detrás de la torreta lanzacohetes, al pie de unas escaleras"
+ },
+ "diary-marketing-gold": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.hint": "Test Subject Storage, sobre la máquina de la parte derecha de la sala, cerca del agua.",
+  "hints.exact": "En Optimized Eugenics, entra en Test Subject Storage por la entrada más cercana a Eugenic Analysis. Nada más entrar, la entrada de diario está encima de un terminal a tu derecha.",
+  "reveals.0.text": "Ryan admite que Fontaine tuvo visión para el negocio de plásmidos, pero no entendía las ventas: escondía a las niñas. Ha visto el diseño preliminar de los nuevos Jardines de las Recolectoras, donde estarán a la vista, y cree que presentadas así las Little Sisters serán oro de marketing.",
+  "reveals.1.text": "Ryan admite que Fontaine tuvo visión para el negocio de plásmidos, pero no entendía las ventas: escondía a las niñas. Ha visto el diseño preliminar de los nuevos Jardines de las Recolectoras, donde estarán a la vista, y cree que presentadas así las Little Sisters serán oro de marketing.",
+  "diary.summary": "Ryan admite que Fontaine tuvo visión para el negocio de plásmidos, pero no entendía las ventas: escondía a las niñas. Ha visto el diseño preliminar de los nuevos Jardines de las Recolectoras, donde estarán a la vista, y cree que presentadas así las Little Sisters serán oro de marketing."
+ },
+ "diary-missing-boots": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Point Prometheus — Escoltas Blindadas Failsafe",
+  "hints.hint": "Candidate Conversion, en el escritorio del fondo de la sala.",
+  "hints.exact": "Ve a Escoltas Blindadas Failsafe y entra por la puerta de la derecha. La primera sala a tu derecha será Candidate Conversion. Al fondo encontrarás la entrada de diario en un escritorio cerca de una caja fuerte; forma parte de la historia. (Aunque ya habíamos encontrado las botas antes…)."
+ },
+ "diary-cheap-son-of-a-bitch": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Point Prometheus — Escoltas Blindadas Failsafe",
+  "hints.hint": "junto al Circus of Values.",
+  "hints.exact": "Sal de Candidate Conversion y entra en la gran sala Suit Assembly. Desde este lado, pasa bajo la pasarela de arriba y camina hacia los trajes brillantes a lo lejos. No podrás alcanzarlos desde aquí, pero sigue la barandilla y llegarás a una puerta congelada. Quema el hielo y encontrarás la entrada de diario dentro, en una mesa a tu derecha."
+ },
+ "diary-protector-smell": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Point Prometheus — Escoltas Blindadas Failsafe",
+  "hints.hint": "Suit Assembly, cerca de un ordenador, en el ala oeste del piso superior.",
+  "hints.exact": "Desde la puerta de Candidate Conversion en Suit Assembly, sube las escaleras de su izquierda hasta una zona de trabajo. Encontrarás la entrada de diario en un terminal frente a unos escritorios."
+ },
+ "diary-mistakes": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Point Prometheus — Escoltas Blindadas Failsafe",
+  "hints.hint": "Suit Assembly, junto al Banco genético en la sala central del piso superior.",
+  "hints.exact": "Desde la última entrada de diario, avanza por la pasarela del nivel superior de Suit Assembly. Al fondo encontrarás esta entrada de diario en un terminal junto a una estación de Banco genético."
+ },
+ "diary-protecting-little-ones": {
+  "method": "recoger (objeto, cadáver o estante)",
+  "hints.zone": "Point Prometheus — Escoltas Blindadas Failsafe",
+  "hints.hint": "Suit Assembly, sobre un archivador en el ala este del piso superior.",
+  "hints.exact": "Quédate en el piso superior y cruza la pasarela paralela hasta una sala idéntica a la de la entrada de diario n.º 120. La última entrada de diario está sobre un archivador junto a dos escritorios."
+ },
+ "reel-excelsior": {
+  "hints.zone": "Terreno de Pruebas"
+ }
+}

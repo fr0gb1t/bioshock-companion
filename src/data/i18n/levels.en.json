@@ -1,0 +1,13 @@
+{
+ "welcome-to-rapture": {
+  "noReturnNote": "You cannot return after completing it."
+ },
+ "rapture-central-control": {
+  "noReturnNote": "You cannot return after completing it (Ryan)."
+ },
+ "fontaine": {
+  "noReturnNote": "You cannot return (affects Historian). No Vita-Chamber in the final fight.",
+  "nameEs": "Fontaine (final level)",
+  "nameEn": "Fontaine (final level)"
+ }
+}

@@ -17,7 +17,7 @@ test.describe('rutinas', () => {
   test('el avance se guarda y sobrevive a recargar', async ({ page }) => {
     await startGame(page);
     await page.goto('/rutinas');
-    await page.getByRole('button', { name: /sumar cinco a hackeos exitosos/i }).click();
+    await page.getByRole('button', { name: /sumar cinco a pirateos con éxito/i }).click();
     await expect(page.getByText('5 / 50')).toBeVisible();
     await expect.poll(() => page.evaluate(async () => {
       const db = await new Promise<IDBDatabase>((res, rej) => { const r = indexedDB.open('keyval-store'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });

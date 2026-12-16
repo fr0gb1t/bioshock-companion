@@ -1,0 +1,350 @@
+{
+ "ACHIEVEMENT_7": {
+  "nameEs": "Bienvenido a Rapture terminado",
+  "descriptionEs": "Completa con éxito el nivel Bienvenido a Rapture.",
+  "howTo": "Completa con éxito el nivel Bienvenido a Rapture."
+ },
+ "ACHIEVEMENT_20": {
+  "nameEs": "Dr. Steinman derrotado",
+  "descriptionEs": "Has derrotado al enloquecido Dr. Steinman.",
+  "howTo": "Has derrotado al enloquecido Dr. Steinman."
+ },
+ "ACHIEVEMENT_22": {
+  "nameEs": "Peach Wilkins derrotado",
+  "descriptionEs": "Has derrotado a Peach Wilkins.",
+  "howTo": "Has derrotado a Peach Wilkins."
+ },
+ "ACHIEVEMENT_55": {
+  "nameEs": "Atlas derrotado",
+  "descriptionEs": "Has derrotado a Atlas.",
+  "howTo": "Has derrotado a Atlas."
+ },
+ "ACHIEVEMENT_24": {
+  "nameEs": "Bosque revivido",
+  "descriptionEs": "Has revivido los bosques de Arcadia.",
+  "howTo": "Has revivido los bosques de Arcadia."
+ },
+ "ACHIEVEMENT_26": {
+  "nameEs": "Obra maestra de Cohen terminada",
+  "descriptionEs": "Has terminado la gran obra maestra de Sander Cohen.",
+  "howTo": "Has terminado la gran obra maestra de Sander Cohen."
+ },
+ "ACHIEVEMENT_28": {
+  "nameEs": "Andrew Ryan derrotado",
+  "descriptionEs": "Has derrotado a Andrew Ryan.",
+  "howTo": "Has derrotado a Andrew Ryan."
+ },
+ "ACHIEVEMENT_103": {
+  "nameEs": "Especialista en armas",
+  "descriptionEs": "Consigue todas las mejoras de todas las armas.",
+  "howTo": "Consigue todas las mejoras de todas las armas."
+ },
+ "ACHIEVEMENT_97": {
+  "nameEs": "Ha mejorado un arma",
+  "descriptionEs": "Consigue al menos una mejora de arma.",
+  "howTo": "Consigue al menos una mejora de arma."
+ },
+ "ACHIEVEMENT_111": {
+  "nameEs": "Gorila investigado",
+  "descriptionEs": "Investiga por completo al Gorila.",
+  "howTo": "Investiga por completo al Gorila."
+ },
+ "ACHIEVEMENT_114": {
+  "nameEs": "Fotógrafo prolífico",
+  "descriptionEs": "Haz al menos una foto de cada grupo de investigación.",
+  "howTo": "Haz al menos una foto de cada grupo de investigación."
+ },
+ "ACHIEVEMENT_118": {
+  "nameEs": "Un pirateo con éxito",
+  "descriptionEs": "Completa al menos un pirateo con éxito.",
+  "howTo": "Completa al menos un pirateo con éxito."
+ },
+ "ACHIEVEMENT_104": {
+  "nameEs": "Splicer matón investigado",
+  "descriptionEs": "Investiga por completo al Splicer matón.",
+  "howTo": "Investiga por completo al Splicer matón."
+ },
+ "ACHIEVEMENT_106": {
+  "nameEs": "Splicer araña investigado",
+  "descriptionEs": "Investiga por completo al Splicer araña.",
+  "howTo": "Investiga por completo al Splicer araña."
+ },
+ "ACHIEVEMENT_107": {
+  "nameEs": "Splicer houdini investigado",
+  "descriptionEs": "Investiga por completo al Splicer houdini.",
+  "howTo": "Investiga por completo al Splicer houdini."
+ },
+ "ACHIEVEMENT_105": {
+  "nameEs": "Splicer escupeplomo investigado",
+  "descriptionEs": "Investiga por completo al Splicer escupeplomo.",
+  "howTo": "Investiga por completo al Splicer escupeplomo."
+ },
+ "ACHIEVEMENT_108": {
+  "nameEs": "Splicer nitro investigado",
+  "descriptionEs": "Investiga por completo al Splicer nitro.",
+  "howTo": "Investiga por completo al Splicer nitro."
+ },
+ "ACHIEVEMENT_110": {
+  "nameEs": "Rosie investigado",
+  "descriptionEs": "Investiga por completo a la Rosie.",
+  "howTo": "Investiga por completo a la Rosie."
+ },
+ "ACHIEVEMENT_113": {
+  "nameEs": "Little Sister totalmente investigada",
+  "descriptionEs": "Investiga por completo a la Little Sister.",
+  "howTo": "Investiga por completo a la Little Sister."
+ },
+ "ACHIEVEMENT_116": {
+  "nameEs": "Foto de calidad",
+  "descriptionEs": "Haz una foto de investigación de la máxima calidad.",
+  "howTo": "Haz una foto de investigación de la máxima calidad."
+ },
+ "ACHIEVEMENT_119": {
+  "nameEs": "Bot de seguridad pirateado",
+  "descriptionEs": "Piratea con éxito un bot de seguridad.",
+  "howTo": "Piratea con éxito un bot de seguridad."
+ },
+ "ACHIEVEMENT_121": {
+  "nameEs": "Torreta pirateada",
+  "descriptionEs": "Piratea con éxito una torreta.",
+  "howTo": "Piratea con éxito una torreta."
+ },
+ "ACHIEVEMENT_120": {
+  "nameEs": "Cámara de seguridad pirateada",
+  "descriptionEs": "Piratea con éxito una cámara de seguridad.",
+  "howTo": "Piratea con éxito una cámara de seguridad."
+ },
+ "ACHIEVEMENT_122": {
+  "nameEs": "Máquina expendedora pirateada",
+  "descriptionEs": "Piratea con éxito una máquina expendedora.",
+  "howTo": "Piratea con éxito una máquina expendedora."
+ },
+ "ACHIEVEMENT_123": {
+  "nameEs": "Caja fuerte pirateada",
+  "descriptionEs": "Piratea con éxito una caja fuerte.",
+  "howTo": "Piratea con éxito una caja fuerte."
+ },
+ "ACHIEVEMENT_129": {
+  "nameEs": "Inventor de munición",
+  "descriptionEs": "Inventa con éxito todos los tipos de munición posibles.",
+  "howTo": "Inventa con éxito todos los tipos de munición posibles."
+ },
+ "ACHIEVEMENT_133": {
+  "nameEs": "Realmente bueno en esto",
+  "descriptionEs": "Termina el juego en la dificultad más alta.",
+  "howTo": "Termina el juego en la dificultad más alta.",
+  "bestMoment": "partida en la dificultad máxima (Superviviente, según comentarios)"
+ },
+ "ACHIEVEMENT_125": {
+  "nameEs": "Inventor básico",
+  "descriptionEs": "Inventa con éxito al menos un objeto.",
+  "howTo": "Inventa con éxito al menos un objeto."
+ },
+ "ACHIEVEMENT_30": {
+  "nameEs": "Control mental superado",
+  "descriptionEs": "Has superado el control mental de Fontaine.",
+  "howTo": "Has superado el control mental de Fontaine."
+ },
+ "ACHIEVEMENT_96": {
+  "nameEs": "Una ranura comprada",
+  "descriptionEs": "Compra una ranura en cualquier categoría de plásmidos o tónicos.",
+  "howTo": "Compra una ranura en cualquier categoría de plásmidos o tónicos."
+ },
+ "ACHIEVEMENT_117": {
+  "nameEs": "Un splicer investigado",
+  "descriptionEs": "Haz al menos una foto de investigación de un Splicer.",
+  "howTo": "Haz al menos una foto de investigación de un Splicer."
+ },
+ "ACHIEVEMENT_134": {
+  "nameEs": "Tratado con todas Little Sisters",
+  "descriptionEs": "Cosecha o rescata a todas las Little Sisters del juego.",
+  "howTo": "Cosecha o rescata a todas las Little Sisters del juego."
+ },
+ "ACHIEVEMENT_72": {
+  "nameEs": "Una categoría al máximo",
+  "descriptionEs": "Has comprado todas las ranuras de una de las categorías de plásmidos o tónicos.",
+  "howTo": "Has comprado todas las ranuras de una de las categorías de plásmidos o tónicos."
+ },
+ "ACHIEVEMENT_94": {
+  "nameEs": "Todas las categorías al máximo",
+  "descriptionEs": "Has comprado todas las ranuras de las cuatro categorías de plásmidos y tónicos.",
+  "howTo": "Has comprado todas las ranuras de las cuatro categorías de plásmidos y tónicos."
+ },
+ "ACHIEVEMENT_98": {
+  "nameEs": "1 arma totalmente mejorada",
+  "descriptionEs": "Mejora por completo un arma.",
+  "howTo": "Mejora por completo un arma."
+ },
+ "ACHIEVEMENT_99": {
+  "nameEs": "2 armas totalmente mejoradas",
+  "descriptionEs": "Mejora por completo dos armas.",
+  "howTo": "Mejora por completo dos armas."
+ },
+ "ACHIEVEMENT_100": {
+  "nameEs": "3 armas totalmente mejoradas",
+  "descriptionEs": "Mejora por completo tres armas.",
+  "howTo": "Mejora por completo tres armas."
+ },
+ "ACHIEVEMENT_101": {
+  "nameEs": "4 armas totalmente mejoradas",
+  "descriptionEs": "Mejora por completo cuatro armas.",
+  "howTo": "Mejora por completo cuatro armas."
+ },
+ "ACHIEVEMENT_102": {
+  "nameEs": "5 armas totalmente mejoradas",
+  "descriptionEs": "Mejora por completo cinco armas.",
+  "howTo": "Mejora por completo cinco armas."
+ },
+ "ACHIEVEMENT_135": {
+  "nameEs": "Convertido en Big Daddy",
+  "descriptionEs": "Te has convertido en un Big Daddy.",
+  "howTo": "Te has convertido en un Big Daddy."
+ },
+ "ACHIEVEMENT_136": {
+  "nameEs": "Ganador afortunado",
+  "descriptionEs": "Consigue el premio gordo en una tragaperras.",
+  "howTo": "Consigue el premio gordo en una tragaperras."
+ },
+ "ACHIEVEMENT_137": {
+  "nameEs": "Ironía",
+  "descriptionEs": "Has fotografiado el cadáver de Sander Cohen.",
+  "howTo": "Has fotografiado el cadáver de Sander Cohen."
+ },
+ "ACHIEVEMENT_138": {
+  "nameEs": "Cuarto de Cohen encontrado",
+  "descriptionEs": "Has entrado en los aposentos privados de Sander Cohen.",
+  "howTo": "Has entrado en los aposentos privados de Sander Cohen."
+ },
+ "ACHIEVEMENT_139": {
+  "nameEs": "Tostadora en la bañera",
+  "descriptionEs": "Electrocuta a un enemigo en el agua.",
+  "howTo": "Electrocuta a un enemigo en el agua."
+ },
+ "ACHIEVEMENT_132": {
+  "nameEs": "Historiador",
+  "descriptionEs": "Encuentra todas las entradas de diario.",
+  "howTo": "Encuentra todas las entradas de diario.",
+  "requirements.0.label": "Escuchar las 122 entradas de diario"
+ },
+ "ACHIEVEMENT_124": {
+  "nameEs": "Pirata experto",
+  "descriptionEs": "Completa con éxito 50 pirateos.",
+  "howTo": "Completa con éxito 50 pirateos."
+ },
+ "ACHIEVEMENT_130": {
+  "nameEs": "Salvador de Little Sisters",
+  "descriptionEs": "Termina el juego sin cosechar ninguna Little Sister.",
+  "howTo": "Termina el juego sin cosechar ninguna Little Sister."
+ },
+ "ACHIEVEMENT_128": {
+  "nameEs": "Inventor ávido",
+  "descriptionEs": "Inventa con éxito al menos 100 objetos.",
+  "howTo": "Inventa con éxito al menos 100 objetos."
+ },
+ "ACHIEVEMENT_131": {
+  "nameEs": "Coleccionista de tónicos",
+  "descriptionEs": "Recoge o inventa 53 tónicos de las categorías física, de ingeniería y de combate.",
+  "howTo": "Recoge o inventa 53 tónicos de las categorías física, de ingeniería y de combate."
+ },
+ "ACHIEVEMENT_115": {
+  "nameEs": "Doctorado en investigación",
+  "descriptionEs": "Completa al máximo todas las investigaciones posibles.",
+  "howTo": "Completa al máximo todas las investigaciones posibles."
+ },
+ "ACHIEVEMENT_141": {
+  "nameEs": "Ímpetu",
+  "descriptionEs": "Termina el juego en dificultad Difícil sin usar ninguna Vita-Cámara.",
+  "howTo": "Termina el juego en dificultad Difícil sin usar ninguna Vita-Cámara.",
+  "restrictions.1.label": "Dificultad difícil",
+  "bestMoment": "partida en Difícil"
+ },
+ "ACHIEVEMENT_142": {
+  "nameEs": "Elegí lo Imposible",
+  "descriptionEs": "Termina el juego en dificultad Superviviente sin usar ninguna Vita-Cámara.",
+  "howTo": "Termina el juego en dificultad Superviviente sin usar ninguna Vita-Cámara.",
+  "restrictions.1.label": "Dificultad superviviente",
+  "bestMoment": "partida en Superviviente"
+ },
+ "ACHIEVEMENT_143": {
+  "nameEs": "“La individualidad del equipo” - Rescatador",
+  "descriptionEs": "Rescata a la Little Sister en “La individualidad del equipo”.",
+  "howTo": "Rescata a la Little Sister en “La individualidad del equipo”."
+ },
+ "ACHIEVEMENT_144": {
+  "nameEs": "“La individualidad del equipo” - Experto",
+  "descriptionEs": "Rescata a la Little Sister en “La individualidad del equipo” en menos de 3:00.",
+  "howTo": "Rescata a la Little Sister en “La individualidad del equipo” en menos de 3:00."
+ },
+ "ACHIEVEMENT_145": {
+  "nameEs": "“La individualidad del equipo” - Coleccionista",
+  "descriptionEs": "Encuentra todas las rosas coleccionables en “La individualidad del equipo”.",
+  "howTo": "Encuentra todas las rosas coleccionables en “La individualidad del equipo”."
+ },
+ "ACHIEVEMENT_146": {
+  "nameEs": "“La individualidad del equipo” - Pacifista",
+  "descriptionEs": "Rescata a la Little Sister en “La individualidad del equipo” sin destruir ninguna torreta de ametralladora.",
+  "howTo": "Rescata a la Little Sister en “La individualidad del equipo” sin destruir ninguna torreta de ametralladora."
+ },
+ "ACHIEVEMENT_147": {
+  "nameEs": "“Un electrizante giro de los acontecimientos” - Rescatador",
+  "descriptionEs": "Rescata a la Little Sister en “Un electrizante giro de los acontecimientos”.",
+  "howTo": "Rescata a la Little Sister en “Un electrizante giro de los acontecimientos”."
+ },
+ "ACHIEVEMENT_148": {
+  "nameEs": "“Un electrizante giro de los acontecimientos” - Experto",
+  "descriptionEs": "Has rescatado a la Little Sister en “Un electrizante giro de los acontecimientos” en menos de 4:00.",
+  "howTo": "Has rescatado a la Little Sister en “Un electrizante giro de los acontecimientos” en menos de 4:00."
+ },
+ "ACHIEVEMENT_149": {
+  "nameEs": "“Un electrizante giro de los acontecimientos” - Coleccionista",
+  "descriptionEs": "Encuentra todas las rosas coleccionables en “Un electrizante giro de los acontecimientos”.",
+  "howTo": "Encuentra todas las rosas coleccionables en “Un electrizante giro de los acontecimientos”."
+ },
+ "ACHIEVEMENT_150": {
+  "nameEs": "“Un electrizante giro de los acontecimientos” - Electricista experto",
+  "descriptionEs": "Carga la noria 9 veces distintas en “Un electrizante giro de los acontecimientos”.",
+  "howTo": "Carga la noria 9 veces distintas en “Un electrizante giro de los acontecimientos”."
+ },
+ "ACHIEVEMENT_151": {
+  "nameEs": "“Mundos de dolor” - Rescatador",
+  "descriptionEs": "Rescata a la Little Sister en “Mundos de dolor”.",
+  "howTo": "Rescata a la Little Sister en “Mundos de dolor”."
+ },
+ "ACHIEVEMENT_152": {
+  "nameEs": "“Mundos de dolor” - Experto",
+  "descriptionEs": "Rescata a la Little Sister en “Mundos de dolor” en menos de 15:00, en dificultad Media o superior.",
+  "howTo": "Rescata a la Little Sister en “Mundos de dolor” en menos de 15:00, en dificultad Media o superior."
+ },
+ "ACHIEVEMENT_153": {
+  "nameEs": "“Mundos de dolor” - Coleccionista",
+  "descriptionEs": "Encuentra todas las rosas coleccionables en “Mundos de dolor”.",
+  "howTo": "Encuentra todas las rosas coleccionables en “Mundos de dolor”."
+ },
+ "ACHIEVEMENT_154": {
+  "nameEs": "“Mundos de dolor” - Tío duro",
+  "descriptionEs": "Rescata a la Little Sister en “Mundos de dolor” usando solo la llave inglesa, en dificultad Media o superior.",
+  "howTo": "Rescata a la Little Sister en “Mundos de dolor” usando solo la llave inglesa, en dificultad Media o superior."
+ },
+ "ACHIEVEMENT_200": {
+  "nameEs": "El Hombre Elige",
+  "descriptionEs": "Has superado el juego en dificultad Superviviente.",
+  "howTo": "Has superado el juego en dificultad Superviviente.",
+  "restrictions.0.label": "Dificultad superviviente",
+  "bestMoment": "partida en Superviviente"
+ },
+ "ACHIEVEMENT_1156": {
+  "descriptionEs": "Encuentra todos los coleccionables Newspaper y Journal en una sola partida.",
+  "howTo": "Encuentra todos los coleccionables Newspaper y Journal en una sola partida.",
+  "requirements.0.label": "16 coleccionables Newspaper y Journal (Legacy)"
+ },
+ "ACHIEVEMENT_1116": {
+  "descriptionEs": "Haz una foto de investigación de la máxima calidad de cada sujeto de investigación.",
+  "howTo": "Haz una foto de investigación de la máxima calidad de cada sujeto de investigación."
+ },
+ "ACHIEVEMENT_1155": {
+  "descriptionEs": "Termina el juego causando daño directo solo con la llave inglesa, plásmidos y torretas pirateadas.",
+  "howTo": "Termina el juego causando daño directo solo con la llave inglesa, plásmidos y torretas pirateadas.",
+  "restrictions.0.label": "Solo llave inglesa, plásmidos y torretas pirateadas",
+  "bestMoment": "partida limpia desde el principio; una guía de fans sugiere cambiar a la llave inglesa tras recoger cualquier arma"
+ }
+}

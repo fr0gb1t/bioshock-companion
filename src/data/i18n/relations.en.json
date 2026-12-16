@@ -1,0 +1,83 @@
+{
+ "rel-1": {
+  "label": "father of"
+ },
+ "rel-2": {
+  "label": "mother of"
+ },
+ "rel-3": {
+  "label": "lover of"
+ },
+ "rel-4": {
+  "label": "killer of"
+ },
+ "rel-5": {
+  "label": "secret identity"
+ },
+ "rel-6": {
+  "label": "rival of"
+ },
+ "rel-7": {
+  "label": "controls"
+ },
+ "rel-8": {
+  "label": "employer of"
+ },
+ "rel-9": {
+  "label": "employer of"
+ },
+ "rel-10": {
+  "label": "employer of"
+ },
+ "rel-11": {
+  "label": "boss of"
+ },
+ "rel-12": {
+  "label": "conditioned"
+ },
+ "rel-13": {
+  "label": "helped create"
+ },
+ "rel-14": {
+  "label": "protector of"
+ },
+ "rel-15": {
+  "label": "creator of"
+ },
+ "rel-16": {
+  "label": "protector of"
+ },
+ "rel-17": {
+  "label": "partner of"
+ },
+ "rel-18": {
+  "label": "follower of"
+ },
+ "rel-19": {
+  "label": "works for"
+ },
+ "rel-20": {
+  "label": "collaborator of"
+ },
+ "rel-21": {
+  "label": "killer of"
+ },
+ "rel-22": {
+  "label": "mentor of"
+ },
+ "rel-23": {
+  "label": "mentor of"
+ },
+ "rel-24": {
+  "label": "mentor of"
+ },
+ "rel-25": {
+  "label": "mentor of"
+ },
+ "rel-26": {
+  "label": "mother of"
+ },
+ "rel-27": {
+  "label": "father of"
+ }
+}

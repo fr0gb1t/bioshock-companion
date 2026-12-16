@@ -1,0 +1,125 @@
+{
+ "CH-jack": {
+  "facts.0.text": "Protagonist. Survives a plane crash and arrives in Rapture.",
+  "facts.1.text": "He is the son of Ryan and Jasmine Jolene, and an agent conditioned by Fontaine."
+ },
+ "CH-ryan": {
+  "facts.0.text": "Founder of Rapture.",
+  "facts.1.text": "He is Jack's father."
+ },
+ "CH-atlas": {
+  "facts.0.text": "Rebel leader who guides Jack over the radio.",
+  "facts.1.text": "He is actually Frank Fontaine."
+ },
+ "CH-fontaine": {
+  "facts.0.text": "Con man, smuggler and owner of Fontaine Futuristics.",
+  "facts.1.text": "He is still alive and was hiding behind the identity of Atlas.",
+  "note": "May be mentioned earlier in an audio diary. [UNVERIFIED]"
+ },
+ "CH-moira-patrick": {
+  "nameEs": "Moira and Patrick",
+  "nameEn": "Moira and Patrick",
+  "facts.0.text": "Atlas's wife and son.",
+  "facts.1.text": "Atlas's family was made up.",
+  "note": "The names do not appear in the sources consulted."
+ },
+ "CH-tenenbaum": {
+  "nameEs": "Dr. Brigid Tenenbaum",
+  "nameEn": "Dr. Brigid Tenenbaum",
+  "facts.0.text": "Geneticist; discovered ADAM; protects the Little Sisters.",
+  "facts.1.text": "Took part in Jack's creation and conditioning."
+ },
+ "CH-suchong": {
+  "facts.0.text": "Scientist: plasmids and the Big Daddy–Little Sister bond.",
+  "facts.1.text": "Took part in Jack's conditioning."
+ },
+ "CH-steinman": {
+  "facts.0.text": "Deranged plastic surgeon; first boss."
+ },
+ "CH-diane": {
+  "facts.0.text": "Ryan's girlfriend, injured on New Year's Eve.",
+  "facts.1.text": "Later joined Atlas."
+ },
+ "CH-steve-barker": {
+  "facts.0.text": "Author of an audio diary in Welcome to Rapture."
+ },
+ "CH-mcdonagh": {
+  "facts.0.text": "Plumber and builder of Rapture, close to Ryan."
+ },
+ "CH-sullivan": {
+  "nameEs": "Chief Sullivan",
+  "nameEn": "Chief Sullivan",
+  "facts.0.text": "Ryan's head of security."
+ },
+ "CH-peach-wilkins": {
+  "facts.0.text": "Former smuggler for Fontaine; controls Fontaine Fisheries."
+ },
+ "CH-mariska-lutz": {
+  "facts.0.text": "Masha's mother."
+ },
+ "CH-masha": {
+  "facts.0.text": "Girl turned into a Little Sister."
+ },
+ "CH-timmy-h": {
+  "facts.0.text": "Suspect interrogated by Sullivan."
+ },
+ "CH-langford": {
+  "nameEs": "Dr. Julie Langford",
+  "nameEn": "Dr. Julie Langford",
+  "facts.0.text": "Arcadia's botanist; creator of the Lazarus Vector."
+ },
+ "CH-sonnekalb": {
+  "facts.0.text": "Author of an audio diary in Arcadia."
+ },
+ "CH-tashu-denu": {
+  "facts.0.text": "Beekeeper at Farmer's Market.",
+  "nameEs": "Tasha Denu"
+ },
+ "CH-pierre-gobbi": {
+  "facts.0.text": "Winemaker at Farmer's Market."
+ },
+ "CH-cohen": {
+  "facts.0.text": "Deranged artist of Fort Frolic.",
+  "note": "Posters with his name may appear earlier. [UNVERIFIED]"
+ },
+ "CH-fitzpatrick": {
+  "facts.0.text": "Pianist, Cohen's disciple; dies when his piano explodes."
+ },
+ "CH-finnegan": {
+  "facts.0.text": "Cohen's disciple (target)."
+ },
+ "CH-cobb": {
+  "facts.0.text": "Cohen's disciple (target), at Rapture Records."
+ },
+ "CH-rodriguez": {
+  "facts.0.text": "Cohen's disciple (target), at Eve's Garden."
+ },
+ "CH-jasmine": {
+  "facts.0.text": "Dancer in Fort Frolic, Ryan's lover.",
+  "facts.1.text": "She is Jack's biological mother."
+ },
+ "CH-culpepper": {
+  "facts.0.text": "Artist critical of Ryan."
+ },
+ "CH-milonakis": {
+  "facts.0.text": "Author of an audio diary in Fort Frolic."
+ },
+ "CH-kyburz": {
+  "facts.0.text": "Hephaestus supervisor; designed the EMP bomb."
+ },
+ "CH-navarro": {
+  "facts.0.text": "Worker at Hephaestus."
+ },
+ "CH-anya": {
+  "facts.0.text": "Worker at Hephaestus. Exact role."
+ },
+ "CH-paparazzi": {
+  "facts.0.text": "Photographer of Olympus Heights."
+ },
+ "CH-little-sisters": {
+  "facts.0.text": "Girls who gather ADAM (21 in the game)."
+ },
+ "CH-big-daddies": {
+  "facts.0.text": "Protectors of the Little Sisters."
+ }
+}

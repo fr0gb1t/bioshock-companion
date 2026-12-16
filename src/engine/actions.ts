@@ -1,4 +1,5 @@
 import type { LogEntry, Save } from '../domain/types';
+import { tr } from '../i18n';
 
 export const MAX_LOG = 100_000;
 
@@ -6,7 +7,7 @@ export const MAX_LOG = 100_000;
 export function appendAction(
   save: Save, kind: LogEntry['kind'], targetId: string, op: LogEntry['op'], now = Date.now(),
 ): Save {
-  if (save.cursor >= MAX_LOG) throw new Error('Historial lleno: exporta la partida y reinicia el historial.');
+  if (save.cursor >= MAX_LOG) throw new Error(tr('Historial lleno: exporta la partida y reinicia el historial.', 'History is full: export the save and reset the history.'));
   const kept = save.log.slice(0, save.cursor);
   const seq = (kept.at(-1)?.seq ?? 0) + 1;
   const log = [...kept, { seq, at: now, kind, targetId, op }];

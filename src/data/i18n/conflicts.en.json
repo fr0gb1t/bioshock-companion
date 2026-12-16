@@ -1,0 +1,61 @@
+{
+ "C01": {
+  "detalle": "That they are the same person is canon (BS1). Even so: (a) it is unknown whether Atlas was always a mask of Fontaine or whether a real person existed; (b) Burial at Sea (2013-2014) adds that Atlas learns the control phrase through Elizabeth. That came after BS1 and changes the authorship of 'would you kindly'.",
+  "certeza": "VERIFIED"
+ },
+ "C02": {
+  "tema": "Date and manner of Fontaine's 'death'",
+  "detalle": "Wikipedia (Atlas): late 1958, at the hands of Ryan's forces. Wikipedia (BioShock): shootout with police. Neither gives a day or month. The fan wiki dates could not be cross-checked."
+ },
+ "C03": {
+  "tema": "Jack's date of birth",
+  "detalle": "Wikipedia (Atlas): born 'about two years before the civil war' (c. 1956-57). Wikis often cite 1958, unverified. Jack looks about 20 because of accelerated aging; his real age is only a few years. BS1 gives no date.",
+  "certeza": "UNVERIFIED"
+ },
+ "C04": {
+  "tema": "Jasmine Jolene: whom she sold the embryo to",
+  "detalle": "Wikipedia (BioShock): to Fontaine. Wiki summaries: to Tenenbaum, who was acting for Fontaine. These are compatible: final buyer Fontaine, go-between Tenenbaum. There is no date for the murder."
+ },
+ "C05": {
+  "tema": "Year the civil war began",
+  "detalle": "Canon: New Year's Eve 1958 (December 31, 1958). Some sources say 'New Year's Eve 1959', probably because of the 1959 New Year decorations. No source was found placing the start at Christmas 1958. The game's intro takes place in 1960, not 1958.",
+  "certeza": "VERIFIED"
+ },
+ "C06": {
+  "tema": "Burial at Sea versus BS1",
+  "detalle": "The Infinite DLC takes place on New Year's Eve 1958 and in early 1959. It shows Atlas trapped in the sunken Fontaine's Department Store, and Suchong's death. This is hard to square with BS1's idea that Atlas led that night's attack. Treat it as a later, optional canon layer.",
+  "certeza": "UNVERIFIED"
+ },
+ "C07": {
+  "tema": "End of construction",
+  "detalle": "1951 according to fan sources; Wikipedia only says 'in the 1940s' or '1946'."
+ },
+ "C08": {
+  "tema": "Ryan's earlier biography",
+  "detalle": "The 1911 birth, the birth name and the emigration date come from material outside BS1. They are not used in the in-game timeline.",
+  "certeza": "UNVERIFIED"
+ },
+ "C09": {
+  "tema": "Location of Lot 192",
+  "detalle": "Guides disagree. According to GameBanshee: first dose in Fontaine's apartment (Olympus Heights) and second in Suchong's clinic (Apollo Square).",
+  "certeza": "VERIFIED"
+ },
+ "C10": {
+  "tema": "Ending thresholds",
+  "detalle": "Rescuing all of them gives the good ending; harvesting any gives the bad one, with harsher narration the more you harvest. The exact threshold between variants is unverified. GameBanshee says there is no neutral ending."
+ },
+ "C11": {
+  "tema": "Name of Atlas's center",
+  "detalle": "GameBanshee: 'Fontaine's Center for the Poor'. In game it is usually cited as 'Fontaine's Home for the Poor'. Check in game.",
+  "certeza": "UNVERIFIED"
+ },
+ "C12": {
+  "tema": "Moira and Patrick",
+  "detalle": "Wikipedia confirms Atlas's wife and son and the view that they were made up. The names were not verified in the sources consulted."
+ },
+ "C13": {
+  "tema": "Fontaine's real name",
+  "detalle": "Some wikis give him a different birth name. It does not appear in BS1 or in the sources consulted: do not use it.",
+  "certeza": "UNVERIFIED"
+ }
+}

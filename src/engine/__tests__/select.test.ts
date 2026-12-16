@@ -1,10 +1,11 @@
+import { DEFAULT_CONFIG } from '../../store/useGame';
 import { describe, expect, it } from 'vitest';
 import { catalog } from '../../data/catalog';
 import type { Save } from '../../domain/types';
 import { appendAction } from '../actions';
 import { deriveAll, reachedPhase } from '../derive';
 import { collectibleVisibility, eventTitle, visibleCharacters, visibleEvents, visibleFacts, type ViewCtx } from '../select';
-import { evaluatePlan } from '../plan';
+import { evaluatePlan, profileConfig } from '../plan';
 
 const base: Save = {
   id: 't', name: 't', schemaVersion: 1, createdAt: 0, updatedAt: 0, log: [], cursor: 0, currentLevelId: 'welcome-to-rapture', achievementDates: {},
@@ -52,8 +53,8 @@ describe('visibility selectors', () => {
 });
 
 describe('plan evaluator', () => {
-  it('max-efficiency profile needs two runs (Hard + Survivor)', () => {
-    const plan = evaluatePlan(catalog.achievements, base.config);
+  it('a Hard run needs a second one on Survivor', () => {
+    const plan = evaluatePlan(catalog.achievements, { ...base.config, difficulty: 'hard' });
     expect(plan.runsNeeded).toBe(2);
     const brass = catalog.achievements.find((a) => a.nameEn === 'Brass Balls')!;
     expect(plan.items.find((i) => i.id === brass.id)?.reach).toBe('reachable');
@@ -79,16 +80,31 @@ describe('Survivor difficulty', () => {
     const plan = evaluatePlan(catalog.achievements, survivor.config);
     expect(plan.items.find((i) => i.id === byName('I Chose the Impossible').id)?.reach).toBe('reachable');
     expect(plan.items.find((i) => i.id === byName('A Man Chooses').id)?.reach).toBe('reachable');
-    expect(state(base, 'A Man Chooses')).toBe('compromised');
+    expect(state({ ...base, config: { ...base.config, difficulty: 'hard' } }, 'A Man Chooses')).toBe('compromised');
     expect(state(survivor, 'A Man Chooses')).not.toBe('compromised');
   });
 
-  it('Brass Balls under Survivor is flagged as unverified, never silently reachable', () => {
+  it('Brass Balls is reachable in a Survivor run (community guides), which then covers everything in one run', () => {
     const plan = evaluatePlan(catalog.achievements, survivor.config);
     const item = plan.items.find((i) => i.id === byName('Brass Balls').id)!;
-    expect(item.reach).not.toBe('reachable');
-    expect(item.reason).toMatch(/NO VERIFICADO/);
-    expect(state(survivor, 'Brass Balls')).toBe('at-risk');
+    expect(item.reach).toBe('reachable');
+    expect(item.reason).toMatch(/guías de la comunidad.*no cambies la dificultad/);
+    expect(plan.runsNeeded).toBe(1);
+    expect(state(survivor, 'Brass Balls')).not.toBe('at-risk');
+    expect(state(survivor, 'Brass Balls')).not.toBe('compromised');
+  });
+
+  it('Brass Balls under Survivor still needs Vita-Chambers disabled', () => {
+    const vita = { ...survivor, config: { ...survivor.config, disableVitaChambers: false } };
+    expect(evaluatePlan(catalog.achievements, vita.config).items.find((i) => i.id === byName('Brass Balls').id)?.reach).toBe('needs-action');
+    expect(state(vita, 'Brass Balls')).toBe('at-risk');
+  });
+
+  it('the max-efficiency profile is Survivor, except in the original edition', () => {
+    expect(profileConfig('max-efficiency', 'legacy').difficulty).toBe('survivor');
+    expect(profileConfig('max-efficiency', 'remastered').difficulty).toBe('survivor');
+    expect(profileConfig('max-efficiency', 'original').difficulty).toBe('hard');
+    expect(DEFAULT_CONFIG.difficulty).toBe('survivor');
   });
 
   it('Survivor is not available in the original edition (no achievement for it there)', () => {

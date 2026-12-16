@@ -37,8 +37,8 @@ test('wizard → guide → hear a diary → timeline inserts it → undo removes
 
   await page.getByRole('link', { name: 'Archivo', exact: true }).click();
   // El diario sin recoger aparece enmascarado; al escucharlo se revela.
-  await expect(page.getByText('Diario de audio n.º 1', { exact: true }).first()).toBeVisible();
-  await page.getByRole('checkbox', { name: 'Diario de audio n.º 1: escuchado' }).click();
+  await expect(page.getByText('Entrada de diario n.º 1', { exact: true }).first()).toBeVisible();
+  await page.getByRole('checkbox', { name: 'Entrada de diario n.º 1: escuchado' }).click();
   await expect(page.getByText('Nochevieja sola').first()).toBeVisible();
 
   await page.getByRole('link', { name: 'Historia', exact: true }).click();
@@ -52,7 +52,7 @@ test('wizard → guide → hear a diary → timeline inserts it → undo removes
 test('progress survives a reload (IndexedDB)', async ({ page }) => {
   await startGame(page);
   await page.getByRole('link', { name: 'Archivo', exact: true }).click();
-  await page.getByRole('checkbox', { name: 'Diario de audio n.º 1: escuchado' }).click();
+  await page.getByRole('checkbox', { name: 'Entrada de diario n.º 1: escuchado' }).click();
   await expect(page.getByText('Nochevieja sola').first()).toBeVisible();
   await waitForSaved(page, 'diary-heard');
   await page.reload();
@@ -63,11 +63,11 @@ test('progress survives a reload (IndexedDB)', async ({ page }) => {
 test('changing spoiler mode keeps progress and reveals names only when unrestricted', async ({ page }) => {
   await startGame(page);
   await page.getByRole('link', { name: 'Archivo', exact: true }).click();
-  await expect(page.getByText('Diario de audio n.º 2', { exact: true }).first()).toBeVisible();
+  await expect(page.getByText('Entrada de diario n.º 2', { exact: true }).first()).toBeVisible();
   await page.getByRole('button', { name: /sin restricciones/i }).click();
-  await expect(page.getByText('Diario de audio n.º 2', { exact: true })).toHaveCount(0);
+  await expect(page.getByText('Entrada de diario n.º 2', { exact: true })).toHaveCount(0);
   await page.getByRole('button', { name: /descubrimiento/i }).click();
-  await expect(page.getByText('Diario de audio n.º 2', { exact: true }).first()).toBeVisible();
+  await expect(page.getByText('Entrada de diario n.º 2', { exact: true }).first()).toBeVisible();
 });
 
 test('Ctrl+K search never reveals an uncollected diary by its real name', async ({ page }) => {
@@ -76,10 +76,10 @@ test('Ctrl+K search never reveals an uncollected diary by its real name', async 
   const box = page.getByRole('combobox', { name: 'Buscar' });
   await expect(box).toBeFocused();
   const results = page.getByRole('listbox', { name: 'Resultados' });
-  await box.fill('Diario de audio');
-  await expect(results.getByRole('option').first()).toContainText('Diario de audio n.º');
+  await box.fill('Entrada de diario');
+  await expect(results.getByRole('option').first()).toContainText('Entrada de diario n.º');
   await box.fill('Nochevieja sola');
-  await expect(results.getByRole('option').filter({ hasText: /Diario de audio/ })).toHaveCount(0);
+  await expect(results.getByRole('option').filter({ hasText: /Entrada de diario/ })).toHaveCount(0);
   await expect(results.getByRole('option').filter({ hasText: /Nochevieja sola/ })).toHaveCount(0);
   await page.keyboard.press('Escape');
   await expect(box).toHaveCount(0);
@@ -106,7 +106,7 @@ for (const [name, width, height] of [['mobile', 390, 844], ['laptop', 1280, 800]
 test('keyboard: Space toggles a check, its focus ring is visible, Ctrl+Z undoes', async ({ page }) => {
   await startGame(page);
   await page.getByRole('link', { name: 'Archivo', exact: true }).click();
-  const check = page.getByRole('checkbox', { name: 'Diario de audio n.º 1: obtenido' });
+  const check = page.getByRole('checkbox', { name: 'Entrada de diario n.º 1: obtenido' });
   await check.focus();
   // Un usuario llega con el teclado: Shift+Tab y Tab activan :focus-visible (el focus() por script no).
   await page.keyboard.press('Shift+Tab');
@@ -117,15 +117,15 @@ test('keyboard: Space toggles a check, its focus ring is visible, Ctrl+Z undoes'
   await expect(page.getByText('Nochevieja sola').first()).toBeVisible();
   await page.locator('body').click({ position: { x: 5, y: 5 } });
   await page.keyboard.press('Control+z');
-  await expect(page.getByText('Diario de audio n.º 1', { exact: true }).first()).toBeVisible();
+  await expect(page.getByText('Entrada de diario n.º 1', { exact: true }).first()).toBeVisible();
 });
 
 async function confirmFirstAchievement(page: Page) {
   await page.getByRole('link', { name: 'Logros', exact: true }).click();
   await expect(page.locator('main.page h1').first()).toBeVisible();
   await page.getByRole('button', { name: /sin restricciones/i }).click();
-  await page.getByRole('checkbox', { name: /Confirmar Completed Welcome/ }).click();
-  await expect(page.locator('.seal h2')).toHaveText('Completed Welcome');
+  await page.getByRole('checkbox', { name: /Confirmar Bienvenido a Rapture terminado/ }).click();
+  await expect(page.locator('.seal h2')).toHaveText('Bienvenido a Rapture terminado');
 }
 
 test.describe('motion', () => {

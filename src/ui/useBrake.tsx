@@ -1,3 +1,4 @@
+import { tr } from '../i18n';
 import { useEffect, useRef, useState, type ReactElement } from 'react';
 import { brakeFor } from '../engine/checkpoints';
 import type { Collectible } from '../domain/types';
@@ -32,12 +33,12 @@ function BrakeDialog({ v, ask, onBack, onInsist }: { v: View; ask: Ask; onBack: 
 
   return (
     <dialog ref={ref} className="brake stop-card stop" role="alertdialog" aria-labelledby="brake-title" aria-describedby="brake-text" onCancel={(e) => { e.preventDefault(); onBack(); }}>
-      <h3 id="brake-title">¡FRENA!</h3>
-      <p id="brake-text">{missing === 0 ? 'Ya está todo recogido. Puedes seguir.' : `Si sigues, pierdes ${missing === 1 ? '1 elemento' : `${missing} elementos`} que no podrás recoger después.`}</p>
-      {alerts ? <Pending items={items} v={v} /> : <button type="button" className="btn ghost" onClick={() => setConfig({ alerts: true })}>Ver cuáles (contiene spoilers)</button>}
+      <h3 id="brake-title">{tr('¡FRENA!', 'STOP!')}</h3>
+      <p id="brake-text">{missing === 0 ? tr('Ya está todo recogido. Puedes seguir.', 'Everything is collected. You can go on.') : missing === 1 ? tr('Si sigues, pierdes 1 elemento que no podrás recoger después.', 'If you go on, you lose 1 item you cannot pick up later.') : tr(`Si sigues, pierdes ${missing} elementos que no podrás recoger después.`, `If you go on, you lose ${missing} items you cannot pick up later.`)}</p>
+      {alerts ? <Pending items={items} v={v} /> : <button type="button" className="btn ghost" onClick={() => setConfig({ alerts: true })}>{tr('Ver cuáles (contiene spoilers)', 'Show which ones (contains spoilers)')}</button>}
       <div className="row">
-        <button ref={back} type="button" className="btn" onClick={onBack}>{missing === 0 ? 'Cancelar' : 'Volver a buscarlos'}</button>
-        <button type="button" className="btn ghost" onClick={onInsist}>{missing === 0 ? 'Seguir' : 'Los doy por perdidos: seguir igual'}</button>
+        <button ref={back} type="button" className="btn" onClick={onBack}>{missing === 0 ? tr('Cancelar', 'Cancel') : tr('Volver a buscarlos', 'Go back for them')}</button>
+        <button type="button" className="btn ghost" onClick={onInsist}>{missing === 0 ? tr('Seguir', 'Continue') : tr('Los doy por perdidos: seguir igual', 'I give them up: continue anyway')}</button>
       </div>
     </dialog>
   );

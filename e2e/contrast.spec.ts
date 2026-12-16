@@ -105,7 +105,7 @@ test.describe('auditoría axe: asistente y buscador', () => {
     });
     expect(ph.alpha, 'el placeholder no debe atenuarse con opacity').toBe(1);
     expect(ph.ratio, `placeholder ${ph.fg} sobre ${ph.bg}`).toBeGreaterThanOrEqual(4.5);
-    await box.fill('Diario de audio');
+    await box.fill('Entrada de diario');
     await expect(page.getByRole('listbox', { name: 'Resultados' }).getByRole('option').first()).toBeVisible();
     await page.keyboard.press('ArrowDown'); await settled(page);
     await axeContrast(page, 'buscador con resultado seleccionado');

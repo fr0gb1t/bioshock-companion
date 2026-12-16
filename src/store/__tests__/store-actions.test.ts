@@ -78,7 +78,7 @@ describe('selectors across spoiler modes', () => {
     expect(collectibleVisibility(d, ctxOf(save('discovery')), false)).toBe('masked');
     expect(collectibleVisibility(d, ctxOf(save('discovery')), true)).toBe('full');
     expect(collectibleVisibility(future, ctxOf(save('completionist')), false)).toBe(future.missable ? 'masked' : 'hidden');
-    expect(maskedName(d)).toMatch(/^Diario de audio/);
+    expect(maskedName(d)).toMatch(/^Entrada de diario/);
     expect(maskedName(future)).toBe('Elemento sin descubrir');
   });
 

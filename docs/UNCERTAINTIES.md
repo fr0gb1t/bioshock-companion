@@ -84,7 +84,6 @@ Fuentes: —
 
 ## Incertidumbres de producto (no cubiertas por conflictos de historia)
 
-- **¿Survivor sin Vita-Cámaras también otorga Brass Balls?** NO VERIFICADO. El planificador lo muestra como aviso y asume 2 partidas.
 - **Brought a Wrench to a Gun Fight (Legacy)**: Steam dice «solo llave, plásmidos y torretas hackeadas para daño directo». No se verificó si la cámara de investigación está permitida.
 - **Valedictorian y Prolific Photographer**: criterio impreciso en las fuentes; el progreso se estima y se marca como tal.
 - **Íconos de los 3 logros nuevos de Legacy**: la CDN de Steam responde 404; la app muestra un marcador. Se corrige añadiendo los hashes de ícono en `research/01-logros.json` y ejecutando `pnpm catalog` cuando Valve los publique.

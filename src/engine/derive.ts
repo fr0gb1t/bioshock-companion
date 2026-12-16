@@ -202,8 +202,6 @@ function restrictionStatus(a: Achievement, cfg: GameConfig, violations: Readonly
   for (const r of a.restrictions) {
     if (violations.has(r.id)) return 'compromised';
     if (r.kind === 'difficulty' && r.value && !difficultyAtLeast(cfg.difficulty, r.value)) return 'compromised';
-    // NO VERIFICADO: si completar en Survivor también otorga un logro que pide Hard (Brass Balls).
-    if (r.kind === 'difficulty' && r.value === 'hard' && cfg.difficulty === 'survivor') result = 'at-risk';
     if (r.kind === 'vita' && !cfg.disableVitaChambers) result = 'at-risk';
     if (r.kind === 'loadout' && r.value === 'wrench-only' && !cfg.wrenchOnly) result = 'at-risk';
     if (r.kind === 'loadout' && r.value === 'no-plasmids' && !cfg.noPlasmids) result = 'at-risk';

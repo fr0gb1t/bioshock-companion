@@ -1,0 +1,101 @@
+{
+ "EV-prohibicion-superficie": {
+  "note": "La prohibición está VERIFICADA. Que la pena de muerte afecte al contrabando es PROBABLE, por el título de la entrada de diario.",
+  "place": "Rapture"
+ },
+ "EV-fontaine-contrabando": {
+  "title": "Frank Fontaine monta una red de contrabando desde Pescaderías Fontaine",
+  "place": "Neptune's Bounty"
+ },
+ "EV-diane-muerte": {
+  "note": "El cadáver está VERIFICADO; que muriera en la redada es PROBABLE, por el título de la entrada de diario.",
+  "place": "Plaza Apollo"
+ },
+ "EV-represion-ryan": {
+  "title": "Ryan exhibe y ejecuta a 'traidores genéticos' (pilares en Hephaestus, ahorcados en Plaza Apollo)",
+  "place": "Plaza Apollo"
+ },
+ "EV-rapture-fundacion": {
+  "place": "Rapture"
+ },
+ "EV-rapture-completada": {
+  "place": "Rapture"
+ },
+ "EV-fontaine-base-pobres": {
+  "place": "Rapture"
+ },
+ "EV-tenenbaum-babosa": {
+  "place": "Rapture"
+ },
+ "EV-jasmine-embarazo": {
+  "place": "Eve's Garden"
+ },
+ "EV-jasmine-asesinato": {
+  "place": "Eve's Garden"
+ },
+ "EV-atlas-aparece": {
+  "place": "Plaza Apollo"
+ },
+ "EV-nochevieja-1958": {
+  "place": "Kashmir Restaurant",
+  "title": "Nochevieja de 1958: ataque en el Kashmir Restaurant. Empieza la guerra civil",
+  "fullTitle": "Nochevieja de 1958: ataque de los seguidores de Atlas (Kashmir Restaurant). Empieza la guerra civil"
+ },
+ "EV-guerra-civil": {
+  "place": "Rapture"
+ },
+ "EV-diane-con-atlas": {
+  "place": "Plaza Apollo"
+ },
+ "EV-suchong-muerte": {
+  "place": "Suchong's Free Clinic"
+ },
+ "EV-1960-avion": {
+  "place": "Océano Atlántico"
+ },
+ "EV-1960-llegada": {
+  "place": "Bienvenido a Rapture"
+ },
+ "EV-1960-steinman": {
+  "place": "Pabellón médico"
+ },
+ "EV-1960-wilkins": {
+  "place": "Neptune's Bounty"
+ },
+ "EV-1960-submarino": {
+  "place": "Guarida de Contrabandistas"
+ },
+ "EV-1960-langford": {
+  "place": "Arcadia"
+ },
+ "EV-1960-cohen": {
+  "place": "Fort Frolic"
+ },
+ "EV-1960-ryan-muerte": {
+  "place": "Control central de Rapture"
+ },
+ "EV-1960-revelacion-fontaine": {
+  "place": "Control central de Rapture"
+ },
+ "EV-1960-tenenbaum-rescate": {
+  "place": "Olympus Heights"
+ },
+ "EV-1960-code-yellow": {
+  "place": "Olympus Heights"
+ },
+ "EV-1960-big-daddy": {
+  "place": "Point Prometheus"
+ },
+ "EV-1960-fontaine-muerte": {
+  "place": "Guarida de Fontaine"
+ },
+ "EV-jack-creacion": {
+  "interpretations.0.text": "Todavía sin detalles."
+ },
+ "EV-jack-superficie": {
+  "interpretations.0.text": "Todavía sin detalles."
+ },
+ "EV-fontaine-redada": {
+  "interpretations.4.text": "El timo más largo."
+ }
+}

@@ -106,9 +106,9 @@ Alcance: axe y las pruebas de hover cubren texto en reposo y hover de botones. N
 
 ## Dificultad Survivor (diciembre 2026)
 
-- `Difficulty` ahora es `easy | medium | hard | survivor` (esquema de guardado incluido; las partidas anteriores siguen siendo válidas). Se puede elegir al crear la partida en Remastered y Legacy; en la edición original no se ofrece (sus logros de Survivor solo existen en las otras dos) y, si cambias a ella, la dificultad vuelve a Difícil.
+- `Difficulty` ahora es `easy | medium | hard | survivor` (esquema de guardado incluido; las partidas anteriores siguen siendo válidas). Se puede elegir al crear la partida en Remastered y Legacy; en la edición original no se ofrece (sus logros de Survivor solo existen en las otras dos) y, si cambias a ella, la dificultad vuelve a Difícil. El perfil «Máxima eficiencia» (preseleccionado) usa Survivor en Remastered y Legacy, y Difícil en la original.
 - En una partida Survivor, *I Chose the Impossible* y *A Man Chooses* pasan a alcanzables; en Hard siguen comprometidos.
-- **Sin verificar:** si completar en Survivor también otorga *Brass Balls* (que pide Hard). Se marca «en riesgo» con el aviso «NO VERIFICADO» en lugar de darlo por alcanzable (ver `docs/UNCERTAINTIES.md`).
+- Según guías de la comunidad (https://steamcommunity.com/sharedfiles/filedetails/?id=2228423965), *Brass Balls* (que pide Hard) también se desbloquea al terminar en Survivor con las Vita-Cámaras desactivadas y sin cambiar la dificultad desde el inicio. Se da por alcanzable en una partida Survivor, así que una sola partida basta.
 - **Sin verificar:** si Survivor está disponible desde el primer momento en el juego. El asistente lo permite al crear la partida porque lo indica el propio jugador; no encontré una fuente en el catálogo que lo confirme.
 
 ## Alertas STOP (puntos sin retorno dentro de un nivel)

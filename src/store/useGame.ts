@@ -4,15 +4,18 @@ import { appendAction, redo, undo } from '../engine/actions';
 import { deriveAll, type Catalog } from '../engine/derive';
 import { exportSave, importSave, saveStore, SCHEMA_VERSION } from './persistence';
 import type { FullCatalog } from '../data/catalog';
+import { getLang, setLang, tr, type Lang } from '../i18n';
 import type { ViewCtx } from '../engine/select';
 
 export const DEFAULT_CONFIG: GameConfig = {
-  edition: 'legacy', difficulty: 'hard', goal: 'max-efficiency', disableVitaChambers: true, wrenchOnly: false,
+  edition: 'legacy', difficulty: 'survivor', goal: 'max-efficiency', disableVitaChambers: true, wrenchOnly: false,
   noPlasmids: false, littleSisters: 'rescue', spoilers: 'discovery', startedFresh: true,
 };
 
 interface GameState {
   ready: boolean;
+  lang: Lang;
+  setLanguage: (lang: Lang) => void;
   error: string | null;
   catalog: FullCatalog | null;
   saves: Save[];
@@ -42,7 +45,7 @@ interface GameState {
 }
 
 /** Derivación compartida por identidad de Save: se calcula una vez por cambio, no una por consumidor. */
-const derivedCache = new WeakMap<Save, ReturnType<typeof deriveAll>>();
+let derivedCache = new WeakMap<Save, ReturnType<typeof deriveAll>>();
 export function deriveCached(save: Save, cat: Catalog): ReturnType<typeof deriveAll> {
   let d = derivedCache.get(save);
   if (!d) { d = deriveAll(save, cat); derivedCache.set(save, d); }
@@ -51,14 +54,20 @@ export function deriveCached(save: Save, cat: Catalog): ReturnType<typeof derive
 
 /** Escritura con debounce por partida; los errores se exponen al usuario, nunca se tragan. */
 const pending = new Map<string, Save>();
+/** Último aviso de guardado fallido, para retirarlo cuando vuelva a funcionar. */
+let saveError: string | null = null;
 let flushTimer: ReturnType<typeof setTimeout> | undefined;
 let flushing: Promise<void> = Promise.resolve();
 const flush = () => (flushing = flushing.then(runFlush).catch(() => undefined));
 const runFlush = async () => {
   const batch = [...pending.values()]; pending.clear();
   for (const sv of batch) {
-    try { await saveStore.put(sv); if (useGame.getState().error?.startsWith('No se pudo guardar')) useGame.setState({ error: null }); }
-    catch (e) { useGame.setState({ error: `No se pudo guardar la partida (¿almacenamiento lleno?): ${(e as Error).message}. Exporta tu partida como copia.` }); }
+    try { await saveStore.put(sv); if (saveError && useGame.getState().error === saveError) useGame.setState({ error: null }); }
+    catch (e) {
+      const reason = (e as Error).message;
+      saveError = tr(`No se pudo guardar la partida (¿almacenamiento lleno?): ${reason}. Exporta tu partida como copia.`, `Could not save your game (storage full?): ${reason}. Export your save as a backup.`);
+      useGame.setState({ error: saveError });
+    }
   }
 };
 const persist = (s: Save) => { pending.set(s.id, s); clearTimeout(flushTimer); flushTimer = setTimeout(() => void flush(), 250); };
@@ -71,6 +80,10 @@ const scheduleBackup = (s: Save) => {
   clearTimeout(backupTimers.get(s.id));
   backupTimers.set(s.id, setTimeout(() => void saveStore.backup(s).catch(() => undefined), 30_000));
 };
+
+/** Catálogo sin traducir: cada cambio de idioma parte de aquí. */
+let baseCatalog: FullCatalog | null = null;
+let translate: ((lang: Lang) => FullCatalog) | null = null;
 
 export const useGame = create<GameState>((set, get) => {
   const replace = (next: Save, queue?: GameState['unlockQueue']) => {
@@ -88,20 +101,29 @@ export const useGame = create<GameState>((set, get) => {
     return out;
   };
   return {
+    lang: getLang(),
+    setLanguage(lang) {
+      setLang(lang);
+      derivedCache = new WeakMap(); // los textos derivados cambian con el idioma
+      set({ lang, ...(translate ? { catalog: translate(lang) } : {}) });
+    },
     ready: false, error: null, catalog: null, saves: [], activeId: null, unlockQueue: [],
     async init() {
       try {
-        const [{ catalog }, saves] = await Promise.all([import('../data/catalog'), saveStore.list()]);
+        const [{ catalog: base }, i18n, saves] = await Promise.all([import('../data/catalog'), import('../i18n/catalog'), saveStore.list()]);
+        baseCatalog = base;
+        translate = (lang) => i18n.localizeCatalog(baseCatalog!, lang, i18n.overlaysFor(lang));
+        const catalog = translate(getLang());
         const last = localStorage.getItem('bioshock:active');
         set({ catalog, saves, activeId: saves.find((x) => x.id === last)?.id ?? saves[0]?.id ?? null, ready: true });
       } catch (e) {
-        set({ ready: true, error: `No se pudo abrir el almacenamiento local: ${(e as Error).message}. Prueba otro navegador o desactiva el modo privado.` });
+        set({ ready: true, error: tr(`No se pudo abrir el almacenamiento local: ${(e as Error).message}. Prueba otro navegador o desactiva el modo privado.`, `Could not open local storage: ${(e as Error).message}. Try another browser or turn off private mode.`) });
       }
     },
     active: () => get().saves.find((s) => s.id === get().activeId) ?? null,
     async createSave(name, config) {
       const now = Date.now();
-      const save: Save = { id: crypto.randomUUID(), name: name.trim() || 'Partida', schemaVersion: SCHEMA_VERSION, createdAt: now, updatedAt: now, config, log: [], cursor: 0, currentLevelId: config.startedFresh ? 'welcome-to-rapture' : null, achievementDates: {}, hints: {} };
+      const save: Save = { id: crypto.randomUUID(), name: name.trim() || tr('Partida', 'Playthrough'), schemaVersion: SCHEMA_VERSION, createdAt: now, updatedAt: now, config, log: [], cursor: 0, currentLevelId: config.startedFresh ? 'welcome-to-rapture' : null, achievementDates: {}, hints: {} };
       await saveStore.put(save);
       localStorage.setItem('bioshock:active', save.id);
       set((st) => ({ saves: [save, ...st.saves], activeId: save.id }));

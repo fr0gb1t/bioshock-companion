@@ -1,8 +1,10 @@
+import { tr } from '../i18n';
+import { categoryLabel } from '../i18n/labels';
 import { LayoutGroup } from 'motion/react';
 import { useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { collectibleVisibility, maskedName } from '../engine/select';
-import { ItemRow, categoryLabel } from '../ui/ItemRow';
+import { ItemRow } from '../ui/ItemRow';
 import { Meter } from '../ui/kit';
 import { byAppearance } from '../engine/lost';
 import { applicable, isPicked, lostIds } from '../ui/stats';
@@ -36,17 +38,17 @@ export function Collectibles() {
   const cats = [...new Set(all.map((c) => c.category))];
   return (
     <>
-      <h1>Archivo de coleccionables</h1>
-      <p className="lede">Ordenados por aparición: nivel en orden de recorrido y, dentro de cada nivel, por categoría y número de recogida de la guía. Las ubicaciones están escritas pero ocultas. Revela la ayuda paso a paso: zona, pista, ubicación exacta. Revelar no marca nada como obtenido.</p>
+      <h1>{tr('Archivo de coleccionables', 'Collectible archive')}</h1>
+      <p className="lede">{tr('Ordenados por aparición: nivel en orden de recorrido y, dentro de cada nivel, por categoría y número de recogida de la guía. Las ubicaciones están escritas pero ocultas. Revela la ayuda paso a paso: zona, pista, ubicación exacta. Revelar no marca nada como obtenido.', 'Sorted by appearance: levels in play order and, within each level, by category and the guide’s pickup number. Locations are written down but hidden. Reveal help step by step: area, clue, exact location. Revealing does not mark anything as collected.')}</p>
       <div className="row" style={{ marginBottom: '1rem' }}>
-        <div style={{ flex: '1 1 260px' }}><Meter value={pickedN} max={all.length} label="Coleccionables obtenidos" /><span className="dim" style={{ fontSize: '0.8rem' }}>{pickedN}/{all.length} obtenidos · {list.length} mostrados</span></div>
-        <input type="search" value={q} onChange={(e) => set('q', e.target.value)} placeholder="Filtrar…" aria-label="Filtrar por nombre" />
-        <select value={cat} onChange={(e) => set('cat', e.target.value)} aria-label="Categoría"><option value="">Todas las categorías</option>{cats.map((c) => <option key={c} value={c}>{categoryLabel(c)}</option>)}</select>
-        <select value={lvl} onChange={(e) => set('lvl', e.target.value)} aria-label="Nivel"><option value="">Todos los niveles</option>{v.cat.levels.filter((l) => l.order <= Math.max(v.ctx.phase, 1) || v.save.config.spoilers === 'unrestricted').map((l) => <option key={l.id} value={l.id}>{l.nameEs}</option>)}</select>
-        <select value={st} onChange={(e) => set('st', e.target.value)} aria-label="Estado"><option value="">Todos</option><option value="pending">Pendientes</option><option value="done">Obtenidos</option><option value="missable">Perdibles pendientes</option><option value="lost">Ya perdidos</option></select>
+        <div style={{ flex: '1 1 260px' }}><Meter value={pickedN} max={all.length} label={tr('Coleccionables obtenidos', 'Collectibles collected')} /><span className="dim" style={{ fontSize: '0.8rem' }}>{pickedN}/{all.length} {tr('obtenidos', 'collected')} · {list.length} {tr('mostrados', 'shown')}</span></div>
+        <input type="search" value={q} onChange={(e) => set('q', e.target.value)} placeholder={tr('Filtrar…', 'Filter…')} aria-label={tr('Filtrar por nombre', 'Filter by name')} />
+        <select value={cat} onChange={(e) => set('cat', e.target.value)} aria-label={tr('Categoría', 'Category')}><option value="">{tr('Todas las categorías', 'All categories')}</option>{cats.map((c) => <option key={c} value={c}>{categoryLabel(c)}</option>)}</select>
+        <select value={lvl} onChange={(e) => set('lvl', e.target.value)} aria-label={tr('Nivel', 'Level')}><option value="">{tr('Todos los niveles', 'All levels')}</option>{v.cat.levels.filter((l) => l.order <= Math.max(v.ctx.phase, 1) || v.save.config.spoilers === 'unrestricted').map((l) => <option key={l.id} value={l.id}>{l.nameEs}</option>)}</select>
+        <select value={st} onChange={(e) => set('st', e.target.value)} aria-label={tr('Estado', 'Status')}><option value="">{tr('Todos', 'All')}</option><option value="pending">{tr('Pendientes', 'Pending')}</option><option value="done">{tr('Obtenidos', 'Collected')}</option><option value="missable">{tr('Perdibles pendientes', 'Missable pending')}</option><option value="lost">{tr('Ya perdidos', 'Already lost')}</option></select>
       </div>
       <LayoutGroup><ul style={{ padding: 0, margin: 0 }}>{list.map((c) => <ItemRow key={c.id} c={c} v={v} />)}</ul></LayoutGroup>
-      {list.length === 0 && <p className="dim">Nada que mostrar con estos filtros. En modo descubrimiento solo aparecen los niveles que ya alcanzaste.</p>}
+      {list.length === 0 && <p className="dim">{tr('Nada que mostrar con estos filtros. En modo descubrimiento solo aparecen los niveles que ya alcanzaste.', 'Nothing to show with these filters. In discovery mode only the levels you have reached appear.')}</p>}
     </>
   );
 }

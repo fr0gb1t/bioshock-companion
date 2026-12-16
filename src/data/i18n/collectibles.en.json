@@ -1,0 +1,1939 @@
+{
+ "plasmid-electro-bolt": {
+  "method": "Welcome to Rapture: Gatherer's Garden (Lounge); lv2 Arcadia 120; lv3 Hephaestus 150",
+  "hints.zone": "Welcome to Rapture",
+  "hints.hint": "Welcome to Rapture: Gatherer's Garden (Lounge); lv2 Arcadia 120; lv3 Hephaestus 150",
+  "hints.exact": "Welcome to Rapture: Gatherer's Garden (Lounge); lv2 Arcadia 120; lv3 Hephaestus 150"
+ },
+ "journal-winston-hoffner": {
+  "method": "pick up",
+  "hints.zone": "Outside the Kashmir Restaurant",
+  "hints.hint": "Outside the Kashmir Restaurant",
+  "hints.exact": "Outside the Kashmir Restaurant, on a bench next to a shrine below the Le Marquis D'Epoque store",
+  "missableNote": "permanent (level with no return) [inferred]",
+  "note": "Location–title pairing from a single source."
+ },
+ "newspaper-rapture-seeks-residents": {
+  "method": "pick up",
+  "hints.zone": "Inside the Kashmir Restaurant under the hostess stand",
+  "hints.hint": "Inside the Kashmir Restaurant under the hostess stand",
+  "hints.exact": "Inside the Kashmir Restaurant under the hostess stand, facing the \"Rapture Masquerade Ball 1959\" sign",
+  "missableNote": "permanent (level with no return) [inferred]",
+  "note": "Location–title pairing from a single source."
+ },
+ "reel-making-rapture-real": {
+  "method": "pick up (Golden Film Reel)",
+  "hints.zone": "Welcome to Rapture",
+  "hints.hint": "Footlight Theater, on the stage",
+  "hints.exact": "Footlight Theater, on the stage"
+ },
+ "diary-new-year-s-eve-alone": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Welcome to Rapture — On the table in the flooded area of the Kashmir Restaurant.",
+  "missableNote": "permanent (level with no return)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Diane raises a toast alone at a New Year's Eve party while her partner, Andrew Ryan, is stuck working at Hephaestus. She mocks herself for having fallen in love with him. In mid-recording, explosions and screams break out, and splicers chant slogans for Atlas and against Ryan. Diane is left wounded and bewildered, and the recording cuts off there.",
+  "diary.contextNote": "Recorded by Diane McClintock on the night of the New Year's Eve attack at the Kashmir restaurant; the recording captures the very moment of the attack.",
+  "diary.summary": "Diane raises a toast alone at a New Year's Eve party while her partner, Andrew Ryan, is stuck working at Hephaestus. She mocks herself for having fallen in love with him. In mid-recording, explosions and screams break out, and splicers chant slogans for Atlas and against Ryan. Diane is left wounded and bewildered, and the recording cuts off there.",
+  "diary.interpretationAtDiscovery": "The player hears a party turn into a massacre and deduces that Ryan has an enemy called Atlas, with violent followers. You understand that Rapture has already lived through a great eruption of violence."
+ },
+ "diary-hole-in-bathroom-wall": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Welcome to Rapture — On the far wall in the bathroom of the Kashmir.",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Steve Barker, who runs the Footlight Theater, as an everyday reproach to an employee; no date is given.",
+  "diary.summary": "Steve Barker, owner of a variety theater, scolds an employee named Brenda because there has been a huge hole in the bathroom wall for weeks. The smell drives away the working-class crowd from Port Neptune who come to have fun. He demands she fix it as soon as possible so as not to ruin the venue's reputation.",
+  "diary.interpretationAtDiscovery": "An everyday, humorous detail: it shows that Rapture had ordinary people with mundane problems and that the place was already suffering damage and leaks."
+ },
+ "plasmid-incinerate": {
+  "method": "Medical Pavilion: Eternal Flame Crematorium (upstairs office); lv2 FF; lv3 Olympus Heights",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Medical Pavilion: Eternal Flame Crematorium (upstairs office); lv2 FF; lv3 Olympus Heights",
+  "hints.exact": "Medical Pavilion: Eternal Flame Crematorium (upstairs office); lv2 FF; lv3 Olympus Heights"
+ },
+ "plasmid-telekinesis": {
+  "method": "Medical Pavilion: Gatherer's Garden inside Dandy Dental (Telekinesis Testing), next to the Testing Telekinesis diary",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Medical Pavilion: Gatherer's Garden inside Dandy Dental (Telekinesis Testing), next to the Testing Telekinesis diary",
+  "hints.exact": "Medical Pavilion: Gatherer's Garden inside Dandy Dental (Telekinesis Testing), next to the Testing Telekinesis diary"
+ },
+ "plasmid-enrage": {
+  "method": "Medical Pavilion: buy at the Gatherer's Garden (60 ADAM)",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Medical Pavilion: buy at the Gatherer's Garden (60 ADAM)",
+  "hints.exact": "Medical Pavilion: buy at the Gatherer's Garden (60 ADAM)"
+ },
+ "little-sister-medical-pavilion-1": {
+  "method": "Defeat the associated Big Daddy (Bouncer) and rescue or harvest",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Bouncer (only the 2nd has a BD; the 1st is resolved after Steinman)",
+  "hints.exact": "Bouncer (only the 2nd has a BD; the 1st is resolved after Steinman)"
+ },
+ "little-sister-medical-pavilion-2": {
+  "method": "Defeat the associated Big Daddy (Bouncer) and rescue or harvest",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Bouncer (only the 2nd has a BD; the 1st is resolved after Steinman)",
+  "hints.exact": "Bouncer (only the 2nd has a BD; the 1st is resolved after Steinman)"
+ },
+ "newspaper-the-power-of-plasmids": {
+  "method": "pick up",
+  "hints.zone": "Left bench in the Kure-All waiting room",
+  "hints.hint": "Left bench in the Kure-All waiting room",
+  "hints.exact": "Left bench in the Kure-All waiting room",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "reel-behind-the-pitch": {
+  "method": "pick up (Golden Film Reel)",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Next to the Gatherer's Garden in the Lounge",
+  "hints.exact": "Next to the Gatherer's Garden in the Lounge"
+ },
+ "tonic-hacker-s-delight": {
+  "method": "find",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Eternal Flame Crematorium: cremate the body in the furnace (the tonic appears among the ashes); purchasable (20) in NB",
+  "hints.exact": "Eternal Flame Crematorium: cremate the body in the furnace (the tonic appears among the ashes); purchasable (20) in NB",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-security-expert": {
+  "method": "find",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Twilight Fields Funeral Homes: on top of a cabinet in the middle room with freezers/tables; purchasable (20) from Arcadia on",
+  "hints.exact": "Twilight Fields Funeral Homes: on top of a cabinet in the middle room with freezers/tables; purchasable (20) from Arcadia on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-released-today": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Medical Pavilion foyer",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Diane says Dr. Steinman will discharge her today. Ryan has not visited her once since the New Year's attack, while Steinman has treated her with great attention. The surgeon promises her that once the scars are gone, he will leave her more beautiful than anyone. She finds him sweet, although she notices his excessive interest in her case.",
+  "diary.contextNote": "Recorded by Diane McClintock during her convalescence in the Medical Pavilion, after the New Year's Eve attack.",
+  "diary.summary": "Diane says Dr. Steinman will discharge her today. Ryan has not visited her once since the New Year's attack, while Steinman has treated her with great attention. The surgeon promises her that once the scars are gone, he will leave her more beautiful than anyone. She finds him sweet, although she notices his excessive interest in her case.",
+  "diary.interpretationAtDiscovery": "It is clear that Diane was scarred by the attack, that Ryan abandoned her and that Steinman has a suspicious interest in 'beautifying' her."
+ },
+ "tonic-wrench-jockey": {
+  "method": "find",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Kure-All: secret room behind the vent cover in Twilight Fields; purchasable (20) from Arcadia on",
+  "hints.exact": "Kure-All: secret room behind the vent cover in Twilight Fields; purchasable (20) from Arcadia on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-adam-s-changes": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Emergency Access",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Steinman series (Adam's Changes, Higher Standards, Surgery's Picasso, Symmetry, Aphrodite Walking, Not What She Wanted...)",
+  "diary.contextNote": "Recorded by plastic surgeon J.S. Steinman in the Medical Pavilion, as part of his professional reflections; no precise date.",
+  "diary.summary": "Steinman reflects on his career: before meeting Ryan and ADAM he felt like a mere surgeon who cut off warts and touched up noses. He holds that ADAM finally offers the ability to truly change the body, and that Ryan frees him from the ethics that held him back. He argues that changing one's appearance, sex or race is a purely individual decision.",
+  "diary.interpretationAtDiscovery": "The player sees that ADAM changed medicine in Rapture and that Steinman rejects any moral limit, which foreshadows a disturbing profile."
+ },
+ "tonic-speedy-hacker": {
+  "method": "find",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Painless Dental, same desk as the Plasmids Are The Paint diary; purchasable (20) from Arcadia on",
+  "hints.exact": "Painless Dental, same desk as the Plasmids Are The Paint diary; purchasable (20) from Arcadia on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-higher-standards": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Medical Pavilion",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Steinman series (Adam's Changes, Higher Standards, Surgery's Picasso, Symmetry, Aphrodite Walking, Not What She Wanted...)",
+  "diary.contextNote": "Recorded by J.S. Steinman in the Medical Pavilion, at an early stage of his drift into perfectionist obsession.",
+  "diary.summary": "Steinman explains that ADAM creates new problems for the professional: as the tools improve, the standards rise too. Before, he was content to remove a wart or make a deformed person presentable. Now, with ADAM, flesh is like clay and he finds no excuse to stop sculpting until the job is done, which hints at a growing obsession.",
+  "diary.interpretationAtDiscovery": "The start of an obsession shows: the surgeon doesn't know where to stop, and ADAM feeds that ambition."
+ },
+ "tonic-static-discharge": {
+  "method": "find",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Surgery Foyer, the corridor after the Symmetry diary (floor, facing the wall that is short-circuiting)",
+  "hints.exact": "Surgery Foyer, the corridor after the Symmetry diary (floor, facing the wall that is short-circuiting)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-parasite-expectations": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Medical Pavilion",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "A message from Andrew Ryan, founder of Rapture, expressing his philosophy about so-called parasites; no specific date.",
+  "diary.summary": "Ryan compares those who expect the doctor to cure them for free or the farmer to feed them out of charity to a pervert stalking victims in the street. To him, the 'parasite' demands from others what he has not earned. It is an ideological defense of property and of his rejection of all forced charity.",
+  "diary.interpretationAtDiscovery": "It presents Ryan's extreme ideology and his contempt for the surface and for other people's aid; the player understands why he founded the city."
+ },
+ "tonic-armored-shell": {
+  "method": "buy",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Gatherer's Garden (20 ADAM), first available in Medical Pavilion",
+  "hints.exact": "Gatherer's Garden (20 ADAM), first available in Medical Pavilion",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-love-for-science": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Medical Pavilion",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Brigid Tenenbaum during her time as a scientist in Rapture, recalling her youth in a Second World War concentration camp.",
+  "diary.summary": "Tenenbaum recalls that at sixteen, in a German prison camp, she discovered her love of science. A German doctor was running experiments and making mistakes; she pointed them out, which infuriated him but also puzzled him. Her retort is that if such things are done, at least they should be done well. It shows her scientific coldness and a traumatic past.",
+  "diary.interpretationAtDiscovery": "It turns out the doctor has a terrible past and ambiguous morals; the player sees her as brilliant and unsettling."
+ },
+ "tonic-eve-link": {
+  "method": "buy",
+  "hints.zone": "Medical Pavilion",
+  "hints.hint": "Gatherer's Garden (20) from Medical Pavilion on",
+  "hints.exact": "Gatherer's Garden (20) from Medical Pavilion on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-limits-of-imagination": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Medical Pavilion",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by J.S. Steinman in the Medical Pavilion, in a moment of narcissism and growing obsession.",
+  "diary.summary": "Steinman admires himself as a work of art: thanks to ADAM and his scalpel he has transformed himself. But he wonders whether there is something even better. He ends with a disturbing doubt: perhaps it is no longer his skill that falls short, but his imagination.",
+  "diary.interpretationAtDiscovery": "It is evident that Steinman is losing control and that his vanity drives him to seek ever more."
+ },
+ "diary-vandalism": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — A flooded alcove with vending machines.",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "A message from Andrew Ryan about the hacking of vending machines, addressed to the population; no precise date.",
+  "diary.summary": "Ryan complains that some citizens have found out how to hack the vending machines. He reminds everyone that free enterprise is the foundation of Rapture. He ends with a warning: the parasites will be punished.",
+  "diary.interpretationAtDiscovery": "It teaches that Ryan watches and punishes any infraction, however small, and that hacking exists as a practice among citizens."
+ },
+ "diary-freezing-pipes": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Medical Pavilion",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by contractor Bill McDonagh as a reproach to Steinman for neglecting the maintenance of the Medical Pavilion.",
+  "diary.summary": "McDonagh warns Steinman that the ocean water is freezing: if the pipes are not heated, they freeze and burst, and Rapture starts leaking. He mocks the doctor's aristocratic tone and makes clear he doesn't care what he does with his time. He threatens to tell Ryan that if the city floods, it will be Steinman's fault.",
+  "diary.interpretationAtDiscovery": "It reveals that the city is fragile and that McDonagh worries about its upkeep, while the rich ignore it."
+ },
+ "diary-surgery-s-picasso": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Eternal Flame",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Steinman series (Adam's Changes, Higher Standards, Surgery's Picasso, Symmetry, Aphrodite Walking, Not What She Wanted...)",
+  "diary.contextNote": "Recorded by J.S. Steinman in the Medical Pavilion; it marks his move from classical aesthetics to radical experimentation.",
+  "diary.summary": "Steinman compares his work to Picasso's, who, when he got bored of painting people, depicted them as cubes and abstract shapes. He admits he has spent his whole career making the same shapes: upturned noses, cleft chins and ample breasts. He wonders whether he could do with the knife what that painter did with the brush.",
+  "diary.interpretationAtDiscovery": "Standard beauty already strikes him as boring, which prepares the player for the mutilated bodies seen in the area."
+ },
+ "diary-enrage-trial": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Kure-All",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Suchong records a clinical trial for Fontaine Futuristics, lot 44, with a subject named Roland Wallace. He names it 'Enrage' for its effect. As soon as the subject starts screaming, the doctor asks a nurse to hold him down, and the recording ends with the man out of control.",
+  "diary.contextNote": "Recorded by Dr. Yi Suchong during a clinical trial for Fontaine Futuristics.",
+  "diary.summary": "Suchong records a clinical trial for Fontaine Futuristics, lot 44, with a subject named Roland Wallace. He names it 'Enrage' for its effect. As soon as the subject starts screaming, the doctor asks a nurse to hold him down, and the recording ends with the man out of control.",
+  "diary.interpretationAtDiscovery": "It shows that plasmids were tested on people without many scruples and that Suchong is cold and methodical."
+ },
+ "diary-useless-experiments": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Dandy Dental",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Brigid Tenenbaum remembering her past in a concentration camp.",
+  "diary.summary": "Tenenbaum relates that in the prison camp she was put to work on genetic experiments with other prisoners. They called her 'Das Wunderkind'. While the Germans focused on traits such as eye color or the shape of the forehead, she wanted to know why one person is born strong and another weak, one clever and another slow. She laments that so much death served nothing useful.",
+  "diary.interpretationAtDiscovery": "The player understands where her interest in genetics comes from and that she already had a dark history before Rapture."
+ },
+ "diary-testing-telekinesis": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Dandy Dental",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Suchong notes the progress of the telekinesis plasmid for Fontaine Futuristics: lifting and moving objects at a distance poses no problem. It still cannot stop a bullet in flight, although it can catch and throw fast objects. He concludes that the obstacle is not the plasmid but reaction time, and that an idea for another plasmid has just occurred to him.",
+  "diary.contextNote": "Recorded by Yi Suchong as a report on a clinical trial (lot 23) for Fontaine Futuristics.",
+  "diary.summary": "Suchong notes the progress of the telekinesis plasmid for Fontaine Futuristics: lifting and moving objects at a distance poses no problem. It still cannot stop a bullet in flight, although it can catch and throw fast objects. He concludes that the obstacle is not the plasmid but reaction time, and that an idea for another plasmid has just occurred to him.",
+  "diary.interpretationAtDiscovery": "The player recognizes the power they already use (telekinesis) and sees Suchong developing it as a commercial product."
+ },
+ "diary-plasmids-are-the-paint": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Painless Dental",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Suchong talks about Tenenbaum with condescension: he pities her for having such a small imagination, always busy optimizing her ADAM tanks. He wants to create something new. To Suchong, ADAM is the canvas and plasmids are the paint.",
+  "diary.contextNote": "Recorded by Yi Suchong in his laboratory, about his professional rivalry with Tenenbaum.",
+  "diary.summary": "Suchong talks about Tenenbaum with condescension: he pities her for having such a small imagination, always busy optimizing her ADAM tanks. He wants to create something new. To Suchong, ADAM is the canvas and plasmids are the paint.",
+  "diary.interpretationAtDiscovery": "It shows the division of labor and the rivalry between the two scientists: she produces, he invents."
+ },
+ "diary-symmetry": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Surgery foyer",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Steinman series (Adam's Changes, Higher Standards, Surgery's Picasso, Symmetry, Aphrodite Walking, Not What She Wanted...)",
+  "diary.contextNote": "Recorded by J.S. Steinman as he drifts into madness; no precise date.",
+  "diary.summary": "Steinman says he had lunch with the goddess Aphrodite. She tells him she has come to free him from the tyranny of the commonplace and to show him another kind of beauty. She speaks to him of symmetry and tells him something must be done about it. The account mixes fantasy with delirium.",
+  "diary.interpretationAtDiscovery": "The delirious tone confirms to the player that Steinman no longer reasons clearly and believes himself guided by a muse."
+ },
+ "diary-aphrodite-walking": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Surgery",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Steinman series (Adam's Changes, Higher Standards, Surgery's Picasso, Symmetry, Aphrodite Walking, Not What She Wanted...)",
+  "diary.contextNote": "Recorded by J.S. Steinman in full mental collapse, by now clearly hallucinating.",
+  "diary.summary": "Steinman believes Aphrodite walks the halls, gleaming like a scalpel. He shouts to her that he has what she is looking for and that she only has to open her eyes. On seeing her, she cuts him into a thousand beautiful pieces. It is a delirium mixing beauty and violence.",
+  "diary.interpretationAtDiscovery": "It is clear he suffers violent hallucinations; the player suspects the surgeon is dangerous."
+ },
+ "diary-not-what-she-wanted": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Surgery",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Steinman series (Adam's Changes, Higher Standards, Surgery's Picasso, Symmetry, Aphrodite Walking, Not What She Wanted...)",
+  "diary.contextNote": "A record of one of Steinman's operations in the Medical Pavilion's operating room; it shows the moment he crosses the line.",
+  "diary.summary": "Steinman finishes a nose operation and, once done, starts to notice the patient's face looks too saggy and asks for the scalpel. The nurse protests that the woman was not there for a facelift. He keeps cutting while whistling, and she desperately asks for the chief of surgery to be called.",
+  "diary.interpretationAtDiscovery": "The player sees a surgeon who mutilates patients without their consent and understands why the pavilion is a place of horror."
+ },
+ "diary-gatherer-vulnerability": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Medical Pavilion — Lounge",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Steinman remarks that the Little Sisters are nearly indestructible ADAM factories that regenerate their flesh with versions of stem cells. But their relationship with the implanted slug is symbiotic: if the slug is removed, the girl dies. He quotes Tenenbaum, who describes it as taking a terminal patient off life support.",
+  "diary.contextNote": "Recorded in the Medical Pavilion by a doctor repeating what Tenenbaum explained to him about the Little Sisters.",
+  "diary.summary": "Steinman remarks that the Little Sisters are nearly indestructible ADAM factories that regenerate their flesh with versions of stem cells. But their relationship with the implanted slug is symbiotic: if the slug is removed, the girl dies. He quotes Tenenbaum, who describes it as taking a terminal patient off life support.",
+  "diary.interpretationAtDiscovery": "The player understands for the first time that harvesting a Little Sister's ADAM means killing her, which poses a moral dilemma."
+ },
+ "plasmid-winter-blast": {
+  "method": "Neptune's Bounty: buy (60); lv2 FF (100); lv3 Olympus Heights (150)",
+  "hints.hint": "Neptune's Bounty: buy (60); lv2 FF (100); lv3 Olympus Heights (150)",
+  "hints.exact": "Neptune's Bounty: buy (60); lv2 FF (100); lv3 Olympus Heights (150)"
+ },
+ "plasmid-target-dummy": {
+  "method": "Neptune's Bounty: buy (60)",
+  "hints.hint": "Neptune's Bounty: buy (60)",
+  "hints.exact": "Neptune's Bounty: buy (60)"
+ },
+ "plasmid-security-bullseye": {
+  "method": "Neptune's Bounty: found in the Wharf Master area (Upper Wharf); purchasable (60) from Arcadia on",
+  "hints.hint": "Neptune's Bounty: found in the Wharf Master area (Upper Wharf); purchasable (60) from Arcadia on",
+  "hints.exact": "Neptune's Bounty: found in the Wharf Master area (Upper Wharf); purchasable (60) from Arcadia on"
+ },
+ "plasmid-sonic-boom": {
+  "method": "Neptune's Bounty: buy (40) (Plasmid Pack); lv2 FF (80)",
+  "hints.hint": "Neptune's Bounty: buy (40) (Plasmid Pack); lv2 FF (80)",
+  "hints.exact": "Neptune's Bounty: buy (40) (Plasmid Pack); lv2 FF (80)"
+ },
+ "plasmid-hypnotize-big-daddy": {
+  "method": "Tenenbaum's gift: lv1 3rd LS (NB), lv2 9th LS (Fort Frolic). Not sold",
+  "hints.hint": "Tenenbaum's gift: lv1 3rd LS (NB), lv2 9th LS (Fort Frolic). Not sold",
+  "hints.exact": "Tenenbaum's gift: lv1 3rd LS (NB), lv2 9th LS (Fort Frolic). Not sold"
+ },
+ "little-sister-neptunes-bounty-1": {
+  "method": "Defeat the associated Big Daddy (Rosie) and rescue or harvest",
+  "hints.exact": "Possible extra LS bug (+1)"
+ },
+ "little-sister-neptunes-bounty-2": {
+  "method": "Defeat the associated Big Daddy (Rosie) and rescue or harvest",
+  "hints.exact": "Possible extra LS bug (+1)"
+ },
+ "little-sister-neptunes-bounty-3": {
+  "method": "Defeat the associated Big Daddy (Rosie) and rescue or harvest",
+  "hints.exact": "Possible extra LS bug (+1)"
+ },
+ "research-houdini-splicer": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "Arcadia, Fort Frolic, Olympus Heights (Cohen's dancers)",
+  "hints.hint": "Arcadia, Fort Frolic, Olympus Heights (Cohen's dancers)",
+  "hints.exact": "Arcadia, Fort Frolic, Olympus Heights (Cohen's dancers). Rewards: Lv1: +10% damage; Lv2: Natural Camouflage; Lv3: +25% damage; Lv4: Makes it easier to see where they reappear; Lv5: +45% damage"
+ },
+ "research-leadhead-splicer": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "Medical Pavilion onwards; very common in Neptune's Bounty",
+  "hints.hint": "Medical Pavilion onwards; very common in Neptune's Bounty",
+  "hints.exact": "Medical Pavilion onwards; very common in Neptune's Bounty. Rewards: Lv1: +10%; Lv2: Scrounger; Lv3: +25%; Lv4: Static Discharge 2; Lv5: +45%"
+ },
+ "research-nitro-splicer": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "Rare; appears from Medical Pavilion on",
+  "hints.hint": "Rare; appears from Medical Pavilion on",
+  "hints.exact": "Rare; appears from Medical Pavilion on. Rewards: Lv1: +10%; Lv2: 15% of enemy grenades fail; Lv3: +25%; Lv4: 35% of grenades fail; Lv5: +45%"
+ },
+ "research-spider-splicer": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "Neptune's Bounty (Peach's photos), Fort Frolic",
+  "hints.hint": "Neptune's Bounty (Peach's photos), Fort Frolic",
+  "hints.exact": "Neptune's Bounty (Peach's photos), Fort Frolic. Rewards: Lv1: +10%; Lv2: Organs -> med kits; Lv3: +25%; Lv4: Extra Nutrition 3; Lv5: +45%"
+ },
+ "research-thuggish-splicer": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "The whole game",
+  "hints.hint": "The whole game",
+  "hints.exact": "The whole game. Rewards: Lv1: +10%; Lv2: SportBoost; Lv3: +25%; Lv4: SportBoost 2; Lv5: +45%"
+ },
+ "research-security-bot": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "Medical Pavilion onwards (can be summoned with a camera alarm)",
+  "hints.hint": "Medical Pavilion onwards (can be summoned with a camera alarm)",
+  "hints.exact": "Medical Pavilion onwards (can be summoned with a camera alarm). Rewards: Lv1: +10%; Lv2: Security Expert 2; Lv3: +25%; Lv4: Instant/automatic hack; Lv5: +45%"
+ },
+ "research-security-camera": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "The whole game",
+  "hints.hint": "The whole game",
+  "hints.exact": "The whole game. Rewards: Lv1: +10%; Lv2: x2 Film on destroying; Lv3: +25%; Lv4: Slower flow when hacking; Lv5: +45%"
+ },
+ "research-turret": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "The whole game (common in Arcadia and Farmer's Market)",
+  "hints.hint": "The whole game (common in Arcadia and Farmer's Market)",
+  "hints.exact": "The whole game (common in Arcadia and Farmer's Market). Rewards: Lv1: +10%; Lv2: x2 Auto Rounds; Lv3: +25%; Lv4: Instant hack; Lv5: +45%"
+ },
+ "research-bouncer": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "First researchable encounter in Fort Frolic (the camera arrives in NB, after MP)",
+  "hints.hint": "First researchable encounter in Fort Frolic (the camera arrives in NB, after MP)",
+  "hints.exact": "First researchable encounter in Fort Frolic (the camera arrives in NB, after MP). Rewards: Lv1: +10%; Lv2: Wrench Jockey 2; Lv3: +25%; Lv4: +50% base wrench damage; Lv5: +45%"
+ },
+ "research-rosie": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "Neptune's Bounty (regular), Arcadia, Farmer's Market; Elite from Olympus Heights on",
+  "hints.hint": "Neptune's Bounty (regular), Arcadia, Farmer's Market; Elite from Olympus Heights on",
+  "hints.exact": "Neptune's Bounty (regular), Arcadia, Farmer's Market; Elite from Olympus Heights on. Rewards: Lv1: +10%; Lv2: Photographer's Eye 2; Lv3: +25%; Lv4: Corpses with rare parts; Lv5: +45%"
+ },
+ "research-little-sister": {
+  "method": "Photograph with the Research Camera until all 5 levels are complete",
+  "hints.zone": "From NB (the camera arrives there); each different Little Sister counts as a new subject",
+  "hints.hint": "From NB (the camera arrives there); each different Little Sister counts as a new subject",
+  "hints.exact": "From NB (the camera arrives there); each different Little Sister counts as a new subject. Rewards: Lv1: +8 health/+2 EVE; Lv2: +8 health/+2 EVE; Lv3: +8 health/+2 EVE; Lv4: +8 health/+2 EVE; Lv5: +8 health/+2 EVE"
+ },
+ "journal-vernon-brooks": {
+  "method": "pick up",
+  "hints.zone": "Right as you leave the bathysphere",
+  "hints.hint": "Right as you leave the bathysphere",
+  "hints.exact": "Right as you leave the bathysphere, under a hanged smuggler",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "journal-rosalie-redmond": {
+  "method": "pick up",
+  "hints.zone": "Corridor just before the Lower Wharf",
+  "hints.hint": "Corridor just before the Lower Wharf",
+  "hints.exact": "Corridor just before the Lower Wharf, on the floor",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "newspaper-calls-to-unionize": {
+  "method": "pick up",
+  "hints.zone": "Upper floor of Fighting McDonagh's",
+  "hints.hint": "Upper floor of Fighting McDonagh's",
+  "hints.exact": "Upper floor of Fighting McDonagh's, end of the corridor, on a stack of newspapers",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "reel-the-deeper-shooter": {
+  "method": "pick up (Golden Film Reel)",
+  "hints.hint": "Shelf in the last freezer of Fontaine Fisheries",
+  "hints.exact": "Shelf in the last freezer of Fontaine Fisheries"
+ },
+ "pttp-01-neptunes-bounty": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.hint": "Fontaine Fisheries > Freezer, lower floor (facing the stairs, next to the safe and the Putting The Screws On diary)",
+  "hints.exact": "Fontaine Fisheries > Freezer, lower floor (facing the stairs, next to the safe and the Putting The Screws On diary)",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "tonic-medical-expert": {
+  "method": "find",
+  "hints.hint": "Lower Wharf, middle of the muddy room, next to a pool; purchasable (20) from Arcadia on",
+  "hints.exact": "Lower Wharf, middle of the muddy room, next to a pool; purchasable (20) from Arcadia on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-scrounger": {
+  "method": "research",
+  "hints.hint": "Research the Leadhead Splicer to level 2",
+  "hints.exact": "Research the Leadhead Splicer to level 2",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-static-discharge-2": {
+  "method": "research",
+  "hints.hint": "Research the Leadhead Splicer to level 4",
+  "hints.exact": "Research the Leadhead Splicer to level 4",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-shorten-alarms": {
+  "method": "find",
+  "hints.hint": "Fighting McDonagh's, room 7 (behind the Jasmine Jolene poster); purchasable (20) from Arcadia on",
+  "hints.exact": "Fighting McDonagh's, room 7 (behind the Jasmine Jolene poster); purchasable (20) from Arcadia on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-wrench-lurker": {
+  "method": "find",
+  "hints.hint": "Ledge/railing of the room with the Gene Bank + Gatherer's Garden before Fontaine Fisheries (2nd NB visit); purchasable (20) from Arcadia on",
+  "hints.exact": "Ledge/railing of the room with the Gene Bank + Gatherer's Garden before Fontaine Fisheries (2nd NB visit); purchasable (20) from Arcadia on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-extra-nutrition": {
+  "method": "buy",
+  "hints.hint": "Gatherer's Garden (20) from NB on",
+  "hints.exact": "Gatherer's Garden (20) from NB on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-photographer-s-eye-2": {
+  "method": "research",
+  "hints.hint": "Research the Rosie to level 2",
+  "hints.exact": "Research the Rosie to level 2",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-focused-hacker": {
+  "method": "find",
+  "hints.hint": "Fontaine Fisheries entrance, frozen in ice next to the pneumatic tube (melt it with Incinerate!); purchasable (20) from Arcadia on",
+  "hints.exact": "Fontaine Fisheries entrance, frozen in ice next to the pneumatic tube (melt it with Incinerate!); purchasable (20) from Arcadia on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-extra-nutrition-3": {
+  "method": "research",
+  "hints.hint": "Research the Spider Splicer to level 4 (the Steam guide lists it under Smuggler's Hideout by order of occurrence)",
+  "hints.exact": "Research the Spider Splicer to level 4 (the Steam guide lists it under Smuggler's Hideout by order of occurrence)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-sportboost": {
+  "method": "research",
+  "hints.hint": "Research the Thuggish Splicer to level 2",
+  "hints.exact": "Research the Thuggish Splicer to level 2",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-sportboost-2": {
+  "method": "research",
+  "hints.hint": "Research the Thuggish Splicer to level 4",
+  "hints.exact": "Research the Thuggish Splicer to level 4",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-natural-camouflage": {
+  "method": "research",
+  "hints.hint": "Research the Houdini Splicer to level 2",
+  "hints.exact": "Research the Houdini Splicer to level 2",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-bathysphere-keys": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Sullivan announces that all bathyspheres are locked down until further notice. Ryan ordered a genetic device installed so that only he and his inner circle can use them. His men warn him that the keys are unreliable: any genetically close relative will be able to use them.",
+  "diary.contextNote": "Recorded by Sullivan, Ryan's head of security, after the order to restrict the bathyspheres.",
+  "diary.summary": "Sullivan announces that all bathyspheres are locked down until further notice. Ryan ordered a genetic device installed so that only he and his inner circle can use them. His men warn him that the keys are unreliable: any genetically close relative will be able to use them.",
+  "diary.interpretationAtDiscovery": "It is clear that Ryan controls access and is isolating himself; it also foreshadows that the system has a weakness through genetic inheritance."
+ },
+ "tonic-security-expert-2": {
+  "method": "research",
+  "hints.hint": "Research the Security Bot to level 2",
+  "hints.exact": "Research the Security Bot to level 2",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-timmy-h-interrogation": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Sullivan interrogates Timmy H. on Ryan's behalf: he offers him freedom if he gives up Fontaine and his ring. If he prefers to stay quiet, he will be treated as a mule. He orders Patrick to electrocute him. Timmy answers defiantly that whatever Ryan can do to him, Fontaine will do twice over.",
+  "diary.contextNote": "Recorded by Sullivan during the interrogation under Fontaine Fisheries.",
+  "diary.summary": "Sullivan interrogates Timmy H. on Ryan's behalf: he offers him freedom if he gives up Fontaine and his ring. If he prefers to stay quiet, he will be treated as a mule. He orders Patrick to electrocute him. Timmy answers defiantly that whatever Ryan can do to him, Fontaine will do twice over.",
+  "diary.interpretationAtDiscovery": "It shows the use of torture and the smugglers' loyalty to Fontaine."
+ },
+ "diary-fontaine-must-go": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Fontaine was a gangster and Ryan's rival, now dead.",
+  "reveals.1.text": "Fontaine was a gangster and Ryan's rival, now dead.",
+  "diary.contextNote": "Recorded by Andrew Ryan on noticing Frank Fontaine's growing power.",
+  "diary.summary": "Ryan acknowledges that while he was buying buildings and fish futures, Fontaine was cornering the market in genotypes and nucleotide sequences. He feels Rapture changing before his eyes and the Great Chain slipping from his control. He decides the time has come to yank on it.",
+  "diary.interpretationAtDiscovery": "It shows that Ryan sees Fontaine as a real threat to his economic model and is already planning to act against him."
+ },
+ "diary-finding-the-sea-slug": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Tenenbaum recounts seeing a smuggler playing catch on the docks, despite his hands having been crippled since the war. He had been bitten by a sea slug while unloading a barge, and the next morning he could move his fingers for the first time in years. She asked him whether he still had the slug, and luckily he did.",
+  "diary.contextNote": "Recorded by Brigid Tenenbaum, when she discovers the sea slug among the smugglers of Port Neptune.",
+  "diary.summary": "Tenenbaum recounts seeing a smuggler playing catch on the docks, despite his hands having been crippled since the war. He had been bitten by a sea slug while unloading a barge, and the next morning he could move his fingers for the first time in years. She asked him whether he still had the slug, and luckily he did.",
+  "diary.interpretationAtDiscovery": "The player learns the origin of ADAM: a sea slug with healing properties."
+ },
+ "diary-masha-come-home": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Mariska leaves a note for her daughter Masha: they don't know what became of her, and Ryan's men took her away saying she was needed to save Rapture. She watches the Little Sisters come out of the vents and thinks that maybe her daughter will turn up one day. She tells her where to find the family, in room 7 of Fighting McDonagh's, with its code.",
+  "diary.contextNote": "Left by Mariska Lutz next to a Little Sisters vent, hoping her daughter will find it.",
+  "diary.summary": "Mariska leaves a note for her daughter Masha: they don't know what became of her, and Ryan's men took her away saying she was needed to save Rapture. She watches the Little Sisters come out of the vents and thinks that maybe her daughter will turn up one day. She tells her where to find the family, in room 7 of Fighting McDonagh's, with its code.",
+  "diary.interpretationAtDiscovery": "The player grasps the family drama: Masha was a real girl turned into a Little Sister."
+ },
+ "diary-picked-up-timmy-h": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Sullivan says they caught Timmy H. after midnight. The situation is coming to a head: either Ryan takes down Fontaine, or Fontaine takes down Ryan. They are going to 'interview' him under Fontaine Fisheries and, for whoever wants to watch, he gives the access code.",
+  "diary.contextNote": "Recorded by Sullivan, who leads the anti-smuggling investigation, after arresting one of Fontaine's underlings.",
+  "diary.summary": "Sullivan says they caught Timmy H. after midnight. The situation is coming to a head: either Ryan takes down Fontaine, or Fontaine takes down Ryan. They are going to 'interview' him under Fontaine Fisheries and, for whoever wants to watch, he gives the access code.",
+  "diary.interpretationAtDiscovery": "It is clear that the clash between Ryan and Fontaine is reaching the critical point and that there are violent interrogations."
+ },
+ "diary-watch-fontaine": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Ryan notes that Fontaine bears watching: before, he was just a criminal who deserved conviction, but he always turns up where there is no evidence. He considers him the most dangerous kind of crook: one with vision.",
+  "reveals.1.text": "Fontaine was a gangster and Ryan's rival, now dead.",
+  "diary.contextNote": "Recorded by Andrew Ryan while following Frank Fontaine's movements.",
+  "diary.summary": "Ryan notes that Fontaine bears watching: before, he was just a criminal who deserved conviction, but he always turns up where there is no evidence. He considers him the most dangerous kind of crook: one with vision.",
+  "diary.interpretationAtDiscovery": "The player understands that Fontaine is a serious rival to Ryan, cunning and hard to catch.",
+  "hints.exact": "After busting the lock on the metal gate, you can find the next Audio Diary."
+ },
+ "diary-have-my-badge": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Sullivan, appalled, reacts to smugglers being hanged. He makes clear that he only enforces the law and did not come to Rapture to string up people who move contraband. If Ryan and his circle want that law, they can keep his badge.",
+  "diary.contextNote": "Recorded by Sullivan, head of security, after learning of the death penalty for smugglers.",
+  "diary.summary": "Sullivan, appalled, reacts to smugglers being hanged. He makes clear that he only enforces the law and did not come to Rapture to string up people who move contraband. If Ryan and his circle want that law, they can keep his badge.",
+  "diary.interpretationAtDiscovery": "Not even Ryan's own men agree with the harshness of his laws."
+ },
+ "diary-adam-discovery": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Tenenbaum recounts that the sea slug brings together all the ideas she has been gathering since the war: it not only heals damaged cells but resurrects them. She imagines being able to bend the double helix and change people at will. But she needs money, and something more, to carry it forward.",
+  "reveals.1.text": "Tenenbaum recounts that the sea slug brings together all the ideas she has been gathering since the war: it not only heals damaged cells but resurrects them. She imagines being able to bend the double helix and change people at will. But she needs money, and something more, to carry it forward.",
+  "diary.contextNote": "Recorded by Brigid Tenenbaum when she grasps the potential of ADAM and seeks funding.",
+  "diary.summary": "Tenenbaum recounts that the sea slug brings together all the ideas she has been gathering since the war: it not only heals damaged cells but resurrects them. She imagines being able to bend the double helix and change people at will. But she needs money, and something more, to carry it forward.",
+  "diary.interpretationAtDiscovery": "The player catches the founding moment of ADAM as a scientific promise and understands that she was looking for a sponsor."
+ },
+ "diary-eden-leaking": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "McDonagh complains that Arcadia's irrigation system is leaking seawater. He recalls warning Ryan, when building Rapture, that either they made it like a bathtub or it would turn into a sewer. Ryan answered that they were not going to build a bathtub but an Eden.",
+  "diary.contextNote": "Recorded by Bill McDonagh, the city's engineer, about the structural problems.",
+  "diary.summary": "McDonagh complains that Arcadia's irrigation system is leaking seawater. He recalls warning Ryan, when building Rapture, that either they made it like a bathtub or it would turn into a sewer. Ryan answered that they were not going to build a bathtub but an Eden.",
+  "diary.interpretationAtDiscovery": "The player understands that Rapture has design flaws because of Ryan's ideals."
+ },
+ "diary-fontaine-s-smugglers": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Tenenbaum recounts that the respectable laboratories turned her away and she went to Fontaine's smugglers at Port Neptune to get supplies. She describes them as filthy, but efficient and asking no questions; everyone fears Fontaine. He reminds her of the Germans for his efficiency, and she believes he will soon be running the area.",
+  "reveals.1.text": "Tenenbaum recounts that the respectable laboratories turned her away and she went to Fontaine's smugglers at Port Neptune to get supplies. She describes them as filthy, but efficient and asking no questions; everyone fears Fontaine. He reminds her of the Germans for his efficiency, and she believes he will soon be running the area.",
+  "diary.contextNote": "Recorded by Brigid Tenenbaum, when she seeks resources outside official channels.",
+  "diary.summary": "Tenenbaum recounts that the respectable laboratories turned her away and she went to Fontaine's smugglers at Port Neptune to get supplies. She describes them as filthy, but efficient and asking no questions; everyone fears Fontaine. He reminds her of the Germans for his efficiency, and she believes he will soon be running the area.",
+  "diary.interpretationAtDiscovery": "It shows that Fontaine controls smuggling and that Tenenbaum takes advantage of it."
+ },
+ "tonic-wrench-jockey-2": {
+  "method": "research",
+  "hints.hint": "Research the Bouncer to level 2 (Bouncers can be researched from Fort Frolic on)",
+  "hints.exact": "Research the Bouncer to level 2 (Bouncers can be researched from Fort Frolic on)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-death-penalty-in-rapture": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Ryan remarks that the death penalty in Rapture has caused alarm in the Council and there is talk of riots. He insists it is time to lead and to act against the smugglers. He argues that contact with the surface exposes the city to the parasites they fled, and that a few stretched necks are a small price.",
+  "diary.contextNote": "Recorded by Andrew Ryan on introducing capital punishment for smuggling.",
+  "diary.summary": "Ryan remarks that the death penalty in Rapture has caused alarm in the Council and there is talk of riots. He insists it is time to lead and to act against the smugglers. He argues that contact with the surface exposes the city to the parasites they fled, and that a few stretched necks are a small price.",
+  "diary.interpretationAtDiscovery": "It shows Ryan's harshness and his conviction that Rapture must remain isolated."
+ },
+ "diary-meeting-ryan": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "McDonagh recounts how he met Ryan while installing the plumbing in his luxury apartment. They argued over brass fittings instead of tin, and McDonagh offered to pay the difference because nobody bails water out of toilets he built. The next day he learned he was Ryan's new general contractor.",
+  "diary.contextNote": "Recorded by Bill McDonagh remembering when he started working for Ryan.",
+  "diary.summary": "McDonagh recounts how he met Ryan while installing the plumbing in his luxury apartment. They argued over brass fittings instead of tin, and McDonagh offered to pay the difference because nobody bails water out of toilets he built. The next day he learned he was Ryan's new general contractor.",
+  "diary.interpretationAtDiscovery": "The player meets a worker proud of his trade and learns how he became linked to Ryan."
+ },
+ "diary-smuggling-ring": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Sullivan says he is closing in on dismantling the smuggling ring, although he doesn't feel proud: in Rapture there are poets, artists and tennis players, not mercenaries. But the leader, Fontaine, knows his way around the underworld: he keeps his hands clean, though not so clean that the right people don't know he is dangerous.",
+  "reveals.1.text": "Sullivan says he is closing in on dismantling the smuggling ring, although he doesn't feel proud: in Rapture there are poets, artists and tennis players, not mercenaries. But the leader, Fontaine, knows his way around the underworld: he keeps his hands clean, though not so clean that the right people don't know he is dangerous.",
+  "diary.contextNote": "Recorded by Sullivan during the smuggling investigation.",
+  "diary.summary": "Sullivan says he is closing in on dismantling the smuggling ring, although he doesn't feel proud: in Rapture there are poets, artists and tennis players, not mercenaries. But the leader, Fontaine, knows his way around the underworld: he keeps his hands clean, though not so clean that the right people don't know he is dangerous.",
+  "diary.interpretationAtDiscovery": "Fontaine is a skilled player, and Sullivan both respects and fears him."
+ },
+ "diary-working-late-again": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Andrew Ryan as a personal message for Diane; no precise date.",
+  "diary.summary": "Ryan tells his partner Diane he will be home late: he has to see a certain Rosenberg, who insists on talking about Fontaine and ADAM. He is trying to build a serious financial market and the insistence irritates him. He promises to spend an hour feigning interest and get back as soon as possible.",
+  "diary.interpretationAtDiscovery": "It shows Ryan's personal side and his lack of interest in ADAM, underrating Fontaine."
+ },
+ "diary-rapture-changing": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "McDonagh thinks Rapture is changing and Ryan doesn't see the danger. He considers Fontaine a thief, but with ADAM he has the power. He reinvests the profits in better plasmids and in homes for the poor, which actually work as recruitment centers. He fears Fontaine will soon have an army of splicers.",
+  "diary.contextNote": "Recorded by Bill McDonagh, worried about Fontaine's advance.",
+  "diary.summary": "McDonagh thinks Rapture is changing and Ryan doesn't see the danger. He considers Fontaine a thief, but with ADAM he has the power. He reinvests the profits in better plasmids and in homes for the poor, which actually work as recruitment centers. He fears Fontaine will soon have an army of splicers.",
+  "diary.interpretationAtDiscovery": "The player understands how ADAM sustained Fontaine's power and foreshadowed the splicers."
+ },
+ "diary-arresting-fontaine": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "McDonagh warns Ryan that Fontaine Futuristics is the biggest thing in Rapture. If they arrest Fontaine for smuggling, they must make clear they will not touch his businesses. He argues that the Council stands because people trust them, not because God gave them the job.",
+  "reveals.1.text": "Fontaine died in the raid.",
+  "diary.contextNote": "Recorded by Bill McDonagh, member of the Council, arguing with Ryan about how to handle the arrest.",
+  "diary.summary": "McDonagh warns Ryan that Fontaine Futuristics is the biggest thing in Rapture. If they arrest Fontaine for smuggling, they must make clear they will not touch his businesses. He argues that the Council stands because people trust them, not because God gave them the job.",
+  "diary.interpretationAtDiscovery": "Society depends on Fontaine's company and there is concern about a crisis."
+ },
+ "diary-saw-masha-today": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Mariska says she and her husband Sam saw Masha near Fontaine Fisheries. They barely recognized her: she was drawing blood from a corpse and then walked off holding a Big Daddy's hand. Sam insists it is her and Mariska can't believe it.",
+  "reveals.1.text": "Mariska says she and her husband Sam saw Masha near Fontaine Fisheries. They barely recognized her: she was drawing blood from a corpse and then walked off holding a Big Daddy's hand. Sam insists it is her and Mariska can't believe it.",
+  "diary.contextNote": "Recorded by Mariska Lutz after seeing her daughter turned into a Little Sister.",
+  "diary.summary": "Mariska says she and her husband Sam saw Masha near Fontaine Fisheries. They barely recognized her: she was drawing blood from a corpse and then walked off holding a Big Daddy's hand. Sam insists it is her and Mariska can't believe it.",
+  "diary.interpretationAtDiscovery": "The player understands that the Little Sisters were real girls and that their families suffer."
+ },
+ "diary-putting-the-screws-on": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Wilkins complains that Fontaine is extorting them: he takes 80 points out of their share by threatening to report them to Ryan. When Sammy G. talked about going to the police, he turned up dead in a sack. He concludes they have no choice: staying with Fontaine means the gallows, leaving means ending up like Sammy; there must be another way out.",
+  "diary.contextNote": "Recorded by Peach Wilkins, a smuggler under Fontaine's command.",
+  "diary.summary": "Wilkins complains that Fontaine is extorting them: he takes 80 points out of their share by threatening to report them to Ryan. When Sammy G. talked about going to the police, he turned up dead in a sack. He concludes they have no choice: staying with Fontaine means the gallows, leaving means ending up like Sammy; there must be another way out.",
+  "diary.interpretationAtDiscovery": "The player sees that Fontaine rules through fear and that his men are trapped."
+ },
+ "tonic-machine-buster": {
+  "method": "buy",
+  "hints.hint": "Gatherer's Garden NB (20) (Plasmid Pack; no # in the Steam guide)",
+  "hints.exact": "Gatherer's Garden NB (20) (Plasmid Pack; no # in the Steam guide)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-meeting-with-fontaine": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Smuggler's Hideout — Storage cave",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Peach Wilkins before joining Fontaine.",
+  "diary.summary": "Wilkins says the workers came to Rapture hoping to be part of Ryan's Great Chain, but it turned out to be a ball and chain. While Ryan is at Fort Frolic with models, they gut fish. Fontaine promises something better and summons them to his factory at eleven; Wilkins decides to go with some mates.",
+  "diary.interpretationAtDiscovery": "The player catches the resentment of the poor and Fontaine's appeal."
+ },
+ "diary-kraut-scientist": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Smuggler's Hideout — Control room",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Fontaine says he spent the morning talking with a German scientist, whom he describes as damaged, like the camp survivors, but not crazy. He thinks she will make him so much money that Ryan will look like a paperboy. He only needs supplies and someone to watch his back.",
+  "diary.contextNote": "Recorded by Frank Fontaine after meeting with Tenenbaum.",
+  "diary.summary": "Fontaine says he spent the morning talking with a German scientist, whom he describes as damaged, like the camp survivors, but not crazy. He thinks she will make him so much money that Ryan will look like a paperboy. He only needs supplies and someone to watch his back.",
+  "diary.interpretationAtDiscovery": "Fontaine comes across as an unscrupulous businessman who sees a gold mine in science."
+ },
+ "diary-offered-a-deal": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Smuggler's Hideout — Submarine bay",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Wilkins says Sullivan is offering him a way out in exchange for giving up Fontaine. He hesitates: he doesn't know whether Sullivan is Fontaine's man, or whether everyone is. Fontaine has the ADAM everyone wants and Ryan only words and a nice suit. To him it is obvious which way the wind blows.",
+  "diary.contextNote": "Recorded by Peach Wilkins while detained after Sullivan's investigation.",
+  "diary.summary": "Wilkins says Sullivan is offering him a way out in exchange for giving up Fontaine. He hesitates: he doesn't know whether Sullivan is Fontaine's man, or whether everyone is. Fontaine has the ADAM everyone wants and Ryan only words and a nice suit. To him it is obvious which way the wind blows.",
+  "diary.interpretationAtDiscovery": "It shows Fontaine's power over his people's distrust."
+ },
+ "plasmid-cyclone-trap": {
+  "method": "Arcadia: buy (60); lv2 from Hephaestus on (80)",
+  "hints.hint": "Arcadia: buy (60); lv2 from Hephaestus on (80)",
+  "hints.exact": "Arcadia: buy (60); lv2 from Hephaestus on (80)"
+ },
+ "little-sister-arcadia-1": {
+  "method": "Defeat the associated Big Daddy (Rosie) and rescue or harvest",
+  "hints.exact": "Possible extra LS bug (+1)"
+ },
+ "little-sister-arcadia-2": {
+  "method": "Defeat the associated Big Daddy (Rosie) and rescue or harvest",
+  "hints.exact": "Possible extra LS bug (+1)"
+ },
+ "newspaper-depression-rate-plasmid-use-soar": {
+  "method": "pick up",
+  "hints.zone": "On the shelf in Langford's office (assigned by list order)",
+  "hints.hint": "On the shelf in Langford's office (assigned by list order)",
+  "hints.exact": "On the shelf in Langford's office (assigned by list order)",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "pttp-02-arcadia": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.hint": "Tree Farm, on the way to Farmer's Market",
+  "hints.exact": "Tree Farm, on the way to Farmer's Market: on the left after going up the stone stairs",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "tonic-security-evasion": {
+  "method": "find",
+  "hints.hint": "Waterfall Grotto, on the floor next to three Thuggish Splicers beating a dead Houdini (rose sample quest); purchasable (20) from Fort Frolic on",
+  "hints.exact": "Waterfall Grotto, on the floor next to three Thuggish Splicers beating a dead Houdini (rose sample quest); purchasable (20) from Fort Frolic on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-hacking-expert": {
+  "method": "find",
+  "hints.hint": "Desk just inside the entrance to the Research Laboratories (after sending the rose sample)",
+  "hints.exact": "Desk just inside the entrance to the Research Laboratories (after sending the rose sample)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-safecracker": {
+  "method": "Little Sister gift (2nd gift, 6th LS)",
+  "hints.hint": "Tenenbaum's gift",
+  "hints.exact": "Tenenbaum's gift",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-human-inferno": {
+  "method": "buy",
+  "hints.hint": "Gatherer's Garden (20) from Arcadia on; only with Plasmid Pack/patch 1.1 in the original (built into Remastered)",
+  "hints.exact": "Gatherer's Garden (20) from Arcadia on; only with Plasmid Pack/patch 1.1 in the original (built into Remastered)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-seeing-ghosts": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by McDonagh, engineer and friend of Ryan, when the effects of plasmids were already showing in the population.",
+  "diary.summary": "Bill McDonagh remarks sarcastically that some residents have started seeing ghosts. According to Ryan, it is a side effect of plasmids: one person's memories are passed to another through genetic sampling. McDonagh adds it to the list of the city's ills (leaks, lunatics, rebellion) and closes with irony about how good life is in Rapture.",
+  "diary.interpretationAtDiscovery": "You understand that plasmids have strange effects on the mind and that the 'ghosts' you see in Rapture have a scientific explanation, not a supernatural one."
+ },
+ "diary-big-night-out": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Sonnekalb shortly before a date in Arcadia; it shows normal daily life in Rapture in peacetime.",
+  "diary.summary": "Dieter Sonnekalb prepares for a date: flowers, a bottle of wine and two tickets to the Arcadia Tea Garden, which he considers the ideal spot to soften up a girl. First he'll stop by Thrifty Care for a med hypo, just in case. He drops the rumor that this isn't his date's first visit to the Tea Garden.",
+  "diary.interpretationAtDiscovery": "It teaches you that Rapture was a city with an ordinary social life, with dates and leisure, before falling into chaos."
+ },
+ "diary-mass-producing-adam": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Tenenbaum reports the success of an augmentation procedure: the slugs alone did not provide enough ADAM, but implanted in a host's stomach they yield twenty or thirty times more after induced regurgitation. The problem is the shortage of hosts. Fontaine answers that a home for Little Sisters will soon open and that will solve it.",
+  "diary.contextNote": "Recorded by Tenenbaum when she and Fontaine were trying to produce ADAM on an industrial scale.",
+  "diary.summary": "Tenenbaum reports the success of an augmentation procedure: the slugs alone did not provide enough ADAM, but implanted in a host's stomach they yield twenty or thirty times more after induced regurgitation. The problem is the shortage of hosts. Fontaine answers that a home for Little Sisters will soon open and that will solve it.",
+  "diary.interpretationAtDiscovery": "You understand where the source of ADAM comes from: girls used as hosts for sea slugs, something clearly sinister."
+ },
+ "diary-arcadia-closed": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Langford series (Arcadia Closed, Early Tests Promising, The Saturnine, The Lazarus Vector, Lazarus Vector Formula, Arcadia And Oxygen...)",
+  "diary.contextNote": "Recorded by Langford, the botanist of Arcadia, after Ryan's decision to privatize access to the park.",
+  "diary.summary": "Langford says Arcadia has been closed to anyone who doesn't pay admission. It irritates her that Ryan commissioned her to make a forest at the bottom of the sea and now turns a stroll through it into a luxury. Ryan justified the fee with rhetorical questions about the right of a farmer or a potter to sell their product. Langford began to argue and fell silent when she remembered who was paying her.",
+  "diary.interpretationAtDiscovery": "You see that Ryan applies his market philosophy even to nature, and that his employee disagrees but keeps quiet."
+ },
+ "diary-the-market-is-patient": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Ryan admits there is a lot of pressure to regulate the plasmid business, with side effects such as blindness, madness and death. But he holds that his ideology must be put to the test and that the market does not react like a baby crying at the first discomfort. He concludes that they must be patient, as the market is.",
+  "diary.contextNote": "Recorded by Ryan when plasmids were already causing harm and there were calls to regulate them.",
+  "diary.summary": "Ryan admits there is a lot of pressure to regulate the plasmid business, with side effects such as blindness, madness and death. But he holds that his ideology must be put to the test and that the market does not react like a baby crying at the first discomfort. He concludes that they must be patient, as the market is.",
+  "diary.interpretationAtDiscovery": "You see that Ryan would rather let the harmful consequences of plasmids run their course than regulate anything."
+ },
+ "diary-heroes-and-criminals": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Diane McClintock says that after leaving Dr. Steinman's office she doesn't recognize Rapture. She heard people are being arrested in Apollo Square, and asked Ryan how he could do that to innocents. Ryan answered that whoever has not chosen to defend Rapture has sided with Atlas, so there are no innocents: only heroes and criminals.",
+  "diary.contextNote": "Recorded by Diane after being operated on by Steinman, now in the middle of the civil war.",
+  "diary.summary": "Diane McClintock says that after leaving Dr. Steinman's office she doesn't recognize Rapture. She heard people are being arrested in Apollo Square, and asked Ryan how he could do that to innocents. Ryan answered that whoever has not chosen to defend Rapture has sided with Atlas, so there are no innocents: only heroes and criminals.",
+  "diary.interpretationAtDiscovery": "It shows Ryan's authoritarian side and how polarized Rapture is."
+ },
+ "diary-offer-a-better-product": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Ryan in reply to a competitor of Fontaine who asked him to intervene.",
+  "diary.summary": "Ryan replies to a certain Gregory who complains about Fontaine's practices. He refuses to punish citizens who show initiative and rejects being told about market failures. If Gregory is not happy with what Fontaine does, let him make a better product.",
+  "diary.interpretationAtDiscovery": "You understand that Ryan protected Fontaine's business out of free-market principles, without seeing the risk."
+ },
+ "diary-early-tests-promising": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Langford series (Arcadia Closed, Early Tests Promising, The Saturnine, The Lazarus Vector, Lazarus Vector Formula, Arcadia And Oxygen...)",
+  "diary.contextNote": "Recorded by Langford during a security lockdown of the Arcadia laboratory, while her research was under way.",
+  "diary.summary": "Langford, rushed by a lockdown order, says the first tests of the Lazarus Vector are going well and that if the roses bloom she will know the project works. Someone shouts at her to hurry. Before leaving, she insists that someone must go back and check the samples, because they are very important.",
+  "diary.interpretationAtDiscovery": "It tells you that Langford's research is waiting on a result with the roses, and that you must look for samples."
+ },
+ "diary-shouldn-t-have-come": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Mariska Lutz on visiting Arcadia with her family; the girl, raised at the bottom of the sea, did not know trees.",
+  "diary.summary": "Mariska Lutz recounts that, on arriving in Arcadia, her daughter Masha started screaming in fright thinking the trees were monsters, as she had never seen one. Mariska first thought she was having a fit and then understood the cause. Talking with her husband Sammy, she regrets having brought the family to Rapture.",
+  "diary.interpretationAtDiscovery": "It makes you feel the sadness of a family that regrets coming, and how strange life is for children in Rapture."
+ },
+ "diary-the-saturnine": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Langford series (Arcadia Closed, Early Tests Promising, The Saturnine, The Lazarus Vector, Lazarus Vector Formula, Arcadia And Oxygen...)",
+  "diary.contextNote": "Recorded by Langford about a sect that had arisen in Arcadia, probably from plasmid use.",
+  "diary.summary": "Langford scornfully describes the Saturnine, a group of people from Arcadia who dress up in leaves, drink human blood and chant invocations to fire and mist, believing themselves touched by ancient gods. To her they are a bunch of old revelers who toast with plasmids and call it ambrosia.",
+  "diary.interpretationAtDiscovery": "You understand that in Arcadia there is a splicer cult that believes itself divine for using plasmids."
+ },
+ "diary-what-won-t-they-steal": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Langford about the cult's thefts from her Arcadia laboratory.",
+  "diary.summary": "Langford complains that the Saturnine steal everything from her: paper, inkwells, witch hazel, chlorophyll solution and even her back issues of National Geographic. She supposes they use them to decorate their altars and calls them sick pagans.",
+  "diary.interpretationAtDiscovery": "It tells you that the Saturnine prowl around her laboratory and that some useful items may be in their hands."
+ },
+ "diary-teaching-an-old-hound": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Langford on starting to experiment with ADAM on vegetation.",
+  "diary.summary": "Langford remarks wryly: she spent years developing defoliants for the Pacific and now, at the bottom of the Atlantic, she must do the opposite with ADAM. She describes ADAM as a mix of bathtub gin, an atom bomb and the serpent of Eden. She decides to see what she can do with it.",
+  "diary.interpretationAtDiscovery": "You understand that Langford uses ADAM for her plant experiments, and sees it as something dangerous."
+ },
+ "diary-the-lazarus-vector": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "reveals.0.text": "Langford series (Arcadia Closed, Early Tests Promising, The Saturnine, The Lazarus Vector, Lazarus Vector Formula, Arcadia And Oxygen...)",
+  "diary.contextNote": "Recorded by Langford on achieving her first success with the Lazarus Vector.",
+  "diary.summary": "Langford, who has destroyed trees for twenty-five years, celebrates having managed to revive one. She calls it her Frankentree and names the discovery the Lazarus Vector. She hopes it will revive her career too.",
+  "diary.interpretationAtDiscovery": "You understand that Langford is a brilliant botanist and that the Lazarus Vector is a key discovery."
+ },
+ "diary-lazarus-vector-formula": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Langford series (Arcadia Closed, Early Tests Promising, The Saturnine, The Lazarus Vector, Lazarus Vector Formula, Arcadia And Oxygen...)",
+  "diary.contextNote": "Recorded by Langford when she was already isolated among Arcadia's splicers.",
+  "diary.summary": "Langford, tired of being surrounded only by splicers, says she has cracked the Vector with 99% certainty. She only needs a rose gallica bud to confirm it. She lists the formula: distilled water, some chlorophyll and enzymes extracted from the honey bee, bee saliva.",
+  "diary.interpretationAtDiscovery": "It gives you the recipe you need: water, chlorophyll and bee enzyme, plus a rose."
+ },
+ "diary-arcadia-and-oxygen": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Langford series (Arcadia Closed, Early Tests Promising, The Saturnine, The Lazarus Vector, Lazarus Vector Formula, Arcadia And Oxygen...)",
+  "diary.contextNote": "Recorded by Langford when Ryan promised her a percentage of Arcadia's profits.",
+  "diary.summary": "Langford, a scientist but also interested in money, reasons that Rapture pays for oxygen while trees produce it for free. She proposes selling the surplus to the rest of the city, undercutting the competition. She thinks Ryan will like it, since Fontaine's people are already getting into the oxygen business.",
+  "diary.interpretationAtDiscovery": "It shows you that Arcadia is essential for the city's air and that Fontaine already competes in everything."
+ },
+ "diary-maternal-instinct": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Tenenbaum reflects on what makes someone like her: she analyzes genes all day and never sees the blueprint of sin. She found no torturers in the prison camp, but kindred souls. The children she has brutalized have awakened in her a maternal instinct that, in her, is an abomination.",
+  "diary.contextNote": "Recorded by Tenenbaum, who lived through a Nazi camp and now works with the Little Sisters.",
+  "diary.summary": "Tenenbaum reflects on what makes someone like her: she analyzes genes all day and never sees the blueprint of sin. She found no torturers in the prison camp, but kindred souls. The children she has brutalized have awakened in her a maternal instinct that, in her, is an abomination.",
+  "diary.interpretationAtDiscovery": "You understand that Tenenbaum feels remorse for what she does to the girls."
+ },
+ "diary-the-great-chain": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "conditional",
+  "note": "1 source (es.bioshock.fandom)",
+  "prerequisites.0": "Only appears on returning from Farmer's Market to Arcadia (the spawn depends on that return).",
+  "diary.contextNote": "Recorded by Ryan, it sums up his fundamental economic philosophy.",
+  "diary.summary": "Ryan declares that he believes in no god, but does believe in something more powerful than any individual: the Great Chain of industry that unites us. The chain pushes society in the right direction only when each person strives for their own interest. It is too powerful to be guided by a government, and whoever says otherwise is robbing or threatening you.",
+  "diary.interpretationAtDiscovery": "It gives you an idea of Ryan's ideology, which justifies Rapture's society."
+ },
+ "tonic-vending-expert": {
+  "method": "buy",
+  "hints.hint": "Gatherer's Garden (20) (Plasmid Pack; no # in the Steam guide)",
+  "hints.exact": "Gatherer's Garden (20) (Plasmid Pack; no # in the Steam guide)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-eve-saver": {
+  "method": "buy",
+  "hints.hint": "Gatherer's Garden (20) (Plasmid Pack; no # in the Steam guide)",
+  "hints.exact": "Gatherer's Garden (20) (Plasmid Pack; no # in the Steam guide)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "plasmid-insect-swarm": {
+  "method": "Farmer's Market: buy (60); lv2 FF (80); lv3 Olympus Heights (120)",
+  "hints.zone": "Farmer's Market",
+  "hints.hint": "Farmer's Market: buy (60); lv2 FF (80); lv3 Olympus Heights (120)",
+  "hints.exact": "Farmer's Market: buy (60); lv2 FF (80); lv3 Olympus Heights (120)"
+ },
+ "little-sister-farmers-market-1": {
+  "method": "Defeat the associated Big Daddy (Rosie) and rescue or harvest",
+  "hints.zone": "Farmer's Market",
+  "hints.exact": "Possible extra LS bug (+1)"
+ },
+ "newspaper-stadium-blaze-kills-dozens": {
+  "method": "pick up",
+  "hints.zone": "In Farmer's Market",
+  "hints.hint": "In Farmer's Market",
+  "hints.exact": "In Farmer's Market, under the 'Worley Winery' and 'Silverwing Apiary' signs (the guide groups it under Arcadia) [matched by list order]",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "reel-the-creative-process": {
+  "method": "pick up (Golden Film Reel)",
+  "hints.zone": "Farmer's Market",
+  "hints.hint": "Trap room with a Gene Tonic in the Worley Winery basement",
+  "hints.exact": "Trap room with a Gene Tonic in the Worley Winery basement"
+ },
+ "pttp-03-farmers-market": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.zone": "Farmer's Market",
+  "hints.hint": "Worley Winery, lower basement",
+  "hints.exact": "Worley Winery, lower basement: small flooded room, back wall (underwater)",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "tonic-eve-link-2": {
+  "method": "find",
+  "hints.zone": "Farmer's Market",
+  "hints.hint": "Lower market floor, next to Circus of Values and U-Invent; purchasable (50) from Fort Frolic on",
+  "hints.exact": "Lower market floor, next to Circus of Values and U-Invent; purchasable (50) from Fort Frolic on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-photographer-s-eye": {
+  "method": "find",
+  "hints.zone": "Farmer's Market",
+  "hints.hint": "Scrap shack in the Worley Winery basement (next to PttP bench #3 and the Gene Bank); purchasable (20) from Fort Frolic on",
+  "hints.exact": "Scrap shack in the Worley Winery basement (next to PttP bench #3 and the Gene Bank); purchasable (20) from Fort Frolic on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-bee-enzyme": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Farmer's Market — Farmer's Market",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Denu, beekeeper at Silverwing Apiary, addressed to Langford.",
+  "diary.summary": "Tasha Denu tells Julie to stop snooping among her hives, that this is a business, and threatens to charge her or to use her shotgun. As for Langford's question, she admits remembering something vague from beekeeping school about the enzyme.",
+  "diary.interpretationAtDiscovery": "It points you towards the enzyme of the Farmer's Market bees, which Langford needs."
+ },
+ "diary-pulling-together": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Farmer's Market — Farmer's Market",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Ryan talks about the children with long needles and their monstrous fathers. He says everyone has laid hands on the Great Chain, he and Fontaine included, and that the girls are an abomination, but not one he created alone: their little hands were on the chain too.",
+  "diary.contextNote": "Recorded by Ryan about the Little Sisters and the Big Daddies.",
+  "diary.summary": "Ryan talks about the children with long needles and their monstrous fathers. He says everyone has laid hands on the Great Chain, he and Fontaine included, and that the girls are an abomination, but not one he created alone: their little hands were on the chain too.",
+  "diary.interpretationAtDiscovery": "You see Ryan justifying himself for the existence of the Little Sisters."
+ },
+ "diary-first-encounter": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Farmer's Market — Lower Farmer's Market",
+  "missableNote": "conditional",
+  "note": "1 source (es.bioshock.fandom)",
+  "prerequisites.0": "After you pick it up, the Messages menu shows it under 'Neptune's Bounty–Smuggler's Hideout' (harmless glitch, 2 sources).",
+  "reveals.0.text": "Ryan recounts his first encounter with a pair: a Bouncer in a stinking diving suit and a Little Sister in a dirty pink smock with a greenish pallor, who seemed to be in another world. He understands the need for such creatures, but wishes they were more presentable.",
+  "diary.contextNote": "Recorded by Ryan after his first encounter with a Big Daddy and a Little Sister.",
+  "diary.summary": "Ryan recounts his first encounter with a pair: a Bouncer in a stinking diving suit and a Little Sister in a dirty pink smock with a greenish pallor, who seemed to be in another world. He understands the need for such creatures, but wishes they were more presentable.",
+  "diary.interpretationAtDiscovery": "It introduces you to the Big Daddy and Little Sister pair through the eyes of their creator."
+ },
+ "diary-hatred": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Farmer's Market — Farmer's Market",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "A girl sits on Tenenbaum's lap; she pushes her off and screams, and sees the green ADAM in her mouth. She feels intense hatred, but suddenly understands that she does not hate the girl but something else.",
+  "diary.contextNote": "Recorded by Tenenbaum during her work with the Little Sisters.",
+  "diary.summary": "A girl sits on Tenenbaum's lap; she pushes her off and screams, and sees the green ADAM in her mouth. She feels intense hatred, but suddenly understands that she does not hate the girl but something else.",
+  "diary.interpretationAtDiscovery": "You sense Tenenbaum's guilt and moral conflicts."
+ },
+ "diary-desperate-times": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Farmer's Market — Farmer's Market",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Ryan says he is shocked by Suchong's proposal to modify plasmids to make users vulnerable to mental suggestion. He acknowledges it would allow controlling the citizens, which contradicts free will. But in times of war with Atlas, he concludes that desperate measures must be taken.",
+  "diary.contextNote": "Recorded by Ryan during the civil war, answering Suchong.",
+  "diary.summary": "Ryan says he is shocked by Suchong's proposal to modify plasmids to make users vulnerable to mental suggestion. He acknowledges it would allow controlling the citizens, which contradicts free will. But in times of war with Atlas, he concludes that desperate measures must be taken.",
+  "diary.interpretationAtDiscovery": "You understand that Ryan was willing to control minds and that Suchong made that proposal."
+ },
+ "diary-water-in-wine": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Farmer's Market — Farmer's Market",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Gobbi, a whiner, about the winery at the Farmer's Market.",
+  "diary.summary": "Pierre Gobbi complains that in ten years in Rapture he has accepted a low standard of living, but a man must have standards. The owner of Worley Winery now adds water to the wine and, when asked, answers that it is distilled water and that it could be worse, seawater.",
+  "diary.interpretationAtDiscovery": "A humorous note on the decline of daily life; it shows the scarcity."
+ },
+ "diary-adam-explained": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Farmer's Market — Silverwing Apiary",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Tenenbaum describes ADAM as a benign cancer that destroys native cells and replaces them with unstable stem versions. That instability gives it its properties, but also the cosmetic and mental damage, and more and more is needed to contain it. Medically it is catastrophic, but Fontaine sees a business opportunity.",
+  "diary.contextNote": "Recorded by Tenenbaum, explaining the effects of ADAM to the one developing the business.",
+  "diary.summary": "Tenenbaum describes ADAM as a benign cancer that destroys native cells and replaces them with unstable stem versions. That instability gives it its properties, but also the cosmetic and mental damage, and more and more is needed to contain it. Medically it is catastrophic, but Fontaine sees a business opportunity.",
+  "diary.interpretationAtDiscovery": "You understand why the splicers are deformed and deranged, and the dependency ADAM creates."
+ },
+ "diary-functional-children": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Farmer's Market — Winery",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Tenenbaum explains that the girls must remain functional to produce ADAM; she hoped to leave them in a vegetative state, but no. Even with slugs in their bellies they keep playing, singing, looking at her and smiling, which makes her uncomfortable.",
+  "diary.contextNote": "Recorded by Tenenbaum in the early phases of the Little Sisters program.",
+  "diary.summary": "Tenenbaum explains that the girls must remain functional to produce ADAM; she hoped to leave them in a vegetative state, but no. Even with slugs in their bellies they keep playing, singing, looking at her and smiling, which makes her uncomfortable.",
+  "diary.interpretationAtDiscovery": "You understand why the Little Sisters still behave like children, and Tenenbaum's coldness."
+ },
+ "little-sister-fort-frolic-1": {
+  "method": "Defeat the associated Big Daddy (Elite Bouncer) and rescue or harvest",
+  "hints.exact": "Possible extra LS bug (+1)"
+ },
+ "little-sister-fort-frolic-2": {
+  "method": "Defeat the associated Big Daddy (Elite Bouncer) and rescue or harvest",
+  "hints.exact": "Possible extra LS bug (+1)"
+ },
+ "little-sister-fort-frolic-3": {
+  "method": "Defeat the associated Big Daddy (Elite Bouncer) and rescue or harvest",
+  "hints.exact": "Possible extra LS bug (+1)"
+ },
+ "journal-simone-calloway": {
+  "method": "pick up",
+  "hints.zone": "Table next to the bar in Eve's Garden",
+  "hints.hint": "Table next to the bar in Eve's Garden",
+  "hints.exact": "Table next to the bar in Eve's Garden",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "newspaper-sander-cohen-s-latest": {
+  "method": "pick up",
+  "hints.zone": "Shelf in the projection booth; only after completing the Quadtych",
+  "hints.hint": "Shelf in the projection booth; only after completing the Quadtych",
+  "hints.exact": "Shelf in the projection booth; only after completing the Quadtych",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "reel-community-theatre": {
+  "method": "pick up (Golden Film Reel)",
+  "hints.hint": "Desk in the Fleet Hall projection booth (after the Quadtych)",
+  "hints.exact": "Desk in the Fleet Hall projection booth (after the Quadtych)"
+ },
+ "pttp-04-fort-frolic": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.exact": "Sinclair Spirits: a button behind the bar opens a door to the basement; machine on the back wall on the left (triggers a Plastered Splicers trap)",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "pttp-05-fort-frolic": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.exact": "Le Marquis D'Epoque (Southern Mall): basement, next to the cigar shelves",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "tonic-booze-hound": {
+  "method": "craft (U-Invent)",
+  "hints.hint": "U-Invent (Glue x5, Enzyme Sample x4, Empty Hypo x3); tonic recipes from Fort Frolic on",
+  "hints.exact": "U-Invent (Glue x5, Enzyme Sample x4, Empty Hypo x3); tonic recipes from Fort Frolic on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-alarm-expert": {
+  "method": "find",
+  "hints.hint": "Fleet Hall Theater: balcony/boxes (jump from the balcony into the open booth); purchasable (20) from Hephaestus on",
+  "hints.exact": "Fleet Hall Theater: balcony/boxes (jump from the balcony into the open booth); purchasable (20) from Hephaestus on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-frozen-field": {
+  "method": "enemy loot",
+  "hints.hint": "Martin Finnegan's corpse in the Frozen Tunnel",
+  "hints.exact": "Martin Finnegan's corpse in the Frozen Tunnel",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-extra-nutrition-2": {
+  "method": "find",
+  "hints.hint": "Secret basement of Sinclair Spirits (\"More Items Downstairs\"), box in the corner; purchasable (40) from Hephaestus on",
+  "hints.exact": "Secret basement of Sinclair Spirits (\"More Items Downstairs\"), box in the corner; purchasable (40) from Hephaestus on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-hacker-s-delight-2": {
+  "method": "craft (U-Invent)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-medical-expert-2": {
+  "method": "reward (Cohen)",
+  "hints.hint": "Display case under the Atrium stairs, opened by Cohen when you complete the Quadtych; purchasable (40) from Hephaestus on",
+  "hints.exact": "Display case under the Atrium stairs, opened by Cohen when you complete the Quadtych; purchasable (40) from Hephaestus on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-electric-flesh": {
+  "method": "find (conditional)",
+  "hints.hint": "Fleet Hall Projection Room; only accessible after completing Cohen's Quadtych; purchasable (20) from Hephaestus on",
+  "hints.exact": "Fleet Hall Projection Room; only accessible after completing Cohen's Quadtych; purchasable (20) from Hephaestus on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-hacking-expert-2": {
+  "method": "buy",
+  "hints.hint": "Fort Frolic Gatherer's Garden (50)",
+  "hints.exact": "Fort Frolic Gatherer's Garden (50)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-stood-up-again": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "reveals.0.text": "Diane McClintock is fed up with being stood up, for the second time this week. Her face has changed since Steinman operated on her after the explosion. She wonders who could hate her that much, and her anger turns to the bandits and terrorists locked up in Apollo Square. She would like to face them, and maybe she would feel better.",
+  "diary.contextNote": "Recorded by Diane, disfigured by the New Year's 1958 explosion.",
+  "diary.summary": "Diane McClintock is fed up with being stood up, for the second time this week. Her face has changed since Steinman operated on her after the explosion. She wonders who could hate her that much, and her anger turns to the bandits and terrorists locked up in Apollo Square. She would like to face them, and maybe she would feel better.",
+  "diary.interpretationAtDiscovery": "You see a disfigured woman who blames the rebels, and you feel her resentment."
+ },
+ "diary-musical-insult": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Cohen about his rivalry with Culpepper.",
+  "diary.summary": "Cohen writes to a critic, reproaching him for giving space to Anna Culpepper's latest work. To Cohen, she is either derivative or boring, obvious or dangerous, a musical gremlin.",
+  "diary.interpretationAtDiscovery": "It shows the artistic rivalry and Cohen's ego."
+ },
+ "diary-the-doubters": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "diary.contextNote": "Recorded by Cohen, the artist of Fort Frolic, sympathetic to Ryan.",
+  "diary.summary": "Cohen says Rapture is going to hell because of the Doubters, who act in the shadows: at the Lyceum, in SoHo and here. But Ryan understands him. He acknowledges there is blood and disappearances, and those girls, but the Doubters think one can paint without getting dirty.",
+  "diary.interpretationAtDiscovery": "It shows Cohen's paranoid delirium and his closeness to Ryan."
+ },
+ "diary-the-iceman-cometh": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Finnegan, one of the victims Cohen locked in the meat locker.",
+  "diary.summary": "Finnegan addresses Cohen from the cold store where Cohen locked him up. He says the others locked in got scared, but he waited and, as he began to die, looked for resources and mixed a splicer cocktail. He concludes that if you can't get out of the cold you must harden your heart with ice: the iceman has come.",
+  "diary.interpretationAtDiscovery": "It warns you that Finnegan survived and is now a dangerous splicer."
+ },
+ "diary-fontaine-s-army": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "reveals.0.text": "McDonagh relates that Fontaine knew Ryan's men were coming. Splicers came out from everywhere throwing fire and ice, like demons. He concludes that Fontaine was not building a business but an army.",
+  "diary.contextNote": "Recorded by McDonagh after the operation against Fontaine.",
+  "diary.summary": "McDonagh relates that Fontaine knew Ryan's men were coming. Splicers came out from everywhere throwing fire and ice, like demons. He concludes that Fontaine was not building a business but an army.",
+  "diary.interpretationAtDiscovery": "You understand that Fontaine had an army of splicers and was more dangerous than he seemed."
+ },
+ "diary-bump-culpepper": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Sullivan receives the order to eliminate Anna Culpepper. She is no gangster or political operator, just a singer who wrote songs that annoyed Ryan.",
+  "diary.contextNote": "Recorded by Sullivan, on receiving the order against Culpepper.",
+  "diary.summary": "Sullivan receives the order to eliminate Anna Culpepper. She is no gangster or political operator, just a singer who wrote songs that annoyed Ryan.",
+  "diary.interpretationAtDiscovery": "It shows how far Ryan's power reaches against those who criticize him."
+ },
+ "diary-ryan-s-stableboy": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Culpepper holds that Cohen is not a musician but Ryan's stableboy. She says Ryan's corrupt policies make a mess and Cohen cleans it up with melodies instead of a shovel, but he can't get rid of the smell.",
+  "diary.contextNote": "Recorded by Culpepper, a rival and critic of Cohen.",
+  "diary.summary": "Culpepper holds that Cohen is not a musician but Ryan's stableboy. She says Ryan's corrupt policies make a mess and Cohen cleans it up with melodies instead of a shovel, but he can't get rid of the smell.",
+  "diary.interpretationAtDiscovery": "You see that Culpepper criticizes Ryan, which explains the tension with Cohen."
+ },
+ "diary-guns-blazing": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "McDonagh says people did not want to see the authorities closing shops and killing owners, not even Fontaine's. Fontaine decided to die fighting. McDonagh proposes finding Fontaine's will so that his assets go to whoever they were meant for, not into the pockets of those who killed him.",
+  "diary.contextNote": "Recorded by McDonagh after Fontaine's apparent death.",
+  "diary.summary": "McDonagh says people did not want to see the authorities closing shops and killing owners, not even Fontaine's. Fontaine decided to die fighting. McDonagh proposes finding Fontaine's will so that his assets go to whoever they were meant for, not into the pockets of those who killed him.",
+  "diary.interpretationAtDiscovery": "You see that there was opportunism among the victors in Fontaine's downfall.",
+  "hints.zone": "Fort Frolic — Robertson's Tobaccoria (south of Sir Prize)",
+  "hints.hint": "Past Sinclair Spirits, left before Eve's Garden, on a table near the entrance."
+ },
+ "diary-pregnancy": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Jasmine Jolene recalls that Tenenbaum promised her it would not be a real pregnancy, that they would only take out the egg. She needed the money, but fears Ryan will find out and get angry.",
+  "diary.contextNote": "Recorded by Jasmine, Ryan's lover, after selling her embryo.",
+  "diary.summary": "Jasmine Jolene recalls that Tenenbaum promised her it would not be a real pregnancy, that they would only take out the egg. She needed the money, but fears Ryan will find out and get angry.",
+  "diary.interpretationAtDiscovery": "You understand that Jasmine did something behind Ryan's back and fears the consequences."
+ },
+ "diary-it-s-all-grift": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "diary.contextNote": "Recorded by Rodriguez, a former admirer of Cohen, now disenchanted.",
+  "diary.summary": "Hector Rodriguez declares that art, music and poetry are a con. To him, Cohen has Ryan in his fist because he tells him what he wants to hear, as with Rise, Rapture, Rise. He leaves and dares Cohen to hold him back.",
+  "diary.interpretationAtDiscovery": "You see the disenchantment of Cohen's followers."
+ },
+ "diary-come-to-the-record-store": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Cobb, a former follower of Cohen, locked up in Fort Frolic.",
+  "diary.summary": "Silas Cobb mocks Cohen, who has locked them in. He used to admire him, but only because he paid his rent. He invites Cohen to come to the record store so he can show him what he thinks of his music.",
+  "diary.interpretationAtDiscovery": "It tells you that Cobb is in the record store and has turned against Cohen.",
+  "hints.exact": "Before we turn in the final portrait for Cohen’s masterpiece, make your way to the Southern Mall on the first floor of the Atrium. (If you turn in the picture, Cohen himself will arrive & might get aggro’d if we are running around doing errands & accidentally shoot him if we get ambushed along the way). You might have already collected this Audio Diary, but if not, it can be found right across from the Circus of Values."
+ },
+ "diary-the-wild-bunny": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Cohen, a piece of his that reflects his madness.",
+  "diary.summary": "Cohen recites or composes a desperate poem: he wants to take off his ears but can't, he jumps without leaving the ground and it is his curse. It repeats with growing despair.",
+  "diary.interpretationAtDiscovery": "It makes you feel Cohen's madness and obsession."
+ },
+ "diary-artist-s-feud": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Sullivan, head of security, marvels at how cold artists can be. Culpepper and Cohen are feuding and Cohen wants his security staff to take sides. He is called to Ryan's office to discuss it, and Sullivan calls them crazy.",
+  "diary.contextNote": "Recorded by Sullivan, head of security, about the conflict between Cohen and Culpepper.",
+  "diary.summary": "Sullivan, head of security, marvels at how cold artists can be. Culpepper and Cohen are feuding and Cohen wants his security staff to take sides. He is called to Ryan's office to discuss it, and Sullivan calls them crazy.",
+  "diary.interpretationAtDiscovery": "You understand that the artistic rivalry reached Ryan's security."
+ },
+ "diary-fancy-cigarettes": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Milonakis, an ordinary citizen of Fort Frolic.",
+  "diary.summary": "Albert Milonakis says a saleswoman offered him fancy Oxford Club cigarettes and he turned them down. He is a Nico Time smoker and will stay one, because they taste good and don't cost much, even if they are made of shells and fish roe.",
+  "diary.interpretationAtDiscovery": "It is a detail of daily life in Rapture."
+ },
+ "diary-requiem-for-andrew-ryan": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Recorded by Cohen, resentful of Ryan.",
+  "diary.summary": "Cohen says he could have triumphed on Broadway and in Hollywood, but followed Ryan to Rapture. When Ryan needed his brilliance, he lit him up, but now he rots waiting for an audience that doesn't come. He announces he is writing a requiem for Ryan.",
+  "diary.interpretationAtDiscovery": "It shows you Cohen as a bitter artist with ambiguous intentions towards Ryan."
+ },
+ "tonic-vending-expert-2": {
+  "method": "buy",
+  "hints.hint": "Gatherer's Garden from FF on (50) (Plasmid Pack; no # in the Steam guide)",
+  "hints.exact": "Gatherer's Garden from FF on (50) (Plasmid Pack; no # in the Steam guide)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "little-sister-hephaestus-1": {
+  "method": "Defeat the associated Big Daddy (Elite Bouncer) and rescue or harvest"
+ },
+ "little-sister-hephaestus-2": {
+  "method": "Defeat the associated Big Daddy (Elite Bouncer) and rescue or harvest"
+ },
+ "little-sister-hephaestus-3": {
+  "method": "Defeat the associated Big Daddy (Elite Bouncer) and rescue or harvest"
+ },
+ "newspaper-king-of-rapture-revealed-ryan-seizes-fontaine-empire": {
+  "method": "pick up",
+  "hints.exact": "Central control, right-hand room, on a bunk [the guide says \"Central control\"; unclear whether it is Hephaestus Core]",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "reel-reality-check": {
+  "method": "pick up (Golden Film Reel)",
+  "hints.hint": "EMP bomb crawlspace in the Workshops",
+  "hints.exact": "EMP bomb crawlspace in the Workshops"
+ },
+ "pttp-06-hephaestus": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.exact": "Hephaestus Core / Heat Loss Monitoring: facing the Gatherer's Garden, SW corner of the core (sources differ: fandom says \"Core\"; Steam says \"Heat Loss Monitoring\")",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "pttp-07-hephaestus": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.hint": "Kyburz's Office (code 0126), north end, facing the desk with the Great Chain Moves Slowly diary",
+  "hints.exact": "Kyburz's Office (code 0126), north end, facing the desk with the Great Chain Moves Slowly diary",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "tonic-frozen-field-2": {
+  "method": "find",
+  "hints.hint": "Desk in the side office of Ryan's Trophy Room (next to the A Man Or A Parasite diary); purchasable (50) from Olympus Heights on",
+  "hints.exact": "Desk in the side office of Ryan's Trophy Room (next to the A Man Or A Parasite diary); purchasable (50) from Olympus Heights on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-wrench-lurker-2": {
+  "method": "buy",
+  "hints.hint": "Hephaestus Gatherer's Garden (50)",
+  "hints.exact": "Hephaestus Gatherer's Garden (50)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-security-evasion-2": {
+  "method": "find",
+  "hints.hint": "Lower Heat Loss Monitoring, desk next to the Getting A Break diary; purchasable (50) from Olympus Heights on",
+  "hints.exact": "Lower Heat Loss Monitoring, desk next to the Getting A Break diary; purchasable (50) from Olympus Heights on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-bloodlust": {
+  "method": "craft (U-Invent)",
+  "hints.hint": "Workshops U-Invent (Glue x5, Enzyme Sample x4, Empty Hypo x3)",
+  "hints.exact": "Workshops U-Invent (Glue x5, Enzyme Sample x4, Empty Hypo x3)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-damage-research": {
+  "method": "find",
+  "hints.hint": "Lower Workshops (table; after crawling in the lower corridor next to the Assembling The Bomb diary); later purchasable (20) from Olympus Heights on",
+  "hints.exact": "Lower Workshops (table; after crawling in the lower corridor next to the Assembling The Bomb diary); later purchasable (20) from Olympus Heights on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-shorten-alarms-2": {
+  "method": "find",
+  "hints.hint": "Geothermal Control (on the way to the EMP bomb), 2nd door; purchasable (50) from Olympus Heights on",
+  "hints.exact": "Geothermal Control (on the way to the EMP bomb), 2nd door; purchasable (50) from Olympus Heights on",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-ryan-takes-f-futuristics": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "McDonagh says Ryan has nationalized Fontaine Futuristics and owns everything, saying it is for the good of the city and that he will break it up later. McDonagh has resigned from the Council and filed a protest, although he knows it is useless. He foresees war unless someone stops Ryan fast.",
+  "reveals.1.text": "Ryan breaks his own creed by seizing a private company.",
+  "diary.contextNote": "Recorded by McDonagh after Ryan's takeover of Fontaine Futuristics.",
+  "diary.summary": "McDonagh says Ryan has nationalized Fontaine Futuristics and owns everything, saying it is for the good of the city and that he will break it up later. McDonagh has resigned from the Council and filed a protest, although he knows it is useless. He foresees war unless someone stops Ryan fast.",
+  "diary.interpretationAtDiscovery": "You understand that Ryan took control of Fontaine's companies and that McDonagh is standing up to him."
+ },
+ "diary-scoping-the-gate": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Kyburz says he spent the afternoon trying to get as close as possible to Ryan's door without drawing attention. He finds it is exhaustively armored and there is no way into Rapture Central Control. All he got was the hostile stare of the splicers who serve Ryan, and he wryly acknowledges it as the prize for trying to outwit the best electrical engineer of his generation.",
+  "diary.contextNote": "Kyburz, a Hephaestus engineer, records his first failed attempt to reach Ryan, during the civil war.",
+  "diary.summary": "Kyburz says he spent the afternoon trying to get as close as possible to Ryan's door without drawing attention. He finds it is exhaustively armored and there is no way into Rapture Central Control. All he got was the hostile stare of the splicers who serve Ryan, and he wryly acknowledges it as the prize for trying to outwit the best electrical engineer of his generation.",
+  "diary.interpretationAtDiscovery": "The player understands that Ryan has barricaded himself behind a nearly inviolable door and that others already tried to reach him before the protagonist."
+ },
+ "diary-going-to-heat-loss": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Anya Andersdotter recounts that she spent three weeks seducing a man she despises to find out how to reach Ryan. The tip is to cause a sympathetic overload in Hephaestus Harmonic Core No. 3. She doesn't know what that means and jokes that she is a ladies' shoe designer, not an electrical engineer. She decides to go to Heat Loss Monitoring to pry it out of any mechanics still alive.",
+  "diary.contextNote": "Anya Andersdotter, who infiltrates Hephaestus to reach Ryan; the recording predates her capture.",
+  "diary.summary": "Anya Andersdotter recounts that she spent three weeks seducing a man she despises to find out how to reach Ryan. The tip is to cause a sympathetic overload in Hephaestus Harmonic Core No. 3. She doesn't know what that means and jokes that she is a ladies' shoe designer, not an electrical engineer. She decides to go to Heat Loss Monitoring to pry it out of any mechanics still alive.",
+  "diary.interpretationAtDiscovery": "The player sees that someone else tried the same path to Ryan and that it ended badly: the diary is on her corpse, hanged in the trophy room."
+ },
+ "diary-stopping-ryan": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "reveals.0.text": "Bill McDonagh admits he had never killed anyone, let alone a friend, but that things have come to this. He doesn't know whether killing Ryan will stop the war, but he is convinced it will not end while Ryan lives. He says he loves Ryan but loves Rapture more, so if he must sacrifice one to save the other, he will.",
+  "reveals.1.text": "Ryan breaks his own creed by seizing a private company.",
+  "diary.contextNote": "Bill McDonagh, formerly loyal to Ryan, records his decision to make an attempt on his life in the middle of the civil war.",
+  "diary.summary": "Bill McDonagh admits he had never killed anyone, let alone a friend, but that things have come to this. He doesn't know whether killing Ryan will stop the war, but he is convinced it will not end while Ryan lives. He says he loves Ryan but loves Rapture more, so if he must sacrifice one to save the other, he will.",
+  "diary.interpretationAtDiscovery": "The player sees that even people loyal to Ryan are willing to kill him, which shows how desperate the situation is."
+ },
+ "diary-a-man-or-a-parasite": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "diary.contextNote": "Andrew Ryan sets out his creed, probably as part of his speeches or private reflections; no date is given.",
+  "diary.summary": "Ryan poses an opposition between two types of person: the man builds, creates and invents, while the parasite claims his share, worries about what the neighbors think and warns against treading on God's domain. It is a statement of his philosophy as a rhetorical contrast, without a specific event.",
+  "diary.interpretationAtDiscovery": "The player catches Ryan's worldview and his contempt for those who live off others' effort."
+ },
+ "diary-fontaine-s-legacy": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Bill McDonagh remarks that Fontaine was barely affected by his supposed death, because on New Year's Eve his followers poured out of the poor neighborhoods and stormed the barricades. The dead rot in the streets and ordinary citizens line up to get plasmids to defend themselves against the mob.",
+  "reveals.1.text": "Bill McDonagh remarks that Fontaine was barely affected by his supposed death, because on New Year's Eve his followers poured out of the poor neighborhoods and stormed the barricades. The dead rot in the streets and ordinary citizens line up to get plasmids to defend themselves against the mob.",
+  "reveals.2.text": "Ryan breaks his own creed by seizing a private company.",
+  "diary.contextNote": "Bill McDonagh reflects on the consequences of New Year's Eve and the civil war.",
+  "diary.summary": "Bill McDonagh remarks that Fontaine was barely affected by his supposed death, because on New Year's Eve his followers poured out of the poor neighborhoods and stormed the barricades. The dead rot in the streets and ordinary citizens line up to get plasmids to defend themselves against the mob.",
+  "diary.interpretationAtDiscovery": "The player understands that Rapture sank into chaos through a social explosion and that plasmids became a means of survival."
+ },
+ "diary-running-short-on-r-34s": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Pablo Navarro complains that, without proper maintenance, the Big Daddies go through R-34 cables at an outrageous rate. With Atlas's men attacking nonstop and two mechanics dead that week, he demands cost control and says that if he wanted to deal with amateurs he would have stayed on dry land.",
+  "diary.contextNote": "Pablo Navarro, in charge of maintenance at Hephaestus, records a complaint during the civil war.",
+  "diary.summary": "Pablo Navarro complains that, without proper maintenance, the Big Daddies go through R-34 cables at an outrageous rate. With Atlas's men attacking nonstop and two mechanics dead that week, he demands cost control and says that if he wanted to deal with amateurs he would have stayed on dry land.",
+  "diary.interpretationAtDiscovery": "The player sees that the Big Daddies require maintenance and supplies, and that the war affects daily work.",
+  "hints.exact": "Now head down the stairs & take a left."
+ },
+ "diary-impossible-anywhere-else": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "reveals.0.text": "Ryan states that building a city at the bottom of the sea seems madness, but that there was no other place to be free of the Parasites. There he could raise an economy they would not try to control and a society they would not try to destroy. To him, the impossible was not building Rapture in the ocean but building it anywhere else.",
+  "diary.contextNote": "Andrew Ryan justifies the founding of Rapture; no specific date.",
+  "diary.summary": "Ryan states that building a city at the bottom of the sea seems madness, but that there was no other place to be free of the Parasites. There he could raise an economy they would not try to control and a society they would not try to destroy. To him, the impossible was not building Rapture in the ocean but building it anywhere else.",
+  "diary.interpretationAtDiscovery": "The player understands Rapture's founding ideal and Ryan's thinking, in contrast with the city's ruined state."
+ },
+ "diary-assassin": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Anya Andersdotter asks herself sarcastically whether she is an assassin. She believed in Rapture and in Ryan, but when hard times came Ryan stopped believing in the Great Chain and believed only in power. Her daughter, whom she considers lost, has ended up turned into one of those things, a Little Sister. She concludes there is only one way to know whether she is an assassin: try.",
+  "diary.contextNote": "Anya Andersdotter records her motive for making an attempt on Ryan, a decision born of the loss of her daughter.",
+  "diary.summary": "Anya Andersdotter asks herself sarcastically whether she is an assassin. She believed in Rapture and in Ryan, but when hard times came Ryan stopped believing in the Great Chain and believed only in power. Her daughter, whom she considers lost, has ended up turned into one of those things, a Little Sister. She concludes there is only one way to know whether she is an assassin: try.",
+  "diary.interpretationAtDiscovery": "The player discovers the human cost of the Little Sisters from a mother's point of view and why she wanted to kill Ryan."
+ },
+ "diary-kyburz-door-code": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Pablo Navarro, a Hephaestus employee, records how he steals small sums from Kyburz.",
+  "diary.summary": "Pablo Navarro says he got Kyburz drunk and Kyburz revealed that his office code corresponds to the date of Australia Day. Since then, every week he steals a couple of dollars from the cash box without the Australian noticing, and hints that one day he might be more ambitious. The diary thus reveals the office code.",
+  "diary.interpretationAtDiscovery": "The player gets a practical clue for entering Kyburz's office and sees everyday pettiness in Rapture."
+ },
+ "diary-getting-a-break": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Pablo Navarro talks about an earlier visit from Anya Andersdotter.",
+  "diary.summary": "Pablo Navarro remembers a striking woman who came into his shop asking about magnetic locks and who, though guarded, was into something shady. He played dumb but she noticed. After showing her his facilities, he sent her to Kyburz's workshop, and concludes that the Great Chain still gives you a break now and then.",
+  "diary.interpretationAtDiscovery": "The player connects that a woman was looking for magnetic locks and was referred to Kyburz, foreshadowing the plan against Ryan's door."
+ },
+ "diary-genetic-arms-race": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "reveals.0.text": "Bill McDonagh says he begged Ryan to hand Fontaine Futuristics to Atlas's men as a peace offering, but Ryan did not listen. Instead he keeps boosting his own people with more, stronger plasmids. Rapture's arms race is not about weapons but about who becomes less man and more monster.",
+  "reveals.1.text": "Ryan breaks his own creed by seizing a private company.",
+  "diary.contextNote": "Bill McDonagh, in the middle of the civil war, criticizes Ryan's reaction.",
+  "diary.summary": "Bill McDonagh says he begged Ryan to hand Fontaine Futuristics to Atlas's men as a peace offering, but Ryan did not listen. Instead he keeps boosting his own people with more, stronger plasmids. Rapture's arms race is not about weapons but about who becomes less man and more monster.",
+  "diary.interpretationAtDiscovery": "The player understands that the war pushes both sides to deform themselves with plasmids, which explains the splicers."
+ },
+ "diary-device-almost-finished": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Kyburz records the tension just before completing his bomb.",
+  "diary.summary": "Kyburz hears that Ryan's splicers are taking away a young woman he believes to be Ryan's spy, though he has doubts. If he is wrong, an innocent will end up in Ryan's trophy gallery; if he is right, it would be the right thing. He concludes that the device is almost finished and that he can't go soft now.",
+  "diary.interpretationAtDiscovery": "The player sees the moral cost of the plan: suspicion, betrayal and innocent victims on the way to Ryan."
+ },
+ "diary-market-maintenance-code": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "diary.contextNote": "Pablo Navarro, a mechanic, notes a routine repair.",
+  "diary.summary": "Pablo Navarro explains that he located a blockage in the pipes and traced the problem to the Farmer's Market, at the other end of Rapture. He fixed it, changed gaskets and notes the access code in case maintenance is needed again.",
+  "diary.interpretationAtDiscovery": "The player gets a useful access code and a detail of how the city is maintained."
+ },
+ "diary-the-dream": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "diary.contextNote": "Kyburz records a hunch that came to him in a dream for his plan against Ryan.",
+  "diary.summary": "Kyburz tells of a strange dream in which a fruit tree spun like a top and poured juice down Ryan's throat until he drowned. Looking closer, the tree was the control core that feeds the magnetic locks on Ryan's door. The power comes from the volcanic vents and cannot be cut, but perhaps Ryan could be drowned with it.",
+  "diary.interpretationAtDiscovery": "The player gets the clue that the Hephaestus core is the key to opening Ryan's door."
+ },
+ "diary-assembling-the-bomb": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Kyburz records the progress of his electromagnetic pulse bomb.",
+  "diary.summary": "Kyburz details the bomb he is preparing: the casing is ready and he has a charge of nitroglycerin in his office as a catalyst. He still needs four R-34 cable terminals and half a can of ionic gel. The aim is to force the core into compensation mode and trip the breaker on Ryan's door; he admits it either works or might blow up half of Rapture.",
+  "diary.interpretationAtDiscovery": "The player understands which ingredients are needed for the device and that Kyburz wanted to open Ryan's door."
+ },
+ "diary-great-chain-moves-slowly": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Ryan admits there is blood in the streets and that some have destroyed themselves with reckless splicing, but he refuses to lay down laws. He holds that the Great Chain moves slowly but wisely, and that impatience invites the parasite of big government, which then never stops feeding on the body of the city.",
+  "diary.contextNote": "Andrew Ryan defends his policy of non-intervention while Rapture deteriorates.",
+  "diary.summary": "Ryan admits there is blood in the streets and that some have destroyed themselves with reckless splicing, but he refuses to lay down laws. He holds that the Great Chain moves slowly but wisely, and that impatience invites the parasite of big government, which then never stops feeding on the body of the city.",
+  "diary.interpretationAtDiscovery": "The player sees that Ryan would rather watch his city fall than intervene, true to his ideology."
+ },
+ "reel-a-world-of-themes": {
+  "method": "pick up (Golden Film Reel)",
+  "hints.zone": "Rapture Central Control",
+  "hints.hint": "Ryan's desk in his office",
+  "hints.exact": "Ryan's desk in his office"
+ },
+ "diary-the-vita-chamber": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Rapture Central Control — Control room",
+  "missableNote": "permanent (level with no return)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Yi Suchong notes the first phase of the Vita-Chamber tests.",
+  "diary.summary": "Suchong reports on the initial deployment of the Vita-Chamber for Ryan Industries. He says Sinclair and Alexander tried to explain the science to him, talking of reconstruction through plasmids and quantum entanglement, but that he doesn't believe them. He notes that Ryan only allows it to be tuned to his own genetic frequency during testing.",
+  "diary.interpretationAtDiscovery": "The player learns that the resurrection chambers are a Ryan Industries technology designed for his own DNA."
+ },
+ "diary-mind-control-test": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Rapture Central Control — Control room (after crawlspace) on the table.",
+  "missableNote": "permanent (level with no return)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Suchong asks a child to break his puppy's neck, at first without success. When he adds the phrase 'Would you kindly', the child obeys despite his own pleas. Suchong simply congratulates him. It is a test of mind control by suggestion.",
+  "diary.contextNote": "Yi Suchong records a mind control test with a child.",
+  "diary.summary": "Suchong asks a child to break his puppy's neck, at first without success. When he adds the phrase 'Would you kindly', the child obeys despite his own pleas. Suchong simply congratulates him. It is a test of mind control by suggestion.",
+  "diary.interpretationAtDiscovery": "The player is struck by the cruelty of the experiment and by the phrase used, without yet understanding its reach."
+ },
+ "diary-baby-status": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Rapture Central Control — Control room (after crawlspace) on the table.",
+  "missableNote": "permanent (level with no return)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Suchong reports an advanced phase of a project for Fontaine Futuristics. The baby is one year old, weighs 58 pounds and has the musculature of a 19-year-old. He calls the results disappointing, though within expectations.",
+  "diary.contextNote": "Yi Suchong notes the progress of project Jack, commissioned by Fontaine Futuristics.",
+  "diary.summary": "Suchong reports an advanced phase of a project for Fontaine Futuristics. The baby is one year old, weighs 58 pounds and has the musculature of a 19-year-old. He calls the results disappointing, though within expectations.",
+  "diary.interpretationAtDiscovery": "The player sees a child subjected to an accelerated growth experiment, without yet knowing who he is."
+ },
+ "little-sister-olympus-heights-1": {
+  "method": "Defeat the associated Big Daddy (Elite Rosie) and rescue or harvest",
+  "hints.exact": "Tenenbaum's safehouse: 19 LS already saved (not interactable)"
+ },
+ "little-sister-olympus-heights-2": {
+  "method": "Defeat the associated Big Daddy (Elite Rosie) and rescue or harvest",
+  "hints.exact": "Tenenbaum's safehouse: 19 LS already saved (not interactable)"
+ },
+ "journal-clive-beauchamp": {
+  "method": "pick up",
+  "hints.exact": "Mercury Suites, 2nd floor, East apartment, TV room table",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "pttp-08-olympus-heights": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.exact": "Mercury Suites lobby: central pillar opposite the elevator doors, under a security camera",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "pttp-09-olympus-heights": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.hint": "Sander Cohen's secret apartment (Mercury Suites)",
+  "hints.exact": "Sander Cohen's secret apartment (Mercury Suites): only if Cohen is still alive (conditional); on the left after going up the stairs",
+  "missableNote": "yes: requires leaving Cohen alive in Fort Frolic"
+ },
+ "tonic-armored-shell-2": {
+  "method": "Little Sister gift (5th gift, 15th LS rescued)",
+  "hints.hint": "Tenenbaum's gift at the Gatherer's Garden",
+  "hints.exact": "Tenenbaum's gift at the Gatherer's Garden",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-speedy-hacker-2": {
+  "method": "buy",
+  "hints.hint": "Gatherer's Garden from Olympus Heights on (50)",
+  "hints.exact": "Gatherer's Garden from Olympus Heights on (50)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-clever-inventor": {
+  "method": "find",
+  "hints.hint": "Suchong's apartment (flooded area) next to the Mind Control Antidote diary; purchasable (50) in PP",
+  "hints.exact": "Suchong's apartment (flooded area) next to the Mind Control Antidote diary; purchasable (50) in PP",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-electric-flesh-2": {
+  "method": "find",
+  "hints.hint": "Mercury Suites, Fontaine's apartment (same room as Lot 192); purchasable (60) in Point Prometheus",
+  "hints.exact": "Mercury Suites, Fontaine's apartment (same room as Lot 192); purchasable (60) in Point Prometheus",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-mozart-of-genetics": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "The author describes a very odd young woman Fontaine has discovered: she speaks little, has a strong accent and looks unkempt. Even so, he acknowledges that Tenenbaum is a diamond in the rough: with no training or experience, in front of a genetic sequence she is like Mozart at the harpsichord.",
+  "diary.contextNote": "An author recording his impression of Tenenbaum; signed Suchong.",
+  "diary.summary": "The author describes a very odd young woman Fontaine has discovered: she speaks little, has a strong accent and looks unkempt. Even so, he acknowledges that Tenenbaum is a diamond in the rough: with no training or experience, in front of a genetic sequence she is like Mozart at the harpsichord.",
+  "diary.interpretationAtDiscovery": "The player learns of Tenenbaum's talent and Fontaine's role as a recruiter."
+ },
+ "diary-fontaine-s-human-jukebox": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "The author, a scientist, reflects that decades of traditional conditioning were useless until ADAM arrived, with which a child becomes controllable. Fontaine gives Suchong a story he wants implanted in the child's mind, so that the child becomes a 'record player' that plays whatever Fontaine wants.",
+  "diary.contextNote": "Yi Suchong, working for Fontaine on Jack's programming.",
+  "diary.summary": "The author, a scientist, reflects that decades of traditional conditioning were useless until ADAM arrived, with which a child becomes controllable. Fontaine gives Suchong a story he wants implanted in the child's mind, so that the child becomes a 'record player' that plays whatever Fontaine wants.",
+  "diary.interpretationAtDiscovery": "The player understands that a child's mind is being manipulated with ADAM to implant memories."
+ },
+ "diary-mind-control-antidote": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Yi Suchong notes Fontaine's secret request.",
+  "diary.summary": "The author describes Fontaine as a kind of ghost who uses his own myth as power, although deep down he is a con man. He fears ending up on the losing side of the con, so he commissioned Lot 192, an antidote to the mind control plasmid. He told Suchong not to tell even Tenenbaum, and Suchong obeys.",
+  "diary.interpretationAtDiscovery": "The player sees that Fontaine distrusts his own control and is protecting himself."
+ },
+ "diary-artist-woman": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Sullivan, after finishing off Culpepper, says he left her in the bathtub and saw a half-knitted blanket, black and red. He took it for someone to finish, because it didn't seem right to leave it alone.",
+  "diary.contextNote": "Sullivan, Ryan's head of security, records the death of Anna Culpepper.",
+  "diary.summary": "Sullivan, after finishing off Culpepper, says he left her in the bathtub and saw a half-knitted blanket, black and red. He took it for someone to finish, because it didn't seem right to leave it alone.",
+  "diary.interpretationAtDiscovery": "The player sees how coldly Ryan eliminates his critics and Sullivan's strangely human gesture."
+ },
+ "diary-fontaine-s-breakup": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "An anonymous paparazzo, spying on Fontaine; no specific date.",
+  "diary.summary": "A paparazzo remarks that the relationship between Fontaine and Tenenbaum has broken up. He doesn't understand why Fontaine wasted time on that odd German woman when he could have had anyone he wanted. Fontaine changed the door code, perhaps to keep her from coming back.",
+  "diary.interpretationAtDiscovery": "The player sees that Fontaine and Tenenbaum had a relationship and split up, and gets a code."
+ },
+ "diary-sad-saps": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "diary.contextNote": "Frank Fontaine reflects on how he uses his charity work as a recruiting ground.",
+  "diary.summary": "Fontaine mocks the newcomers who think they will be tycoons and forget that someone has to scrub the toilets. He gives them a bed and soup and they hand him their lives. He wonders who needs an army when he has Fontaine's Home for the Poor.",
+  "diary.interpretationAtDiscovery": "The player sees that Fontaine's charity is really a way of recruiting people."
+ },
+ "tonic-machine-buster-2": {
+  "method": "buy",
+  "hints.hint": "Olympus Heights Gatherer's Garden (50) (Plasmid Pack; no # in the Steam guide)",
+  "hints.exact": "Olympus Heights Gatherer's Garden (50) (Plasmid Pack; no # in the Steam guide)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "little-sister-apollo-square-1": {
+  "method": "Defeat the associated Big Daddy (Elite Rosie) and rescue or harvest",
+  "hints.zone": "Apollo Square"
+ },
+ "little-sister-apollo-square-2": {
+  "method": "Defeat the associated Big Daddy (Elite Rosie) and rescue or harvest",
+  "hints.zone": "Apollo Square"
+ },
+ "newspaper-atlas-raids-again": {
+  "method": "pick up",
+  "hints.exact": "Artemis Suites, 3rd floor, counter in a dark room",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "reel-rapture-denizens": {
+  "method": "pick up (Golden Film Reel)",
+  "hints.zone": "Apollo Square",
+  "hints.hint": "Sofa at the bathysphere station",
+  "hints.exact": "Sofa at the bathysphere station"
+ },
+ "pttp-10-apollo-square": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.zone": "Apollo Square",
+  "hints.hint": "Hestia Chambers 4th floor (Atlas HQ)",
+  "hints.exact": "Hestia Chambers 4th floor (Atlas HQ): go down the stairs under the camera; on the right",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "tonic-medical-expert-3": {
+  "method": "find",
+  "hints.zone": "Apollo Square",
+  "hints.hint": "Dr. Suchong's Free Clinic (Artemis Suites), on the floor next to the central toilet; purchasable (60) in PP",
+  "hints.exact": "Dr. Suchong's Free Clinic (Artemis Suites), on the floor next to the central toilet; purchasable (60) in PP",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-focused-hacker-2": {
+  "method": "find",
+  "hints.zone": "Apollo Square",
+  "hints.hint": "Hestia Chambers, 4th floor (Atlas HQ), next to the safe and the The Longest Con diary; purchasable (50) in PP",
+  "hints.exact": "Hestia Chambers, 4th floor (Atlas HQ), next to the safe and the The Longest Con diary; purchasable (50) in PP",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-prolific-inventor": {
+  "method": "Little Sister gift (6th gift, 18th LS)",
+  "hints.zone": "Apollo Square",
+  "hints.hint": "Tenenbaum's gift",
+  "hints.exact": "Tenenbaum's gift",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-what-s-happening-here": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Apollo Square — Apollo Square",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Diane McClintock arrives furious at Apollo Square, but finds armed men everywhere. She sees a woman try to escape over the fence and one of Ryan's guards set her on fire with a gesture. She doesn't understand what is going on there.",
+  "reveals.1.text": "Diane McClintock arrives furious at Apollo Square, but finds armed men everywhere. She sees a woman try to escape over the fence and one of Ryan's guards set her on fire with a gesture. She doesn't understand what is going on there.",
+  "diary.contextNote": "Diane McClintock, newly arrived in Apollo Square.",
+  "diary.summary": "Diane McClintock arrives furious at Apollo Square, but finds armed men everywhere. She sees a woman try to escape over the fence and one of Ryan's guards set her on fire with a gesture. She doesn't understand what is going on there.",
+  "diary.interpretationAtDiscovery": "The player sees Ryan's repression through the eyes of a newcomer discovering the reality."
+ },
+ "diary-atlas-lives": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Apollo Square — Apollo Square",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "reveals.0.text": "Diane bribed a guard to get into Apollo Square. She describes a terrible place: a dead woman in the street whom people ignore, and 'Atlas lives' graffiti everywhere. She doesn't know what it means, but senses it is important to these people.",
+  "reveals.1.text": "Diane bribed a guard to get into Apollo Square. She describes a terrible place: a dead woman in the street whom people ignore, and 'Atlas lives' graffiti everywhere. She doesn't know what it means, but senses it is important to these people.",
+  "diary.contextNote": "Diane McClintock, during her visit to Apollo Square.",
+  "diary.summary": "Diane bribed a guard to get into Apollo Square. She describes a terrible place: a dead woman in the street whom people ignore, and 'Atlas lives' graffiti everywhere. She doesn't know what it means, but senses it is important to these people.",
+  "diary.interpretationAtDiscovery": "The player learns of Atlas's symbolic importance among the poor before fully understanding it."
+ },
+ "diary-protection-bond": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Apollo Square — Artemis Second Floor",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Suchong, frustrated, tries without success to get the Big Daddies to imprint on the Little Sisters. A girl calls to him and he pushes her away roughly and hits her. A Big Daddy roars, Suchong screams and the recording ends with the sound of a drill.",
+  "reveals.1.text": "Suchong, frustrated, tries without success to get the Big Daddies to imprint on the Little Sisters. A girl calls to him and he pushes her away roughly and hits her. A Big Daddy roars, Suchong screams and the recording ends with the sound of a drill.",
+  "diary.contextNote": "Yi Suchong records his failure with the protection bond; he dies afterwards.",
+  "diary.summary": "Suchong, frustrated, tries without success to get the Big Daddies to imprint on the Little Sisters. A girl calls to him and he pushes her away roughly and hits her. A Big Daddy roars, Suchong screams and the recording ends with the sound of a drill.",
+  "diary.interpretationAtDiscovery": "The player witnesses the moment a Big Daddy kills the scientist and understands the bond with the girls."
+ },
+ "diary-meeting-atlas": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Apollo Square — Hestia Chambers First Floor",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Diane says the people of Apollo Square trust her, although she is Ryan's mistress, and that she was taken to Atlas. She asked him whether he was going to lead an uprising and he answered that he is no liberator, that liberators don't exist and people will free themselves. She adds that she believed Ryan was a great man and that she was a fool.",
+  "reveals.1.text": "Diane says the people of Apollo Square trust her, although she is Ryan's mistress, and that she was taken to Atlas. She asked him whether he was going to lead an uprising and he answered that he is no liberator, that liberators don't exist and people will free themselves. She adds that she believed Ryan was a great man and that she was a fool.",
+  "diary.contextNote": "Diane McClintock, after joining Atlas's circle.",
+  "diary.summary": "Diane says the people of Apollo Square trust her, although she is Ryan's mistress, and that she was taken to Atlas. She asked him whether he was going to lead an uprising and he answered that he is no liberator, that liberators don't exist and people will free themselves. She adds that she believed Ryan was a great man and that she was a fool.",
+  "diary.interpretationAtDiscovery": "The player sees Atlas from his public, noble face, and Diane disenchanted with Ryan.",
+  "hints.exact": "Before following the Quest Marker down the elevator, follow the street to Fontaine’s Home for the Poor instead. Upon entering, turn right to see a scrap metal shack with a corpse & steamer trunk inside. The Audio Diary can be found inside the trunk."
+ },
+ "diary-the-longest-con": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Apollo Square — Hestia Chambers Fourth Floor",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Fontaine says Atlas is the longest con: Ryan wanted Fontaine dead and he granted him that, and as Atlas he got a new face and a fresh start. Just as he is about to say that he will now take Rapture, Diane's voice appears recording her diary and he is startled, switches to Atlas's tone and shuts it off.",
+  "reveals.1.text": "Fontaine says Atlas is the longest con: Ryan wanted Fontaine dead and he granted him that, and as Atlas he got a new face and a fresh start. Just as he is about to say that he will now take Rapture, Diane's voice appears recording her diary and he is startled, switches to Atlas's tone and shuts it off.",
+  "diary.contextNote": "Frank Fontaine, caught by Diane while he was recording.",
+  "diary.summary": "Fontaine says Atlas is the longest con: Ryan wanted Fontaine dead and he granted him that, and as Atlas he got a new face and a fresh start. Just as he is about to say that he will now take Rapture, Diane's voice appears recording her diary and he is startled, switches to Atlas's tone and shuts it off.",
+  "diary.interpretationAtDiscovery": "The player has the clue to Atlas's double identity, which is about to be reinterpreted."
+ },
+ "diary-today-s-raid": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "hints.zone": "Apollo Square — Hestia Chambers Fourth Floor",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Diane recounts a raid outside the perimeter in which they got ammunition, grenades, a shotgun and ADAM, but lost three comrades. They killed a Big Daddy, and what they did to the girl to get ADAM was terrible, although she justifies it by saying Ryan started it. She can't wait to tell Atlas.",
+  "reveals.1.text": "Diane recounts a raid outside the perimeter in which they got ammunition, grenades, a shotgun and ADAM, but lost three comrades. They killed a Big Daddy, and what they did to the girl to get ADAM was terrible, although she justifies it by saying Ryan started it. She can't wait to tell Atlas.",
+  "diary.contextNote": "Diane McClintock, part of Atlas's resistance.",
+  "diary.summary": "Diane recounts a raid outside the perimeter in which they got ammunition, grenades, a shotgun and ADAM, but lost three comrades. They killed a Big Daddy, and what they did to the girl to get ADAM was terrible, although she justifies it by saying Ryan started it. She can't wait to tell Atlas.",
+  "diary.interpretationAtDiscovery": "The player sees that Atlas's followers also commit cruel acts and that Diane is convinced of their cause."
+ },
+ "little-sister-point-prometheus-1": {
+  "method": "Defeat the associated Big Daddy (Elite Rosie) and rescue or harvest"
+ },
+ "little-sister-point-prometheus-2": {
+  "method": "Defeat the associated Big Daddy (Elite Rosie) and rescue or harvest"
+ },
+ "little-sister-point-prometheus-3": {
+  "method": "Defeat the associated Big Daddy (Elite Rosie) and rescue or harvest"
+ },
+ "journal-babcock-twins": {
+  "method": "pick up",
+  "hints.exact": "Little Wonders, autopsy room, waste storage at the back on the left [matched by list order]",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "newspaper-disappearances-in-rapture": {
+  "method": "pick up",
+  "hints.exact": "Suit Assembly, upper floor, desks overlooking the Failsafe Armored Escorts channel [matched by list order]",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "reel-questions-of-morality": {
+  "method": "pick up (Golden Film Reel)",
+  "hints.hint": "Bed in a Little Sisters room at Little Wonders",
+  "hints.exact": "Bed in a Little Sisters room at Little Wonders"
+ },
+ "pttp-11-point-prometheus": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.exact": "Atrium / Main Hall: next to the Big Daddy (Rosie) corpse on the south side",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "pttp-12-point-prometheus": {
+  "method": "use the machine (1 use, 1 upgrade of your choice)",
+  "hints.exact": "Optimized Eugenics > Eugenic Analysis: back wall, next to the Gene Bank",
+  "missableNote": "no (1 use per machine; you can come back if you didn't use it)"
+ },
+ "tonic-safecracker-2": {
+  "method": "find",
+  "hints.hint": "Little Wonders Educational Facility, Autopsy Room (desk next to a pheromone vial)",
+  "hints.exact": "Little Wonders Educational Facility, Autopsy Room (desk next to a pheromone vial)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-damage-research-2": {
+  "method": "find",
+  "hints.hint": "Mendel Family Library, near the Big Daddy boots (behind the RPG Turret)",
+  "hints.exact": "Mendel Family Library, near the Big Daddy boots (behind the RPG Turret)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-alarm-expert-2": {
+  "method": "find",
+  "hints.hint": "Optimized Eugenics > Live Subject Testing, on a filing cabinet near the Voicebox Modification Machine",
+  "hints.exact": "Optimized Eugenics > Live Subject Testing, on a filing cabinet near the Voicebox Modification Machine",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-hacker-s-delight-3": {
+  "method": "find",
+  "hints.hint": "Failsafe Armored Escorts > Candidate Induction, back table next to Rosie helmets",
+  "hints.exact": "Failsafe Armored Escorts > Candidate Induction, back table next to Rosie helmets",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "tonic-human-inferno-2": {
+  "method": "buy",
+  "hints.hint": "Point Prometheus Gatherer's Garden (50) (Plasmid Pack)",
+  "hints.exact": "Point Prometheus Gatherer's Garden (50) (Plasmid Pack)",
+  "note": "Spanish name unverified: the original is shown."
+ },
+ "diary-why-just-girls": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Tenenbaum wonders why the recipients of the ADAM slugs must be girls, and can't find the reason. Fontaine jokes about saving a bathroom at the orphanage. She is amazed at how ADAM regenerates their bodies, making them nearly invulnerable, and regrets that it can't be done with an adult, since there would be a market for an immortal man.",
+  "diary.contextNote": "Brigid Tenenbaum, ADAM scientist.",
+  "diary.summary": "Tenenbaum wonders why the recipients of the ADAM slugs must be girls, and can't find the reason. Fontaine jokes about saving a bathroom at the orphanage. She is amazed at how ADAM regenerates their bodies, making them nearly invulnerable, and regrets that it can't be done with an adult, since there would be a market for an immortal man.",
+  "diary.interpretationAtDiscovery": "The player learns how Little Sisters are produced and how coldly science treats them."
+ },
+ "diary-changing-employers": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom); matched by title/order [ES title without a 2nd source]",
+  "reveals.0.text": "Suchong, on learning that Fontaine is dead, thinks it is good for him. He will play hard to get a little so that Ryan seeks him out, since Tenenbaum and Fontaine are gone and he is the only one who knows everything about the Little Sisters.",
+  "reveals.1.text": "Suchong, on learning that Fontaine is dead, thinks it is good for him. He will play hard to get a little so that Ryan seeks him out, since Tenenbaum and Fontaine are gone and he is the only one who knows everything about the Little Sisters.",
+  "diary.contextNote": "Yi Suchong, after Fontaine's fall; he now works for Ryan.",
+  "diary.summary": "Suchong, on learning that Fontaine is dead, thinks it is good for him. He will play hard to get a little so that Ryan seeks him out, since Tenenbaum and Fontaine are gone and he is the only one who knows everything about the Little Sisters.",
+  "diary.interpretationAtDiscovery": "The player sees Suchong as an opportunist who changes bosses without scruples."
+ },
+ "diary-extra-munitions": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Ryan sent extra ammunition, which suggests he suspects trouble. The author stored it near the protector laboratories and set the code. He doesn't think he will need it, because when the Big Daddy is ready nobody will stand up to it.",
+  "diary.contextNote": "Yi Suchong, during the development of the Big Daddies.",
+  "diary.summary": "Ryan sent extra ammunition, which suggests he suspects trouble. The author stored it near the protector laboratories and set the code. He doesn't think he will need it, because when the Big Daddy is ready nobody will stand up to it.",
+  "diary.interpretationAtDiscovery": "The player gets a code and sees Suchong's confidence in the Big Daddies."
+ },
+ "diary-marketing-gold": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Ryan admits that Fontaine had vision for the plasmid business, but did not understand sales: he hid the girls. He has seen the preliminary design of the new Gatherer's Gardens, where they will be in plain view, and believes that presented like that the Little Sisters will be marketing gold.",
+  "reveals.1.text": "Ryan admits that Fontaine had vision for the plasmid business, but did not understand sales: he hid the girls. He has seen the preliminary design of the new Gatherer's Gardens, where they will be in plain view, and believes that presented like that the Little Sisters will be marketing gold.",
+  "diary.contextNote": "Andrew Ryan, after taking control of Fontaine's businesses.",
+  "diary.summary": "Ryan admits that Fontaine had vision for the plasmid business, but did not understand sales: he hid the girls. He has seen the preliminary design of the new Gatherer's Gardens, where they will be in plain view, and believes that presented like that the Little Sisters will be marketing gold.",
+  "diary.interpretationAtDiscovery": "The player sees Ryan's commercial cynicism in exploiting the girls."
+ },
+ "diary-missing-boots": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "The author complains that the Big Daddy boots were supposed to be sent to the laboratory and were sent to the library. He asks what kind of idiots Ryan hires and says this didn't happen with Fontaine.",
+  "diary.contextNote": "Yi Suchong, complaining about a misdirected shipment.",
+  "diary.summary": "The author complains that the Big Daddy boots were supposed to be sent to the laboratory and were sent to the library. He asks what kind of idiots Ryan hires and says this didn't happen with Fontaine.",
+  "diary.interpretationAtDiscovery": "The player sees the logistical problems of Big Daddy production and the rivalry between Ryan and Fontaine.",
+  "hints.exact": "Now head to Failsafe Armored Escorts & enter from the right doorway. Your first room to your right will be Candidate Conversion. In the back of the room you will find the Audio Diary on a desk near a safe, it is Story Related. (Even though we already found the Boots earlier…)."
+ },
+ "diary-cheap-son-of-a-bitch": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Suchong states that Fontaine was frightening but Ryan is a cheapskate. A protector suit cannot be reused: a man's skin and organs are grafted to the suit, and otherwise it doesn't work. Ryan says Big Daddies are too expensive and Suchong despises him for it.",
+  "diary.contextNote": "Yi Suchong, complaining about Ryan over the cost.",
+  "diary.summary": "Suchong states that Fontaine was frightening but Ryan is a cheapskate. A protector suit cannot be reused: a man's skin and organs are grafted to the suit, and otherwise it doesn't work. Ryan says Big Daddies are too expensive and Suchong despises him for it.",
+  "diary.interpretationAtDiscovery": "The player understands that each Big Daddy involves a transformed man and his suit."
+ },
+ "diary-protector-smell": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Suchong says the Big Daddies smell very bad. It could be fixed, but the Little Sisters seem to like the smell. Now recruits must be found, since becoming a Big Daddy is irreversible. Ryan tells him there will be no problem and Suchong calls him a good man.",
+  "diary.contextNote": "Yi Suchong, during the development of the Big Daddies.",
+  "diary.summary": "Suchong says the Big Daddies smell very bad. It could be fixed, but the Little Sisters seem to like the smell. Now recruits must be found, since becoming a Big Daddy is irreversible. Ryan tells him there will be no problem and Suchong calls him a good man.",
+  "diary.interpretationAtDiscovery": "The player deduces that volunteers are needed and that each Big Daddy is a transformed man."
+ },
+ "diary-mistakes": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Ryan wonders whether he may have made mistakes, but states that whoever builds cities cannot be guided by doubt. He acknowledges that Rapture is crumbling and wonders whether he is so convinced that he no longer sees the truth. He knows Atlas wants to destroy him, and concludes that to question is to surrender, so he will not question.",
+  "diary.contextNote": "Andrew Ryan, during the collapse of Rapture.",
+  "diary.summary": "Ryan wonders whether he may have made mistakes, but states that whoever builds cities cannot be guided by doubt. He acknowledges that Rapture is crumbling and wonders whether he is so convinced that he no longer sees the truth. He knows Atlas wants to destroy him, and concludes that to question is to surrender, so he will not question.",
+  "diary.interpretationAtDiscovery": "The player sees a Ryan trapped between doubt and his pride."
+ },
+ "diary-protecting-little-ones": {
+  "method": "pick up (loot from object/corpse/shelf)",
+  "missableNote": "no (level can be revisited)",
+  "note": "1 source (es.bioshock.fandom)",
+  "reveals.0.text": "Suchong recalls the war in his city, where he survived thanks to opium. He says Rapture's war is also terrible, but not for him: everyone fears and needs ADAM, more than the Little Sisters can produce. He knows how to recycle ADAM from corpses, but he can't send the girls out alone, so he must think of a solution.",
+  "reveals.1.text": "Suchong recalls the war in his city, where he survived thanks to opium. He says Rapture's war is also terrible, but not for him: everyone fears and needs ADAM, more than the Little Sisters can produce. He knows how to recycle ADAM from corpses, but he can't send the girls out alone, so he must think of a solution.",
+  "reveals.2.text": "Suchong recalls the war in his city, where he survived thanks to opium. He says Rapture's war is also terrible, but not for him: everyone fears and needs ADAM, more than the Little Sisters can produce. He knows how to recycle ADAM from corpses, but he can't send the girls out alone, so he must think of a solution.",
+  "diary.contextNote": "Yi Suchong, during the civil war, posing the problem that will lead to the Big Daddies.",
+  "diary.summary": "Suchong recalls the war in his city, where he survived thanks to opium. He says Rapture's war is also terrible, but not for him: everyone fears and needs ADAM, more than the Little Sisters can produce. He knows how to recycle ADAM from corpses, but he can't send the girls out alone, so he must think of a solution.",
+  "diary.interpretationAtDiscovery": "The player understands why the Big Daddies exist: to protect the gathering girls."
+ },
+ "journal-wilma-garcia": {
+  "method": "pick up",
+  "hints.exact": "Lobby, in the hand of the Big Daddy crushed by the whale skeleton (you see it fall and you reach it after some harvests)",
+  "missableNote": "no (recoverable), except levels with no return",
+  "note": "Location–title pairing from a single source."
+ },
+ "reel-excelsior": {
+  "method": "pick up (Golden Film Reel)",
+  "hints.hint": "Next to the U-Invent machine at the Special Exhibit Entry",
+  "hints.exact": "Next to the U-Invent machine at the Special Exhibit Entry"
+ }
+}

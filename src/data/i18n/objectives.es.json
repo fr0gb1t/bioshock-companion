@@ -1,0 +1,141 @@
+{
+ "obj-P01-welcome-3": {
+  "title": "Obtener ElectroRayo en el Jardín de las Recolectoras.",
+  "detail": "Obtener ElectroRayo en el Jardín de las Recolectoras."
+ },
+ "obj-P01-welcome-5": {
+  "title": "Tras el cierre de la reja, salir por la ruta alternativa y la puerta de bóveda hacia Pabellón médico.",
+  "detail": "Tras el cierre de la reja, salir por la ruta alternativa y la puerta de bóveda hacia Pabellón médico."
+ },
+ "milestone-P01-welcome": {
+  "title": "Completar: Bienvenido a Rapture",
+  "detail": "Marca esto al terminar esta fase del juego (Bienvenido a Rapture)."
+ },
+ "obj-P02-medical-3": {
+  "title": "Usar ¡Incineración! para derretir el hielo.",
+  "detail": "Usar ¡Incineración! para derretir el hielo."
+ },
+ "milestone-P02-medical": {
+  "title": "Completar: Pabellón médico",
+  "detail": "Marca esto al terminar esta fase del juego (Pabellón médico)."
+ },
+ "obj-P03-neptune-1": {
+  "title": "Llegar a Pescaderías Fontaine.",
+  "detail": "Llegar a Pescaderías Fontaine."
+ },
+ "obj-P03-neptune-2": {
+  "title": "Conseguir la Cámara de investigación.",
+  "detail": "Conseguir la Cámara de investigación."
+ },
+ "obj-P03-neptune-3": {
+  "title": "Fotografiar tres Splicers araña para Peach Wilkins.",
+  "detail": "Fotografiar tres Splicers araña para Peach Wilkins."
+ },
+ "obj-P03-neptune-5": {
+  "title": "Sobrevivir a la emboscada de Peach y salir a Guarida de Contrabandistas.",
+  "detail": "Sobrevivir a la emboscada de Peach y salir a Guarida de Contrabandistas."
+ },
+ "enc-peach-wilkins-photos": {
+  "title": "Fotos de 3 Splicers araña para Peach Wilkins",
+  "detail": "Obligatorio para progresar; hasta 4 posibles; da el logro Un splicer investigado y abre la puerta de Peach (Pirata concentrado). — Perdible: No"
+ },
+ "milestone-P04-smugglers": {
+  "title": "Completar: Guarida de Contrabandistas",
+  "detail": "Marca esto al terminar esta fase del juego (Guarida de Contrabandistas)."
+ },
+ "obj-P05-arcadia-3": {
+  "title": "Langford muere gaseada por Ryan; la caja fuerte (9457) guarda la fórmula del Vector Lázaro.",
+  "detail": "Langford muere gaseada por Ryan; la caja fuerte (9457) guarda la fórmula del Vector Lázaro."
+ },
+ "obj-P05-arcadia-4": {
+  "title": "Reunir componentes en Feria agrícola.",
+  "detail": "Reunir componentes en Feria agrícola."
+ },
+ "obj-P05-arcadia-5": {
+  "title": "Desplegar el Vector Lázaro y defender el laboratorio.",
+  "detail": "Desplegar el Vector Lázaro y defender el laboratorio."
+ },
+ "obj-P06-farmers-1": {
+  "title": "Reunir 7 Distilled Water y 7 Enzyme Sample.",
+  "detail": "Reunir 7 Distilled Water y 7 Enzyme Sample."
+ },
+ "obj-P06-farmers-2": {
+  "title": "Construir el Vector Lázaro en el U-Invent.",
+  "detail": "Construir el Vector Lázaro en el U-Invent."
+ },
+ "side-P06-farmers-1": {
+  "title": "Plásmido Nube de insectos.",
+  "detail": "Plásmido Nube de insectos."
+ },
+ "milestone-P06-farmers": {
+  "title": "Completar: Feria agrícola (subzona de Arcadia)",
+  "detail": "Marca esto al terminar esta fase del juego (Feria agrícola (subzona de Arcadia))."
+ },
+ "warn-P07-frolic": {
+  "detail": "Matar a Cohen aquí impide usar una estación Poder para el pueblo a la que él da acceso. Según la guía hay otra oportunidad más tarde."
+ },
+ "enc-cohen-quadtych": {
+  "detail": "Fotografiar con la Cámara de investigación a 4 discípulos: Kyle Fitzpatrick (Salón de la Flota), Martin Finnegan (Frozen Tunnel, suelta Campo gélido), Silas Cobb (Rapture Records), Hector Rodriguez (Eve's Garden). Recompensa: Experto médico 2; tras completar abre Projection Room (Piel eléctrica, entrada de diario Réquiem por Andrew Ryan, Golden Reel Community Theatre, Newspaper Legacy). Cohen sale en persona; NO matarlo. — Perdible: Condicionado a no matar a Cohen y a hacerlo antes de salir de FF (se puede volver)"
+ },
+ "enc-plastered-trap": {
+  "detail": "Usar la estación Poder para el pueblo n.º 4 activa a los Plastered Splicers (reaparecen sin parar y dejan botín). — Perdible: No"
+ },
+ "obj-P08-hephaestus-5": {
+  "title": "Activar el disyuntor y seguir a Control central de Rapture.",
+  "detail": "Activar el disyuntor y seguir a Control central de Rapture."
+ },
+ "obj-P09-rcc-2": {
+  "title": "Leer las pruebas del tablón (entradas de diario de Suchong).",
+  "detail": "Leer las pruebas del tablón (entradas de diario de Suchong)."
+ },
+ "obj-P09-rcc-4": {
+  "title": "Insertar la llave genética en el panel de anulación de la autodestrucción.",
+  "detail": "Insertar la llave genética en el panel de anulación de la autodestrucción."
+ },
+ "milestone-P09-rcc": {
+  "title": "Completar: Control central de Rapture",
+  "detail": "Marca esto al terminar esta fase del juego (Control central de Rapture)."
+ },
+ "obj-P10-olympus-4": {
+  "title": "Seguir hacia Plaza Apollo.",
+  "detail": "Seguir hacia Plaza Apollo."
+ },
+ "enc-cohen-olympus": {
+  "detail": "Solo si lo dejaste vivo: te llama por radio; matar a los 2 Splicers houdini bailarines y al bajar él abre la puerta. Subir la escalera -> Cuarto de Cohen encontrado y la estación Poder para el pueblo n.º 9. Matarlo y fotografiar su cadáver -> Ironía. — Perdible: Sí (los 3 logros/la estación Poder para el pueblo n.º 9 dependen de decisión en FF)"
+ },
+ "enc-lot-192": {
+  "detail": "Primera dosis en Mercury Suites, rota tus plásmidos activos ~cada 40 s; segundo elixir en la Suchong's Free Clinic (rompe el control mental). — Perdible: No"
+ },
+ "milestone-P11-apollo": {
+  "title": "Completar: Plaza Apollo",
+  "detail": "Marca esto al terminar esta fase del juego (Plaza Apollo)."
+ },
+ "scene-e-ahorcados-apollo": {
+  "title": "Ciudadanos ahorcados en Plaza Apollo",
+  "detail": "Escena ambiental: Ciudadanos ahorcados en Plaza Apollo",
+  "reveals.0.text": "Ciudadanos ahorcados en Plaza Apollo"
+ },
+ "obj-P12-prometheus-2": {
+  "title": "Reunir el traje de Big Daddy: Suit Control System, botas, traje, casco, modificación de voz y 3 frascos de feromonas.",
+  "detail": "Reunir el traje de Big Daddy: Suit Control System, botas, traje, casco, modificación de voz y 3 frascos de feromonas."
+ },
+ "obj-P12-prometheus-4": {
+  "title": "Salir hacia Terreno de Pruebas.",
+  "detail": "Salir hacia Terreno de Pruebas."
+ },
+ "warn-P12-prometheus": {
+  "detail": "[PROBABLE] Último momento para completar las entradas de diario y Little Sisters antes del tramo final."
+ },
+ "milestone-P13-proving": {
+  "title": "Completar: Terreno de Pruebas",
+  "detail": "Marca esto al terminar esta fase del juego (Terreno de Pruebas)."
+ },
+ "scene-e-kashmir": {
+  "title": "Kashmir Restaurant con decoración de Nochevieja",
+  "detail": "Escena ambiental: Kashmir Restaurant con decoración de Nochevieja"
+ },
+ "obj-P11-apollo-2": {
+  "title": "Atravesar Artemis Suites y la Casa de Fontaine para los Pobres.",
+  "detail": "Atravesar Artemis Suites y la Casa de Fontaine para los Pobres."
+ }
+}

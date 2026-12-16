@@ -76,11 +76,8 @@ describe('spoiler safety of visible-on-discovery text', () => {
     }
   });
 
-  it('Brass Balls is symmetric-incompatible with Survivor achievements', () => {
-    const id = (n: string) => catalog.achievements.find((a) => a.nameEn === n)!;
-    expect(id('Brass Balls').incompatibleWith).toContain(id('I Chose the Impossible').id);
-    expect(id('I Chose the Impossible').incompatibleWith).toContain(id('Brass Balls').id);
-    expect(id('A Man Chooses').incompatibleWith).toContain(id('Brass Balls').id);
+  it('Brass Balls is compatible with the Survivor achievements (one playthrough covers all)', () => {
+    for (const a of catalog.achievements) expect(a.incompatibleWith, a.nameEn).toEqual([]);
   });
 });
 

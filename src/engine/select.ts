@@ -2,6 +2,8 @@ import type {
   Achievement, Character, Collectible, GameConfig, HistoricalEvent, Relation, SpoilerMode,
 } from '../domain/types';
 import { KNOWLEDGE_ORDER } from '../domain/types';
+import { tr } from '../i18n';
+import { difficultyLabel } from '../i18n/labels';
 import type { EventKnowledge } from './derive';
 
 /** Toda la lógica de visibilidad vive aquí, nunca dispersa por los componentes. */
@@ -66,9 +68,9 @@ export function collectibleVisibility(c: Collectible, ctx: ViewCtx, obtained: bo
 }
 
 export const maskedName = (c: Collectible): string =>
-  c.category === 'audio-diary' ? `Diario de audio${c.order ? ` n.º ${c.order}` : ''}` : 'Elemento sin descubrir';
+  c.category === 'audio-diary' ? tr(`Entrada de diario${c.order ? ` n.º ${c.order}` : ''}`, `Audio diary${c.order ? ` #${c.order}` : ''}`) : tr('Elemento sin descubrir', 'Undiscovered item');
 
 export function configSummary(cfg: GameConfig): string {
-  const d = { easy: 'Fácil', medium: 'Medio', hard: 'Difícil', survivor: 'Survivor' }[cfg.difficulty];
-  return `${d} · ${cfg.disableVitaChambers ? 'sin Vita-Cámaras' : 'con Vita-Cámaras'}${cfg.wrenchOnly ? ' · solo llave' : ''}`;
+  const vita = cfg.disableVitaChambers ? tr('sin Vita-Cámaras', 'no Vita-Chambers') : tr('con Vita-Cámaras', 'with Vita-Chambers');
+  return `${difficultyLabel(cfg.difficulty)} · ${vita}${cfg.wrenchOnly ? tr(' · solo llave', ' · wrench only') : ''}`;
 }

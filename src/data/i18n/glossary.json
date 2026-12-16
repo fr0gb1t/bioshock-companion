@@ -1,0 +1,2725 @@
+[
+ {
+  "category": "level",
+  "en": "Welcome to Rapture",
+  "es": "Bienvenido a Rapture",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Medical Pavilion",
+  "es": "Pabellón médico",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Neptune's Bounty",
+  "es": "Neptune's Bounty",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Smuggler's Hideout",
+  "es": "Guarida de Contrabandistas",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Arcadia",
+  "es": "Arcadia",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Farmer's Market",
+  "es": "Feria agrícola",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Fort Frolic",
+  "es": "Fort Frolic",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Hephaestus",
+  "es": "Hephaestus",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Rapture Central Control",
+  "es": "Control central de Rapture",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Olympus Heights",
+  "es": "Olympus Heights",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Apollo Square",
+  "es": "Plaza Apollo",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Point Prometheus",
+  "es": "Point Prometheus",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Proving Grounds",
+  "es": "Terreno de Pruebas",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "level",
+  "en": "Fontaine",
+  "es": "Fontaine",
+  "source": "https://bioshock.fandom.com/es/wiki/Lugares",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Electro Bolt",
+  "es": "ElectroRayo",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Incinerate!",
+  "es": "¡Incineración!",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Telekinesis",
+  "es": "Telequinesis",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Enrage",
+  "es": "Enfurecer",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Winter Blast",
+  "es": "Ráfaga invernal",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Target Dummy",
+  "es": "Muñeco de tiro",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Security Bullseye",
+  "es": "Diana de seguridad",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Sonic Boom",
+  "es": "Estallido sónico",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Hypnotize Big Daddy",
+  "es": "Hipnotizar Big Daddy",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Cyclone Trap",
+  "es": "Trampa ciclón",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "plasmid",
+  "en": "Insect Swarm",
+  "es": "Nube de insectos",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Wrench Jockey",
+  "es": "Rompecráneos",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Static Discharge",
+  "es": "Descarga estática",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Armored Shell",
+  "es": "Casco blindado",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Wrench Lurker",
+  "es": "Golpeador furtivo",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Photographer's Eye",
+  "es": "Ojo de fotógrafo",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Machine Buster",
+  "es": "Machacamáquinas",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Human Inferno",
+  "es": "Infierno humano",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Frozen Field",
+  "es": "Campo gélido",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Electric Flesh",
+  "es": "Piel eléctrica",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Damage Research",
+  "es": "Estudioso",
+  "source": "https://bioshock.fandom.com/es/wiki/Estudioso",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Security Expert",
+  "es": "Segurata",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Speedy Hacker",
+  "es": "Pirata veloz",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Shorten Alarms",
+  "es": "Abreviar alarmas",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Focused Hacker",
+  "es": "Pirata concentrado",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Hacking Expert",
+  "es": "Experto pirata",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Safecracker",
+  "es": "Desvalijador",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Vending Expert",
+  "es": "Regateador experto",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Alarm Expert",
+  "es": "Experto en alarmas",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Clever Inventor",
+  "es": "Inventor inteligente",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Prolific Inventor",
+  "es": "Inventor prolífico",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Hacker's Delight",
+  "es": "Deleite de pirata",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "EVE Link",
+  "es": "Enlace EVE",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Medical Expert",
+  "es": "Experto médico",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Scrounger",
+  "es": "Gorrón",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Extra Nutrition",
+  "es": "Nutrición extra",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "SportBoost",
+  "es": "Potencia deportiva",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Natural Camouflage",
+  "es": "Camuflaje natural",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Security Evasion",
+  "es": "Escurridizo",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "EVE Saver",
+  "es": "Ahorra-EVE",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Booze Hound",
+  "es": "Gran bebedor",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Bloodlust",
+  "es": "Ansia de sangre",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Static Discharge 2",
+  "es": "Descarga estática 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Photographer's Eye 2",
+  "es": "Ojo de fotógrafo 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Extra Nutrition 3",
+  "es": "Nutrición extra 3",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "SportBoost 2",
+  "es": "Potencia deportiva 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Security Expert 2",
+  "es": "Segurata 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Wrench Jockey 2",
+  "es": "Rompecráneos 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "EVE Link 2",
+  "es": "Enlace EVE 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Extra Nutrition 2",
+  "es": "Nutrición extra 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Hacker's Delight 2",
+  "es": "Deleite de pirata 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Medical Expert 2",
+  "es": "Experto médico 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Hacking Expert 2",
+  "es": "Experto pirata 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Vending Expert 2",
+  "es": "Regateador experto 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Frozen Field 2",
+  "es": "Campo gélido 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Wrench Lurker 2",
+  "es": "Golpeador furtivo 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Security Evasion 2",
+  "es": "Escurridizo 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Shorten Alarms 2",
+  "es": "Abreviar alarmas 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Armored Shell 2",
+  "es": "Casco blindado 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Speedy Hacker 2",
+  "es": "Pirata veloz 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Electric Flesh 2",
+  "es": "Piel eléctrica 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Machine Buster 2",
+  "es": "Machacamáquinas 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Medical Expert 3",
+  "es": "Experto médico 3",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Focused Hacker 2",
+  "es": "Pirata concentrado 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Safecracker 2",
+  "es": "Desvalijador 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Damage Research 2",
+  "es": "Estudioso 2",
+  "source": "https://bioshock.fandom.com/es/wiki/Estudioso",
+  "verified": true
+ },
+ {
+  "category": "tonic-engineering",
+  "en": "Alarm Expert 2",
+  "es": "Experto en alarmas 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-physical",
+  "en": "Hacker's Delight 3",
+  "es": "Deleite de pirata 3",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos_F%C3%ADsicos",
+  "verified": true
+ },
+ {
+  "category": "tonic-combat",
+  "en": "Human Inferno 2",
+  "es": "Infierno humano 2",
+  "source": "https://bioshock.fandom.com/es/wiki/T%C3%B3nicos",
+  "verified": true
+ },
+ {
+  "category": "weapon-upgrade",
+  "en": "Power to the People",
+  "es": "Poder para el pueblo",
+  "source": "https://trophieshunter.com/es/games/bioshock-xbox-131154/achievements/weapon-specialist",
+  "verified": true
+ },
+ {
+  "category": "weapon",
+  "en": "Wrench",
+  "es": "Llave inglesa",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "weapon",
+  "en": "Pistol",
+  "es": "Pistola",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "weapon",
+  "en": "Machine Gun",
+  "es": "Ametralladora",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "weapon",
+  "en": "Shotgun",
+  "es": "Escopeta",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "weapon",
+  "en": "Grenade Launcher",
+  "es": "Lanzagranadas",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "weapon",
+  "en": "Chemical Thrower",
+  "es": "Lanzador químico",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "weapon",
+  "en": "Crossbow",
+  "es": "Ballesta",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "weapon",
+  "en": "Research Camera",
+  "es": "Cámara de investigación",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Armor-Piercing Rounds",
+  "es": "Munición perforante",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Antipersonnel Rounds",
+  "es": "Munición antipersonal",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "00 Buckshot",
+  "es": "Perdigón 00",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Electric Buck",
+  "es": "Perdigón eléctrico",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Exploding Buck",
+  "es": "Perdigón explosivo",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Frag Grenade",
+  "es": "Granada de fragmentación",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Proximity Mine",
+  "es": "Mina de proximidad",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Heat-Seeking RPG",
+  "es": "Granadas termodirigidas",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Napalm",
+  "es": "Napalm",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Liquid Nitrogen",
+  "es": "Nitrógeno líquido",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Electric Gel",
+  "es": "Gel eléctrico",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Steel-Tip Bolt",
+  "es": "Virote de punta de acero",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Incendiary Bolt",
+  "es": "Virote incendiario",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "ammo",
+  "en": "Trap Bolt",
+  "es": "Virotes trampa",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Thuggish Splicer",
+  "es": "Splicer matón",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Leadhead Splicer",
+  "es": "Splicer escupeplomo",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Spider Splicer",
+  "es": "Splicer araña",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Houdini Splicer",
+  "es": "Splicer houdini",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Nitro Splicer",
+  "es": "Splicer nitro",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Splicer",
+  "es": "Splicer",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Bouncer",
+  "es": "Gorila",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Rosie",
+  "es": "Rosie",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Little Sister",
+  "es": "Little Sister",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Security Bot",
+  "es": "Bot de seguridad",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Security Camera",
+  "es": "Cámara de seguridad",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Turret",
+  "es": "Torreta",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "enemy",
+  "en": "Big Daddy",
+  "es": "Big Daddy",
+  "source": "https://2k.com/es-ES/games/bioshock/bioshock-legacy-edition/",
+  "verified": true
+ },
+ {
+  "category": "machine",
+  "en": "Vita-Chamber",
+  "es": "Vita-Cámara",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "machine",
+  "en": "Gatherer's Garden",
+  "es": "Jardín de las Recolectoras",
+  "source": "https://www.elotrolado.net/wiki/BioShock",
+  "verified": true
+ },
+ {
+  "category": "machine",
+  "en": "U-Invent",
+  "es": "U-Invent",
+  "source": "https://www.elotrolado.net/wiki/BioShock",
+  "verified": true
+ },
+ {
+  "category": "machine",
+  "en": "Vending Machine",
+  "es": "Máquina expendedora",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "machine",
+  "en": "Safe",
+  "es": "Caja fuerte",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "machine",
+  "en": "Slot Machine",
+  "es": "Tragaperras",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "machine",
+  "en": "Gene Bank",
+  "es": "Banco genético",
+  "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2229067492",
+  "verified": true
+ },
+ {
+  "category": "machine",
+  "en": "Bathysphere",
+  "es": "Batisfera",
+  "source": "https://es.wikipedia.org/wiki/BioShock",
+  "verified": true
+ },
+ {
+  "category": "machine",
+  "en": "Circus of Values",
+  "es": "Circus of Values",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "machine",
+  "en": "El Ammo Bandito",
+  "es": "El Ammo Bandito",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "machine",
+  "en": "Health Station",
+  "es": "Health Station",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "Plasmid",
+  "es": "Plásmido",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "item",
+  "en": "Gene Tonic",
+  "es": "Tónico",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "item",
+  "en": "Research Photo",
+  "es": "Foto de investigación",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "item",
+  "en": "Audio Diary",
+  "es": "Entrada de diario",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "item",
+  "en": "ADAM",
+  "es": "ADAM",
+  "source": "https://es.wikipedia.org/wiki/BioShock",
+  "verified": true
+ },
+ {
+  "category": "item",
+  "en": "EVE",
+  "es": "EVE",
+  "source": "https://es.wikipedia.org/wiki/BioShock",
+  "verified": true
+ },
+ {
+  "category": "item",
+  "en": "Lazarus Vector",
+  "es": "Vector Lázaro",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "item",
+  "en": "Rosa Gallica",
+  "es": "Rosa gálica",
+  "source": "https://bbyjugando.blogspot.com/2019/12/mundo-bioshock-4-guarida-de.html",
+  "verified": true
+ },
+ {
+  "category": "item",
+  "en": "Pheromone Sample",
+  "es": "Frasco de feromonas",
+  "source": "https://bbyjugando.blogspot.com/2020/02/mundo-bioshock-12point-prometheus.html",
+  "verified": true
+ },
+ {
+  "category": "item",
+  "en": "Emergency Access Key",
+  "es": "Emergency Access Key",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "Genetic Key",
+  "es": "Genetic Key",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "R-34 Wire Cluster",
+  "es": "R-34 Wire Cluster",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "Ionic Gel",
+  "es": "Ionic Gel",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "Distilled Water",
+  "es": "Distilled Water",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "Enzyme Sample",
+  "es": "Enzyme Sample",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "Lot 192",
+  "es": "Lot 192",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "Suit Control System",
+  "es": "Suit Control System",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "ADAM Harvesting Tool",
+  "es": "ADAM Harvesting Tool",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "Golden Film Reel",
+  "es": "Golden Film Reel",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "Newspaper",
+  "es": "Newspaper",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "item",
+  "en": "Journal",
+  "es": "Journal",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "event",
+  "en": "Code Yellow",
+  "es": "Code Yellow",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "place",
+  "en": "Emergency Access",
+  "es": "Acceso de emergencia",
+  "source": "https://bbyjugando.blogspot.com/2019/09/mundo-bioshock-2pabellon-medico-ii.html",
+  "verified": true
+ },
+ {
+  "category": "place",
+  "en": "Fontaine Fisheries",
+  "es": "Pescaderías Fontaine",
+  "source": "https://www.elotrolado.net/wiki/BioShock",
+  "verified": true
+ },
+ {
+  "category": "place",
+  "en": "Fontaine's Home for the Poor",
+  "es": "Casa de Fontaine para los Pobres",
+  "source": "https://www.elotrolado.net/wiki/BioShock",
+  "verified": true
+ },
+ {
+  "category": "place",
+  "en": "Fleet Hall",
+  "es": "Salón de la Flota",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-7fort-frolic-i.html",
+  "verified": true
+ },
+ {
+  "category": "place",
+  "en": "Little Wonders Educational Facility",
+  "es": "Centro de Educación Little Wonders",
+  "source": "https://bbyjugando.blogspot.com/2020/02/mundo-bioshock-12point-prometheus.html",
+  "verified": true
+ },
+ {
+  "category": "place",
+  "en": "Failsafe Armored Escorts",
+  "es": "Escoltas Blindadas Failsafe",
+  "source": "https://bbyjugando.blogspot.com/2020/02/mundo-bioshock-12point-prometheus.html",
+  "verified": true
+ },
+ {
+  "category": "place",
+  "en": "Silverwing Apiary",
+  "es": "Colmenar Silverwing",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-6-feria-agricola.html",
+  "verified": true
+ },
+ {
+  "category": "place",
+  "en": "Artemis Suites",
+  "es": "Artemis Suites",
+  "source": "https://bbyjugando.blogspot.com/2020/02/",
+  "verified": true
+ },
+ {
+  "category": "place",
+  "en": "Kashmir Restaurant",
+  "es": "Kashmir Restaurant",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "place",
+  "en": "Footlight Theater",
+  "es": "Footlight Theater",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "place",
+  "en": "Mercury Suites",
+  "es": "Mercury Suites",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "place",
+  "en": "Sinclair Spirits",
+  "es": "Sinclair Spirits",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "place",
+  "en": "Rapture Records",
+  "es": "Rapture Records",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "place",
+  "en": "Le Marquis D'Epoque",
+  "es": "Le Marquis D'Epoque",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "place",
+  "en": "Eve's Garden",
+  "es": "Eve's Garden",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "place",
+  "en": "Suchong's Free Clinic",
+  "es": "Suchong's Free Clinic",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "place",
+  "en": "Projection Room",
+  "es": "Projection Room",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "difficulty",
+  "en": "Easy",
+  "es": "Easy",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "difficulty",
+  "en": "Medium",
+  "es": "Media",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "difficulty",
+  "en": "Hard",
+  "es": "Difícil",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "difficulty",
+  "en": "Survivor",
+  "es": "Superviviente",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Completed Welcome",
+  "es": "Bienvenido a Rapture terminado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Defeated Dr. Steinman",
+  "es": "Dr. Steinman derrotado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Defeated Peach Wilkins",
+  "es": "Peach Wilkins derrotado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Defeated Atlas",
+  "es": "Atlas derrotado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Restored the Forest",
+  "es": "Bosque revivido",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Completed Cohen's Masterpiece",
+  "es": "Obra maestra de Cohen terminada",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Defeated Andrew Ryan",
+  "es": "Andrew Ryan derrotado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Weapon Specialist",
+  "es": "Especialista en armas",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Upgraded a Weapon",
+  "es": "Ha mejorado un arma",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Fully Researched Bouncer",
+  "es": "Gorila investigado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Prolific Photographer",
+  "es": "Fotógrafo prolífico",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "One Successful Hack",
+  "es": "Un pirateo con éxito",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Fully Researched Thug Splicer",
+  "es": "Splicer matón investigado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Fully Researched Spider Splicer",
+  "es": "Splicer araña investigado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Fully Researched Houdini Splicer",
+  "es": "Splicer houdini investigado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Fully Researched Gun Splicer",
+  "es": "Splicer escupeplomo investigado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Fully Researched Nitro Splicer",
+  "es": "Splicer nitro investigado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Fully Researched Rosie",
+  "es": "Rosie investigado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Fully Researched Little Sister",
+  "es": "Little Sister totalmente investigada",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Quality Research Photo",
+  "es": "Foto de calidad",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Hacked a Security Bot",
+  "es": "Bot de seguridad pirateado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Hacked a Turret",
+  "es": "Torreta pirateada",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Hacked a Security Camera",
+  "es": "Cámara de seguridad pirateada",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Hacked a Vending machine",
+  "es": "Máquina expendedora pirateada",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Hacked a Safe",
+  "es": "Caja fuerte pirateada",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Ammo Inventor",
+  "es": "Inventor de munición",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Seriously Good At This",
+  "es": "Realmente bueno en esto",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Basic Inventor",
+  "es": "Inventor básico",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Broke Fontaine's Mind Control",
+  "es": "Control mental superado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Bought One Slot",
+  "es": "Una ranura comprada",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Researched a Splicer",
+  "es": "Un splicer investigado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Dealt with every Little Sister",
+  "es": "Tratado con todas Little Sisters",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Maxed One Track",
+  "es": "Una categoría al máximo",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Maxed All Tracks",
+  "es": "Todas las categorías al máximo",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "One Fully Upgraded Weapon",
+  "es": "1 arma totalmente mejorada",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Two Fully Upgraded Weapons",
+  "es": "2 armas totalmente mejoradas",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Three Fully Upgraded Weapons",
+  "es": "3 armas totalmente mejoradas",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Four Fully upgraded Weapons",
+  "es": "4 armas totalmente mejoradas",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Five Fully Upgraded Weapons",
+  "es": "5 armas totalmente mejoradas",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Became a Big Daddy",
+  "es": "Convertido en Big Daddy",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Lucky Winner",
+  "es": "Ganador afortunado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Irony",
+  "es": "Ironía",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Found Cohen's Room",
+  "es": "Cuarto de Cohen encontrado",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Toaster in the Tub",
+  "es": "Tostadora en la bañera",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Historian",
+  "es": "Historiador",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Skilled Hacker",
+  "es": "Pirata experto",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Little Sister Savior",
+  "es": "Salvador de Little Sisters",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Avid Inventor",
+  "es": "Inventor ávido",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Tonic Collector",
+  "es": "Coleccionista de tónicos",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Research PhD",
+  "es": "Doctorado en investigación",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Brass Balls",
+  "es": "Ímpetu",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "I Chose the Impossible",
+  "es": "Elegí lo Imposible",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"The ‘I’ in Team\" - Rescuer",
+  "es": "“La individualidad del equipo” - Rescatador",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"The ‘I’ in Team\" – Expert",
+  "es": "“La individualidad del equipo” - Experto",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"The ‘I’ in Team\" – Collector",
+  "es": "“La individualidad del equipo” - Coleccionista",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"The ‘I’ in Team\" – Pacifist",
+  "es": "“La individualidad del equipo” - Pacifista",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"A Shocking Turn of Events\" - Rescuer",
+  "es": "“Un electrizante giro de los acontecimientos” - Rescatador",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"A Shocking Turn of Events\" – Expert",
+  "es": "“Un electrizante giro de los acontecimientos” - Experto",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"A Shocking Turn of Events\" – Collector",
+  "es": "“Un electrizante giro de los acontecimientos” - Coleccionista",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"A Shocking Turn of Events\" – Electrician",
+  "es": "“Un electrizante giro de los acontecimientos” - Electricista experto",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"Worlds of Hurt\" - Rescuer",
+  "es": "“Mundos de dolor” - Rescatador",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"Worlds of Hurt\" – Expert",
+  "es": "“Mundos de dolor” - Experto",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"Worlds of Hurt\" – Collector",
+  "es": "“Mundos de dolor” - Coleccionista",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "\"Worlds of Hurt\" – Tough Guy",
+  "es": "“Mundos de dolor” - Tío duro",
+  "source": "https://gamerbase.net/guias/bioshock-remastered-169",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "A Man Chooses",
+  "es": "El Hombre Elige",
+  "source": "https://vandal.elespanol.com/trofeos/ps4/bioshock-the-collection/37574",
+  "verified": true
+ },
+ {
+  "category": "achievement",
+  "en": "Black Box Recovery",
+  "es": "Black Box Recovery",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "achievement",
+  "en": "Valedictorian",
+  "es": "Valedictorian",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "achievement",
+  "en": "Brought a Wrench to a Gun Fight",
+  "es": "Brought a Wrench to a Gun Fight",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "New Year's Eve Alone",
+  "es": "Nochevieja sola",
+  "source": "https://bbyjugando.blogspot.com/2019/09/bioshock-gameplay-guia-completa-y.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Hole in Bathroom Wall",
+  "es": "Hole in Bathroom Wall",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Released Today",
+  "es": "Released Today",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "ADAM's Changes",
+  "es": "Cambios de ADAM",
+  "source": "https://bbyjugando.blogspot.com/2019/09/bioshock-gameplay-guia-completa-y_13.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Higher Standards",
+  "es": "Mayor exigencia",
+  "source": "https://bbyjugando.blogspot.com/2019/09/bioshock-gameplay-guia-completa-y_13.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Parasite Expectations",
+  "es": "Parasite Expectations",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Love For Science",
+  "es": "Love For Science",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Limits of Imagination",
+  "es": "Límites de la imaginación",
+  "source": "https://bbyjugando.blogspot.com/2019/09/bioshock-gameplay-guia-completa-y_13.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Vandalism",
+  "es": "Vandalism",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Freezing Pipes",
+  "es": "Cañerías congeladas",
+  "source": "https://bioshock.fandom.com/es/wiki/Categor%C3%ADa:Diarios_de_BioShock",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Surgery's Picasso",
+  "es": "El Picasso de la cirugía",
+  "source": "https://bbyjugando.blogspot.com/2019/09/bioshock-gameplay-guia-completa-y_13.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Enrage Trial",
+  "es": "Enrage Trial",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Useless Experiments",
+  "es": "Useless Experiments",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Testing Telekinesis",
+  "es": "Testing Telekinesis",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Plasmids Are The Paint",
+  "es": "Plasmids Are The Paint",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Symmetry",
+  "es": "Simetría",
+  "source": "https://bbyjugando.blogspot.com/2019/09/bioshock-gameplay-guia-completa-y_13.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Aphrodite Walking",
+  "es": "Aphrodite Walking",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Not What She Wanted",
+  "es": "Not What She Wanted",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Gatherer Vulnerability",
+  "es": "Gatherer Vulnerability",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Bathysphere Keys",
+  "es": "Llaves de la batisfera",
+  "source": "https://bbyjugando.blogspot.com/2019/12/mundo-bioshock-4-guarida-de.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Timmy H. Interrogation",
+  "es": "Timmy H. Interrogation",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Fontaine Must Go",
+  "es": "Fontaine Must Go",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Finding The Sea Slug",
+  "es": "Finding The Sea Slug",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Masha Come Home",
+  "es": "Masha Come Home",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Picked Up Timmy H.",
+  "es": "Picked Up Timmy H.",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Watch Fontaine",
+  "es": "Watch Fontaine",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Have My Badge",
+  "es": "Have My Badge",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Adam Discovery",
+  "es": "Adam Discovery",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Eden Leaking",
+  "es": "Eden Leaking",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Fontaine's Smugglers",
+  "es": "Contrabandistas de Fontaine",
+  "source": "https://bioshock.fandom.com/es/wiki/Diarios_de_BioShock",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Death Penalty in Rapture",
+  "es": "Pena de muerte",
+  "source": "https://bbyjugando.blogspot.com/2019/12/bioshock-gameplay-guia-completa-y.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Meeting Ryan",
+  "es": "Conocer a Ryan",
+  "source": "https://bbyjugando.blogspot.com/2019/12/bioshock-gameplay-guia-completa-y.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Smuggling Ring",
+  "es": "Smuggling Ring",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Working Late Again",
+  "es": "Working Late Again",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Rapture Changing",
+  "es": "Rapture está cambiando",
+  "source": "https://bbyjugando.blogspot.com/2019/12/bioshock-gameplay-guia-completa-y.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Arresting Fontaine",
+  "es": "Arrestar a Fontaine",
+  "source": "https://bbyjugando.blogspot.com/2019/12/bioshock-gameplay-guia-completa-y.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Saw Masha Today",
+  "es": "Hoy hemos visto a Masha",
+  "source": "https://bbyjugando.blogspot.com/2019/12/bioshock-gameplay-guia-completa-y.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Putting The Screws On",
+  "es": "Apretando las tuercas",
+  "source": "https://bbyjugando.blogspot.com/2019/12/mundo-bioshock-4-guarida-de.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Meeting with Fontaine",
+  "es": "Reunión con Fontaine",
+  "source": "https://bbyjugando.blogspot.com/2019/12/mundo-bioshock-4-guarida-de.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Kraut Scientist",
+  "es": "Kraut Scientist",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Offered A Deal",
+  "es": "Ofrecido un trato",
+  "source": "https://bbyjugando.blogspot.com/2019/12/mundo-bioshock-4-guarida-de.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Seeing Ghosts",
+  "es": "Seeing Ghosts",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Big Night Out",
+  "es": "Big Night Out",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Mass Producing ADAM",
+  "es": "Mass Producing ADAM",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Arcadia Closed",
+  "es": "Arcadia Closed",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "The Market Is Patient",
+  "es": "The Market Is Patient",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Heroes and Criminals",
+  "es": "Heroes and Criminals",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Offer A Better Product",
+  "es": "Offer A Better Product",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Early Tests Promising",
+  "es": "Early Tests Promising",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Shouldn't Have Come",
+  "es": "Shouldn't Have Come",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "The Saturnine",
+  "es": "The Saturnine",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "What Won't They Steal?",
+  "es": "What Won't They Steal?",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Teaching An Old Hound",
+  "es": "Teaching An Old Hound",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "The Lazarus Vector",
+  "es": "The Lazarus Vector",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Lazarus Vector Formula",
+  "es": "Lazarus Vector Formula",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Arcadia And Oxygen",
+  "es": "Arcadia And Oxygen",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Maternal Instinct",
+  "es": "Maternal Instinct",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "The Great Chain",
+  "es": "The Great Chain",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Bee Enzyme",
+  "es": "Enzima de abeja",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-6-feria-agricola.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Pulling Together",
+  "es": "Todos tiramos",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-6-feria-agricola.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "First Encounter",
+  "es": "Primer encuentro",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-6-feria-agricola.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Hatred",
+  "es": "Odio",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-6-feria-agricola.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Desperate Times",
+  "es": "Tiempos desesperados",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-6-feria-agricola.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Water in Wine",
+  "es": "Agua en vino",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-6-feria-agricola.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Adam Explained",
+  "es": "Adam Explained",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Functional Children",
+  "es": "Functional Children",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Stood Up Again",
+  "es": "Stood Up Again",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Musical Insult",
+  "es": "Musical Insult",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "The Doubters",
+  "es": "The Doubters",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "The Iceman Cometh",
+  "es": "The Iceman Cometh",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Fontaine's Army",
+  "es": "Fontaine's Army",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Bump Culpepper?",
+  "es": "Bump Culpepper?",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Ryan's Stableboy",
+  "es": "Ryan's Stableboy",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Guns Blazing",
+  "es": "Guns Blazing",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Pregnancy",
+  "es": "Embarazo",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-7fort-frolic-i.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "It's All Grift",
+  "es": "It's All Grift",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Come To The Record Store",
+  "es": "Ven a la tienda de discos",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-7fort-frolic-i.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "The Wild Bunny",
+  "es": "El conejo salvaje",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-7fort-frolic-i.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Artist's Feud",
+  "es": "Se la tienen jurada",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-7fort-frolic-i.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Fancy Cigarettes",
+  "es": "Nico Time",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-7fort-frolic-i.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Requiem For Andrew Ryan",
+  "es": "Réquiem por Andrew Ryan",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-7fort-frolic-i.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Ryan Takes F Futuristics",
+  "es": "Ryan Takes F Futuristics",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Scoping The Gate",
+  "es": "Observando la puerta",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-8hephaestus-i.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Going To Heat Loss",
+  "es": "Going To Heat Loss",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Stopping Ryan",
+  "es": "Stopping Ryan",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "A Man Or A Parasite",
+  "es": "A Man Or A Parasite",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Fontaine's Legacy",
+  "es": "Fontaine's Legacy",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Running Short On R-34s",
+  "es": "Running Short On R-34s",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Impossible Anywhere Else",
+  "es": "Impossible Anywhere Else",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Assassin",
+  "es": "Assassin",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Kyburz Door Code",
+  "es": "Kyburz Door Code",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Getting A Break",
+  "es": "Getting A Break",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Genetic Arms Race",
+  "es": "Carrera armamentística genética",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-6-feria-agricola.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Device Almost Finished",
+  "es": "Device Almost Finished",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Market Maintenance Code",
+  "es": "Feria agrícola",
+  "source": "https://bbyjugando.blogspot.com/2020/01/mundo-bioshock-6-feria-agricola.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "The Dream",
+  "es": "The Dream",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Assembling The Bomb",
+  "es": "Assembling The Bomb",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Great Chain Moves Slowly",
+  "es": "Great Chain Moves Slowly",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "The Vita Chamber",
+  "es": "The Vita Chamber",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Mind Control Test",
+  "es": "Mind Control Test",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Baby Status",
+  "es": "Baby Status",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Mozart of Genetics",
+  "es": "Mozart of Genetics",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Fontaine's Human Jukebox",
+  "es": "La gramola de Fontaine",
+  "source": "https://bbyjugando.blogspot.com/2020/01/bioshock-gameplay-guia-completa-y_27.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Mind Control Antidote",
+  "es": "Mind Control Antidote",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Artist Woman",
+  "es": "La artista",
+  "source": "https://bbyjugando.blogspot.com/2020/01/bioshock-gameplay-guia-completa-y_27.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Fontaine's Breakup",
+  "es": "Fontaine's Breakup",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Sad Saps",
+  "es": "Sad Saps",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "What's Happening Here?",
+  "es": "¿Qué está pasando?",
+  "source": "https://bbyjugando.blogspot.com/2020/02/",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Atlas Lives",
+  "es": "Atlas vive",
+  "source": "https://bbyjugando.blogspot.com/2020/02/",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Protection Bond",
+  "es": "Protection Bond",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Meeting Atlas",
+  "es": "Meeting Atlas",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "The Longest Con",
+  "es": "The Longest Con",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Today's Raid",
+  "es": "Today's Raid",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Why Just Girls?",
+  "es": "¿Por qué niñas?",
+  "source": "https://bbyjugando.blogspot.com/2020/02/mundo-bioshock-12point-prometheus.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Changing Employers",
+  "es": "Cambios de patrón",
+  "source": "https://bbyjugando.blogspot.com/2020/02/mundo-bioshock-12point-prometheus.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Extra Munitions",
+  "es": "Munición extra",
+  "source": "https://bbyjugando.blogspot.com/2020/02/mundo-bioshock-12point-prometheus.html",
+  "verified": true
+ },
+ {
+  "category": "audio-diary",
+  "en": "Marketing Gold",
+  "es": "Marketing Gold",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Missing Boots",
+  "es": "Missing Boots",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Cheap Son of a Bitch",
+  "es": "Cheap Son of a Bitch",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Protector Smell",
+  "es": "Protector Smell",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Mistakes",
+  "es": "Mistakes",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "audio-diary",
+  "en": "Protecting Little Ones",
+  "es": "Proteger a las pequeñas",
+  "source": "https://bbyjugando.blogspot.com/2020/02/mundo-bioshock-12point-prometheus.html",
+  "verified": true
+ },
+ {
+  "category": "collectible-secret",
+  "en": "Winston Hoffner",
+  "es": "Winston Hoffner",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "RAPTURE SEEKS RESIDENTS!",
+  "es": "RAPTURE SEEKS RESIDENTS!",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-other",
+  "en": "Making Rapture Real",
+  "es": "Making Rapture Real",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "THE POWER OF PLASMIDS!",
+  "es": "THE POWER OF PLASMIDS!",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-other",
+  "en": "Behind the Pitch",
+  "es": "Behind the Pitch",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "Vernon Brooks",
+  "es": "Vernon Brooks",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "Rosalie Redmond",
+  "es": "Rosalie Redmond",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "CALLS TO UNIONIZE",
+  "es": "CALLS TO UNIONIZE",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-other",
+  "en": "The Deeper Shooter",
+  "es": "The Deeper Shooter",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "DEPRESSION RATE & PLASMID USE SOAR",
+  "es": "DEPRESSION RATE & PLASMID USE SOAR",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "STADIUM BLAZE KILLS DOZENS",
+  "es": "STADIUM BLAZE KILLS DOZENS",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-other",
+  "en": "The Creative Process",
+  "es": "The Creative Process",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "Simone Calloway",
+  "es": "Simone Calloway",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "SANDER COHEN'S LATEST",
+  "es": "SANDER COHEN'S LATEST",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-other",
+  "en": "Community Theatre",
+  "es": "Community Theatre",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "KING OF RAPTURE REVEALED: RYAN SEIZES FONTAINE EMPIRE",
+  "es": "KING OF RAPTURE REVEALED: RYAN SEIZES FONTAINE EMPIRE",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-other",
+  "en": "Reality Check",
+  "es": "Reality Check",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-other",
+  "en": "A World Of Themes",
+  "es": "A World Of Themes",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "Clive Beauchamp",
+  "es": "Clive Beauchamp",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "ATLAS RAIDS AGAIN!",
+  "es": "ATLAS RAIDS AGAIN!",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-other",
+  "en": "Rapture's Denizens",
+  "es": "Rapture's Denizens",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "Babcock Twins",
+  "es": "Babcock Twins",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "DISAPPEARANCES IN RAPTURE!",
+  "es": "DISAPPEARANCES IN RAPTURE!",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-other",
+  "en": "Questions Of Morality",
+  "es": "Questions Of Morality",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-secret",
+  "en": "Wilma Garcia",
+  "es": "Wilma Garcia",
+  "source": null,
+  "verified": false
+ },
+ {
+  "category": "collectible-other",
+  "en": "Excelsior",
+  "es": "Excelsior",
+  "source": null,
+  "verified": false
+ }
+]

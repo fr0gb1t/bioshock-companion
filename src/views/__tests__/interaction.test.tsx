@@ -57,12 +57,28 @@ describe('Setup form', () => {
 });
 
 describe('Setup: Survivor difficulty', () => {
+  it('max efficiency keeps following the edition: Hard in 2007, Survivor again when switching back', async () => {
+    wrap(<Setup />);
+    const pressed = (name: RegExp) => screen.getByRole('button', { name }).getAttribute('aria-pressed');
+    expect(pressed(/máxima eficiencia/i)).toBe('true');
+    expect(pressed(/^superviviente$/i)).toBe('true');
+    fireEvent.click(screen.getByRole('button', { name: /^original 2007$/i }));
+    expect(pressed(/^difícil$/i)).toBe('true');
+    fireEvent.click(screen.getByRole('button', { name: /^remastered$/i }));
+    expect(pressed(/^superviviente$/i)).toBe('true');
+    expect(pressed(/máxima eficiencia/i)).toBe('true');
+    fireEvent.click(screen.getByRole('button', { name: /^original 2007$/i }));
+    fireEvent.click(screen.getByRole('button', { name: /comenzar partida/i }));
+    await waitFor(() => expect(useGame.getState().saves.length).toBe(1));
+    expect(useGame.getState().saves[0]!.config).toMatchObject({ edition: 'original', difficulty: 'hard' });
+  });
+
   beforeEach(() => useGame.setState({ catalog, saves: [], activeId: null, ready: true, error: null, unlockQueue: [] }));
 
   it('can be chosen from the start in Legacy and is saved', async () => {
     wrap(<Setup />);
     fireEvent.click(screen.getByRole('button', { name: /^legacy 2026$/i }));
-    fireEvent.click(screen.getByRole('button', { name: /^survivor$/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^superviviente$/i }));
     fireEvent.click(screen.getByRole('button', { name: /comenzar partida/i }));
     await waitFor(() => expect(useGame.getState().saves.length).toBe(1));
     expect(useGame.getState().saves[0]!.config.difficulty).toBe('survivor');
@@ -71,9 +87,9 @@ describe('Setup: Survivor difficulty', () => {
   it('is not offered in the original edition and falls back to Hard when switching to it', () => {
     wrap(<Setup />);
     fireEvent.click(screen.getByRole('button', { name: /^legacy 2026$/i }));
-    fireEvent.click(screen.getByRole('button', { name: /^survivor$/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^superviviente$/i }));
     fireEvent.click(screen.getByRole('button', { name: /^original 2007$/i }));
-    expect(screen.queryByRole('button', { name: /^survivor$/i })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /^superviviente$/i })).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: /^difícil$/i })).toHaveAttribute('aria-pressed', 'true');
   });
 });
@@ -150,11 +166,11 @@ describe('Habits view', () => {
   it('counter adds one and five, subtracts, and undo restores', () => {
     load(fresh({ edition: 'legacy' }));
     wrap(<Habits />);
-    fireEvent.click(screen.getByRole('button', { name: /sumar cinco a hackeos exitosos/i }));
+    fireEvent.click(screen.getByRole('button', { name: /sumar cinco a pirateos con éxito/i }));
     expect(screen.getByText('5 / 50')).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: /sumar uno a hackeos exitosos/i }));
+    fireEvent.click(screen.getByRole('button', { name: /sumar uno a pirateos con éxito/i }));
     expect(screen.getByText('6 / 50')).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: /restar uno a hackeos exitosos/i }));
+    fireEvent.click(screen.getByRole('button', { name: /restar uno a pirateos con éxito/i }));
     expect(screen.getByText('5 / 50')).toBeInTheDocument();
     act(() => useGame.getState().undo());
     expect(screen.getByText('6 / 50')).toBeInTheDocument();

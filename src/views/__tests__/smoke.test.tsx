@@ -110,11 +110,11 @@ describe('Shell, search and onboarding', () => {
     render(<MemoryRouter><Search open onClose={() => {}} /></MemoryRouter>);
     const box = await screen.findByRole('combobox', { name: 'Buscar' });
     // Control positivo: la búsqueda sí funciona y devuelve diarios enmascarados.
-    fireEvent.change(box, { target: { value: 'Diario de audio' } });
-    await waitFor(() => expect(screen.getAllByRole('option').some((o) => /Diario de audio n\.º/.test(o.textContent ?? ''))).toBe(true));
+    fireEvent.change(box, { target: { value: 'Entrada de diario' } });
+    await waitFor(() => expect(screen.getAllByRole('option').some((o) => /Entrada de diario n\.º/.test(o.textContent ?? ''))).toBe(true));
     // Buscar por el nombre real no debe encontrar nada ni mostrarlo.
     fireEvent.change(box, { target: { value: d.nameEs } });
-    await waitFor(() => expect(screen.queryAllByRole('option').some((o) => /Diario de audio n\.º/.test(o.textContent ?? ''))).toBe(false));
+    await waitFor(() => expect(screen.queryAllByRole('option').some((o) => /Entrada de diario n\.º/.test(o.textContent ?? ''))).toBe(false));
     expect(screen.queryByText(d.nameEs)).toBeNull();
     expect(screen.queryAllByRole('option').some((o) => (o.textContent ?? '').includes(d.nameEs))).toBe(false);
   });
@@ -125,7 +125,7 @@ describe('Shell, search and onboarding', () => {
     expect(screen.getByRole('heading', { level: 2, name: /partidas? para cubrir/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /comenzar partida/i }));
     await waitFor(() => expect(useGame.getState().saves.length).toBe(1));
-    expect(useGame.getState().saves[0]!.config).toMatchObject({ edition: 'legacy', difficulty: 'hard', spoilers: 'discovery' });
+    expect(useGame.getState().saves[0]!.config).toMatchObject({ edition: 'legacy', difficulty: 'survivor', spoilers: 'discovery' });
   });
 
   it('SealLayer renders the pending achievement seal', async () => {

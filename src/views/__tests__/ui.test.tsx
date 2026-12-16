@@ -42,7 +42,7 @@ describe('UI: spoiler masking and core loop', () => {
     const d = first();
     wrap(<Collectibles />);
     expect(screen.queryByText(d.nameEs)).toBeNull();
-    expect(screen.getAllByText(/Diario de audio n\.º/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Entrada de diario n\.º/).length).toBeGreaterThan(0);
     cleanup();
     wrap(<Guide />);
     expect(screen.queryByText(d.nameEs)).toBeNull();

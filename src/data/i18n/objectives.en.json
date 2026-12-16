@@ -1,0 +1,537 @@
+{
+ "obj-P00-intro-1": {
+  "title": "Survive the plane crash and swim to the lighthouse.",
+  "detail": "Survive the plane crash and swim to the lighthouse."
+ },
+ "obj-P00-intro-2": {
+  "title": "Ride the Bathysphere down while Andrew Ryan's film plays.",
+  "detail": "Ride the Bathysphere down while Andrew Ryan's film plays."
+ },
+ "warn-P00-intro": {
+  "title": "Point of no return",
+  "detail": "Inaccessible after you descend."
+ },
+ "milestone-P00-intro": {
+  "title": "Complete: Intro: plane and lighthouse",
+  "detail": "Check this off when you finish this stage of the game (Intro: plane and lighthouse).",
+  "reveals.0.text": "Accident."
+ },
+ "scene-c-intro": {
+  "title": "Plane, lighthouse and Ryan's film",
+  "detail": "Cutscene: Plane, lighthouse and Ryan's film",
+  "reveals.0.text": "A chance accident. Ryan presents himself as a visionary fleeing the parasites of the surface.",
+  "reveals.1.text": "A chance accident. Ryan presents himself as a visionary fleeing the parasites of the surface."
+ },
+ "obj-P01-welcome-1": {
+  "title": "Pick up the shortwave radio and follow Atlas.",
+  "detail": "Pick up the shortwave radio and follow Atlas."
+ },
+ "obj-P01-welcome-2": {
+  "title": "Get the Wrench.",
+  "detail": "Get the Wrench."
+ },
+ "obj-P01-welcome-3": {
+  "title": "Get Electro Bolt at the Gatherer's Garden.",
+  "detail": "Get Electro Bolt at the Gatherer's Garden."
+ },
+ "obj-P01-welcome-4": {
+  "title": "Head to Neptune's Bounty to help Atlas's family.",
+  "detail": "Head to Neptune's Bounty to help Atlas's family."
+ },
+ "obj-P01-welcome-5": {
+  "title": "After the gate closes, leave by the alternate route and the vault door to Medical Pavilion.",
+  "detail": "After the gate closes, leave by the alternate route and the vault door to Medical Pavilion."
+ },
+ "milestone-P01-welcome": {
+  "title": "Complete: Welcome to Rapture",
+  "detail": "Check this off when you finish this stage of the game (Welcome to Rapture).",
+  "reveals.0.text": "New information about this event.",
+  "reveals.1.text": "Ally."
+ },
+ "scene-r-atlas-guia": {
+  "title": "Atlas guides Jack over the radio",
+  "detail": "Radio message: Atlas guides Jack over the radio",
+  "reveals.0.text": "A friendly survivor with an Irish accent who asks for help to save his family."
+ },
+ "scene-r-ryan-amenazas": {
+  "title": "Ryan speaks to Jack over the PA and radio",
+  "detail": "Radio message: Ryan speaks to Jack over the PA and radio",
+  "reveals.0.text": "Ryan is the antagonist: he believes Jack is an agent from the surface."
+ },
+ "scene-e-kashmir": {
+  "title": "Kashmir Restaurant with New Year's Eve decorations",
+  "detail": "Environmental scene: Kashmir Restaurant with New Year's Eve decorations",
+  "reveals.0.text": "A party cut short by a catastrophe."
+ },
+ "enc-kashmir-brenda-charley": {
+  "title": "Brenda and Charley (choice: kill them or not)",
+  "detail": "Optional; no reward documented in the sources consulted. — Missable: Yes (no-return level)"
+ },
+ "obj-P02-medical-1": {
+  "title": "Find Emergency Access.",
+  "detail": "Find Emergency Access."
+ },
+ "obj-P02-medical-2": {
+  "title": "Kill Dr. Steinman and take the Emergency Access Key from him.",
+  "detail": "Kill Dr. Steinman and take the Emergency Access Key from him."
+ },
+ "obj-P02-medical-3": {
+  "title": "Use Incinerate! to melt the ice.",
+  "detail": "Use Incinerate! to melt the ice."
+ },
+ "obj-P02-medical-4": {
+  "title": "First choice with a Little Sister.",
+  "detail": "First choice with a Little Sister."
+ },
+ "obj-P02-medical-5": {
+  "title": "Take the Bathysphere to Neptune's Bounty.",
+  "detail": "Take the Bathysphere to Neptune's Bounty."
+ },
+ "milestone-P02-medical": {
+  "title": "Complete: Medical Pavilion",
+  "detail": "Check this off when you finish this stage of the game (Medical Pavilion).",
+  "reveals.0.text": "New information about this event.",
+  "reveals.1.text": "The Little Sisters are conditioned children, not monsters",
+  "reveals.2.text": "Savior."
+ },
+ "scene-e-tenenbaum-medical": {
+  "title": "Tenenbaum appears at the first Little Sister",
+  "detail": "Environmental scene: Tenenbaum appears at the first Little Sister",
+  "reveals.0.text": "A scientist protects the girls. Atlas insists they are not children."
+ },
+ "obj-P03-neptune-1": {
+  "title": "Reach Fontaine Fisheries.",
+  "detail": "Reach Fontaine Fisheries."
+ },
+ "obj-P03-neptune-2": {
+  "title": "Get the Research Camera.",
+  "detail": "Get the Research Camera."
+ },
+ "obj-P03-neptune-3": {
+  "title": "Photograph three Spider Splicers for Peach Wilkins.",
+  "detail": "Photograph three Spider Splicers for Peach Wilkins."
+ },
+ "obj-P03-neptune-4": {
+  "title": "Recover the confiscated weapons in the freezer.",
+  "detail": "Recover the confiscated weapons in the freezer."
+ },
+ "obj-P03-neptune-5": {
+  "title": "Survive Peach's ambush and leave for Smuggler's Hideout.",
+  "detail": "Survive Peach's ambush and leave for Smuggler's Hideout."
+ },
+ "milestone-P03-neptune": {
+  "title": "Complete: Neptune's Bounty",
+  "detail": "Check this off when you finish this stage of the game (Neptune's Bounty).",
+  "reveals.0.text": "A gangster from the past.",
+  "reveals.1.text": "A gangster from the past.",
+  "reveals.2.text": "Presumed dead.",
+  "reveals.3.text": "Peach hints at it.",
+  "reveals.4.text": "Peach hints at it."
+ },
+ "scene-e-peach-acusa": {
+  "title": "Peach Wilkins accuses Jack of being Fontaine's man",
+  "detail": "Environmental scene: Peach Wilkins accuses Jack of being Fontaine's man",
+  "reveals.0.text": "A splicer's paranoia."
+ },
+ "enc-peach-wilkins-photos": {
+  "title": "Photos of 3 Spider Splicers for Peach Wilkins",
+  "detail": "Required to progress; up to 4 possible; grants the Researched a Splicer achievement and opens Peach's door (Focused Hacker). — Missable: No"
+ },
+ "obj-P04-smugglers-1": {
+  "title": "Open the submarine bay gate.",
+  "detail": "Open the submarine bay gate."
+ },
+ "obj-P04-smugglers-2": {
+  "title": "Activate the panel so Atlas can reunite with his family.",
+  "detail": "Activate the panel so Atlas can reunite with his family."
+ },
+ "obj-P04-smugglers-3": {
+  "title": "After the lockdown, reach the submarine.",
+  "detail": "After the lockdown, reach the submarine."
+ },
+ "obj-P04-smugglers-4": {
+  "title": "Leave for Arcadia.",
+  "detail": "Leave for Arcadia."
+ },
+ "milestone-P04-smugglers": {
+  "title": "Complete: Smuggler's Hideout",
+  "detail": "Check this off when you finish this stage of the game (Smuggler's Hideout).",
+  "reveals.0.text": "Ryan murders them."
+ },
+ "scene-e-submarino": {
+  "title": "Explosion of Atlas's family's submarine",
+  "detail": "Environmental scene: Explosion of Atlas's family's submarine",
+  "reveals.0.text": "Ryan murders an innocent family; Atlas has legitimate reasons for revenge."
+ },
+ "obj-P05-arcadia-1": {
+  "title": "Ryan poisons the trees; Atlas suggests turning to Julie Langford.",
+  "detail": "Ryan poisons the trees; Atlas suggests turning to Julie Langford."
+ },
+ "obj-P05-arcadia-2": {
+  "title": "Send Langford a rose through the pneumatic tube.",
+  "detail": "Send Langford a rose through the pneumatic tube."
+ },
+ "obj-P05-arcadia-3": {
+  "title": "Ryan gasses Langford to death; the safe (9457) holds the Lazarus Vector formula.",
+  "detail": "Ryan gasses Langford to death; the safe (9457) holds the Lazarus Vector formula."
+ },
+ "obj-P05-arcadia-4": {
+  "title": "Gather components in Farmer's Market.",
+  "detail": "Gather components in Farmer's Market."
+ },
+ "obj-P05-arcadia-5": {
+  "title": "Deploy the Lazarus Vector and defend the laboratory.",
+  "detail": "Deploy the Lazarus Vector and defend the laboratory."
+ },
+ "obj-P05-arcadia-6": {
+  "title": "Leave for Fort Frolic by Bathysphere.",
+  "detail": "Leave for Fort Frolic by Bathysphere."
+ },
+ "milestone-P05-arcadia": {
+  "title": "Complete: Arcadia",
+  "detail": "Check this off when you finish this stage of the game (Arcadia).",
+  "reveals.0.text": "The Little Sisters are conditioned children, not monsters",
+  "reveals.1.text": "Tenenbaum helped create the Little Sisters; her help is redemption"
+ },
+ "obj-P06-farmers-1": {
+  "title": "Gather 7 Distilled Water and 7 Enzyme Samples.",
+  "detail": "Gather 7 Distilled Water and 7 Enzyme Samples."
+ },
+ "obj-P06-farmers-2": {
+  "title": "Build the Lazarus Vector at the U-Invent.",
+  "detail": "Build the Lazarus Vector at the U-Invent."
+ },
+ "obj-P06-farmers-3": {
+  "title": "Return to Arcadia.",
+  "detail": "Return to Arcadia."
+ },
+ "side-P06-farmers-1": {
+  "title": "Insect Swarm plasmid.",
+  "detail": "Insect Swarm plasmid."
+ },
+ "milestone-P06-farmers": {
+  "title": "Complete: Farmer's Market (Arcadia subarea)",
+  "detail": "Check this off when you finish this stage of the game (Farmer's Market (Arcadia subarea))."
+ },
+ "obj-P07-frolic-1": {
+  "title": "Pass Sander Cohen's test.",
+  "detail": "Pass Sander Cohen's test."
+ },
+ "obj-P07-frolic-2": {
+  "title": "Photograph Kyle Fitzpatrick's corpse.",
+  "detail": "Photograph Kyle Fitzpatrick's corpse."
+ },
+ "obj-P07-frolic-3": {
+  "title": "Kill and photograph Martin Finnegan, Silas Cobb and Hector Rodriguez.",
+  "detail": "Kill and photograph Martin Finnegan, Silas Cobb and Hector Rodriguez."
+ },
+ "obj-P07-frolic-4": {
+  "title": "Complete Cohen's masterpiece and head down to Hephaestus.",
+  "detail": "Complete Cohen's masterpiece and head down to Hephaestus."
+ },
+ "side-P07-frolic-1": {
+  "title": "Killing Cohen is optional.",
+  "detail": "Killing Cohen is optional."
+ },
+ "warn-P07-frolic": {
+  "title": "Point of no return",
+  "detail": "Killing Cohen here stops you from using a Power to the People station he grants access to. According to the guide there is another chance later."
+ },
+ "milestone-P07-frolic": {
+  "title": "Complete: Fort Frolic",
+  "detail": "Check this off when you finish this stage of the game (Fort Frolic).",
+  "reveals.0.text": "Ryan's crime of passion.",
+  "reveals.1.text": "New information about this event.",
+  "reveals.2.text": "Ryan's crime of passion.",
+  "reveals.3.text": "New information about this event."
+ },
+ "scene-e-fantasma-jasmine": {
+  "title": "Jasmine's apparition: Ryan killed her",
+  "detail": "Environmental scene: Jasmine's apparition: Ryan killed her",
+  "reveals.0.text": "Ryan is capable of killing his lover."
+ },
+ "enc-cohen-quadtych": {
+  "title": "Sander Cohen's Quadtych",
+  "detail": "Photograph 4 disciples with the Research Camera: Kyle Fitzpatrick (Fleet Hall), Martin Finnegan (Frozen Tunnel, drops Frozen Field), Silas Cobb (Rapture Records), Hector Rodriguez (Eve's Garden). Reward: Medical Expert 2; completing it opens the Projection Room (Electric Flesh, the Requiem For Andrew Ryan audio diary, Community Theatre Golden Film Reel, Legacy newspaper). Cohen comes out in person; DO NOT kill him. — Missable: Depends on not killing Cohen and doing it before leaving FF (you can return)"
+ },
+ "enc-plastered-trap": {
+  "title": "Plastered Splicers trap (Sinclair Spirits)",
+  "detail": "Using PttP #4 triggers the Plastered Splicers (they keep respawning and give loot). — Missable: No"
+ },
+ "obj-P08-hephaestus-1": {
+  "title": "Reach Ryan's office (Atlas says Ryan has the Genetic Key needed to get out).",
+  "detail": "Reach Ryan's office (Atlas says Ryan has the Genetic Key needed to get out)."
+ },
+ "obj-P08-hephaestus-2": {
+  "title": "Enter Kyburz's workshop (code 0126).",
+  "detail": "Enter Kyburz's workshop (code 0126)."
+ },
+ "obj-P08-hephaestus-3": {
+  "title": "Build the EMP bomb: nitroglycerin, 4 R-34 Wire Clusters, 2 Ionic Gel.",
+  "detail": "Build the EMP bomb: nitroglycerin, 4 R-34 Wire Clusters, 2 Ionic Gel."
+ },
+ "obj-P08-hephaestus-4": {
+  "title": "Open the magma valve and place the bomb in the core.",
+  "detail": "Open the magma valve and place the bomb in the core."
+ },
+ "obj-P08-hephaestus-5": {
+  "title": "Throw the circuit breaker and continue to Rapture Central Control.",
+  "detail": "Throw the circuit breaker and continue to Rapture Central Control."
+ },
+ "milestone-P08-hephaestus": {
+  "title": "Complete: Hephaestus",
+  "detail": "Check this off when you finish this stage of the game (Hephaestus).",
+  "reveals.0.text": "New information about this event.",
+  "reveals.1.text": "New information about this event.",
+  "reveals.2.text": "New information about this event.",
+  "reveals.3.text": "New information about this event.",
+  "reveals.4.text": "New information about this event."
+ },
+ "scene-e-pilares-hephaestus": {
+  "title": "Citizens impaled on pillars outside Ryan's office",
+  "detail": "Environmental scene: Citizens impaled on pillars outside Ryan's office",
+  "reveals.0.text": "Ryan is a tyrant."
+ },
+ "obj-P09-rcc-1": {
+  "title": "Find Ryan before the self-destruct.",
+  "detail": "Find Ryan before the self-destruct."
+ },
+ "obj-P09-rcc-2": {
+  "title": "Examine the evidence on the board (Suchong's audio diaries).",
+  "detail": "Examine the evidence on the board (Suchong's audio diaries)."
+ },
+ "obj-P09-rcc-3": {
+  "title": "Confront Ryan.",
+  "detail": "Confront Ryan."
+ },
+ "obj-P09-rcc-4": {
+  "title": "Insert the Genetic Key into the Self Destruct Override.",
+  "detail": "Insert the Genetic Key into the Self Destruct Override."
+ },
+ "obj-P09-rcc-5": {
+  "title": "Escape by following the Little Sisters.",
+  "detail": "Escape by following the Little Sisters."
+ },
+ "warn-P09-rcc": {
+  "title": "Point of no return",
+  "detail": "Major narrative turning point. [UNVERIFIED: return to earlier levels locked]"
+ },
+ "milestone-P09-rcc": {
+  "title": "Complete: Rapture Central Control",
+  "detail": "Check this off when you finish this stage of the game (Rapture Central Control).",
+  "reveals.0.text": "Frank Fontaine was Ryan's great rival (smuggling, ADAM)",
+  "reveals.1.text": "Frank Fontaine was Ryan's great rival (smuggling, ADAM)",
+  "reveals.2.text": "She was Jack's mother.",
+  "reveals.3.text": "Jack is the son of Ryan and Jasmine, born in Rapture",
+  "reveals.4.text": "Jack is the son of Ryan and Jasmine, born in Rapture",
+  "reveals.5.text": "Jack is the son of Ryan and Jasmine, born in Rapture",
+  "reveals.6.text": "She was Jack's mother.",
+  "reveals.7.text": "He faked it.",
+  "reveals.8.text": "Atlas is Frank Fontaine",
+  "reveals.9.text": "He is still a tyrant, but not the manipulator.",
+  "reveals.10.text": "Atlas is Frank Fontaine",
+  "reveals.11.text": "Fontaine ordered the attack behind the mask of Atlas.",
+  "reveals.12.text": "Atlas is Frank Fontaine",
+  "reveals.13.text": "He is still a tyrant, but not the manipulator.",
+  "reveals.14.text": "'Would you kindly' is a mind control phrase",
+  "reveals.15.text": "Jack caused the plane to crash",
+  "reveals.16.text": "Probably Fontaine's invention.",
+  "reveals.17.text": "Atlas is Frank Fontaine",
+  "reveals.18.text": "He is still a tyrant, but not the manipulator."
+ },
+ "scene-e-tablon-ryan": {
+  "title": "Evidence board room in Ryan's office: proof of Jack's origin",
+  "detail": "Environmental scene: Evidence board room in Ryan's office: proof of Jack's origin"
+ },
+ "scene-e-carta-rcc": {
+  "title": "Jack remembers the letter on the plane with the trigger phrase",
+  "detail": "Environmental scene: Jack remembers the letter on the plane with the trigger phrase",
+  "reveals.0.text": "Jack remembers the letter on the plane with the trigger phrase"
+ },
+ "scene-r-ryan-final": {
+  "title": "Ryan's death ('a man chooses, a slave obeys')",
+  "detail": "Cutscene: Ryan's death ('a man chooses, a slave obeys')",
+  "reveals.0.text": "Ryan's death ('a man chooses, a slave obeys')",
+  "reveals.1.text": "Ryan's death ('a man chooses, a slave obeys')"
+ },
+ "scene-r-fontaine-revelacion": {
+  "title": "Atlas drops the accent: he is Frank Fontaine",
+  "detail": "Radio message: Atlas drops the accent: he is Frank Fontaine",
+  "reveals.0.text": "Atlas drops the accent: he is Frank Fontaine",
+  "reveals.1.text": "Atlas drops the accent: he is Frank Fontaine",
+  "reveals.2.text": "Atlas drops the accent: he is Frank Fontaine"
+ },
+ "obj-P10-olympus-1": {
+  "title": "Leave Tenenbaum's safe house.",
+  "detail": "Leave Tenenbaum's safe house."
+ },
+ "obj-P10-olympus-2": {
+  "title": "Search Suchong's apartment (Mercury Suites) for the mind control cure.",
+  "detail": "Search Suchong's apartment (Mercury Suites) for the mind control cure."
+ },
+ "obj-P10-olympus-3": {
+  "title": "Find Lot 192 (Tenenbaum's apartment has been ransacked; the dose is in Fontaine's, elevator code 5744).",
+  "detail": "Find Lot 192 (Tenenbaum's apartment has been ransacked; the dose is in Fontaine's, elevator code 5744)."
+ },
+ "obj-P10-olympus-4": {
+  "title": "Continue to Apollo Square.",
+  "detail": "Continue to Apollo Square."
+ },
+ "side-P10-olympus-1": {
+  "title": "Sander Cohen's and Anna Culpepper's apartments.",
+  "detail": "Sander Cohen's and Anna Culpepper's apartments."
+ },
+ "milestone-P10-olympus": {
+  "title": "Complete: Olympus Heights",
+  "detail": "Check this off when you finish this stage of the game (Olympus Heights).",
+  "reveals.0.text": "Tenenbaum helped create the Little Sisters and Jack; her help is redemption",
+  "reveals.1.text": "Jack is the son of Ryan and Jasmine, born in Rapture",
+  "reveals.2.text": "Jack is the son of Ryan and Jasmine, born in Rapture",
+  "reveals.3.text": "Fontaine controls Jack's mind and body (Code Yellow)",
+  "reveals.4.text": "Tenenbaum helped create the Little Sisters and Jack; her help is redemption",
+  "reveals.5.text": "Jack is the son of Ryan and Jasmine, born in Rapture",
+  "reveals.6.text": "'Would you kindly' is a mind control phrase",
+  "reveals.7.text": "Fontaine controls Jack's mind and body (Code Yellow)"
+ },
+ "scene-r-tenenbaum-refugio": {
+  "title": "Tenenbaum explains the 'locks' in Jack's mind",
+  "detail": "Radio message: Tenenbaum explains the 'locks' in Jack's mind",
+  "reveals.0.text": "Tenenbaum explains the 'locks' in Jack's mind",
+  "reveals.1.text": "Tenenbaum explains the 'locks' in Jack's mind"
+ },
+ "scene-r-code-yellow": {
+  "title": "Fontaine triggers Code Yellow",
+  "detail": "Radio message: Fontaine triggers Code Yellow",
+  "reveals.0.text": "Fontaine triggers Code Yellow"
+ },
+ "enc-cohen-olympus": {
+  "title": "Cohen's apartment (Mercury Suites)",
+  "detail": "Only if you left him alive: he calls you on the radio; kill the 2 dancing Houdini Splicers and when he comes down he opens the door. Go up the stairs -> Found Cohen's Room and PttP #9. Kill him and photograph his corpse -> Irony. — Missable: Yes (the 3 achievements/PttP #9 depend on a choice made in FF)"
+ },
+ "enc-lot-192": {
+  "detail": "First dose in Mercury Suites, rotates your active plasmids about every 40 s; second elixir at Dr. Suchong's Free Clinic (breaks the mind control). — Missable: No"
+ },
+ "obj-P11-apollo-1": {
+  "title": "Find the second dose of Lot 192 at Suchong's Free Clinic.",
+  "detail": "Find the second dose of Lot 192 at Suchong's Free Clinic."
+ },
+ "obj-P11-apollo-2": {
+  "title": "Cross Artemis Suites and Fontaine's Home for the Poor.",
+  "detail": "Cross Artemis Suites and Fontaine's Home for the Poor."
+ },
+ "obj-P11-apollo-3": {
+  "title": "Take the Bathysphere to Point Prometheus.",
+  "detail": "Take the Bathysphere to Point Prometheus."
+ },
+ "warn-P11-apollo": {
+  "title": "Point of no return",
+  "detail": "Drinking the second dose triggers Tenenbaum's message sending you to Point Prometheus."
+ },
+ "milestone-P11-apollo": {
+  "title": "Complete: Apollo Square",
+  "detail": "Check this off when you finish this stage of the game (Apollo Square).",
+  "reveals.0.text": "Fontaine controls Jack's mind and body (Code Yellow)",
+  "reveals.2.text": "Atlas is Frank Fontaine",
+  "reveals.3.text": "Ryan betrays his own creed (seizures, executions)",
+  "reveals.4.text": "Atlas is Frank Fontaine",
+  "reveals.5.text": "Diane goes over to Atlas.",
+  "reveals.6.text": "Atlas is Frank Fontaine",
+  "reveals.7.text": "Diane McClintock, Ryan's girlfriend, joined Atlas",
+  "reveals.8.text": "Ryan betrays his own creed (seizures, executions)",
+  "reveals.9.text": "Atlas is Frank Fontaine",
+  "reveals.10.text": "Ryan betrays his own creed (seizures, executions)",
+  "reveals.11.text": "Fontaine controls Jack's mind and body (Code Yellow)"
+ },
+ "scene-e-cadaver-suchong": {
+  "title": "Suchong's corpse impaled by a Big Daddy drill",
+  "detail": "Environmental scene: Suchong's corpse impaled by a Big Daddy drill",
+  "reveals.0.text": "Suchong's corpse impaled by a Big Daddy drill"
+ },
+ "scene-e-ahorcados-apollo": {
+  "title": "Citizens hanged in Apollo Square",
+  "detail": "Environmental scene: Citizens hanged in Apollo Square",
+  "reveals.0.text": "Citizens hanged in Apollo Square"
+ },
+ "obj-P12-prometheus-1": {
+  "title": "Chase Fontaine.",
+  "detail": "Chase Fontaine."
+ },
+ "obj-P12-prometheus-2": {
+  "title": "Assemble the Big Daddy suit: Suit Control System, boots, suit, helmet, voice modification and 3 Pheromone Samples.",
+  "detail": "Assemble the Big Daddy suit: Suit Control System, boots, suit, helmet, voice modification and 3 Pheromone Samples."
+ },
+ "obj-P12-prometheus-3": {
+  "title": "Call a Little Sister out from a hiding place.",
+  "detail": "Call a Little Sister out from a hiding place."
+ },
+ "obj-P12-prometheus-4": {
+  "title": "Leave for Proving Grounds.",
+  "detail": "Leave for Proving Grounds."
+ },
+ "side-P12-prometheus-1": {
+  "title": "Gift for saving all 21 Little Sisters.",
+  "detail": "Gift for saving all 21 Little Sisters."
+ },
+ "warn-P12-prometheus": {
+  "title": "Point of no return",
+  "detail": "[PROBABLE] Last chance to finish audio diaries and Little Sisters before the final stretch."
+ },
+ "milestone-P12-prometheus": {
+  "title": "Complete: Point Prometheus",
+  "detail": "Check this off when you finish this stage of the game (Point Prometheus).",
+  "reveals.0.text": "The Little Sisters are conditioned children, not monsters",
+  "reveals.1.text": "Tenenbaum helped create the Little Sisters and Jack; her help is redemption",
+  "reveals.2.text": "Tenenbaum helped create the Little Sisters and Jack; her help is redemption"
+ },
+ "obj-P13-proving-1": {
+  "title": "Escort a Little Sister through three test subjects.",
+  "detail": "Escort a Little Sister through three test subjects."
+ },
+ "obj-P13-proving-2": {
+  "title": "Pick up the ADAM Harvesting Tool.",
+  "detail": "Pick up the ADAM Harvesting Tool."
+ },
+ "obj-P13-proving-3": {
+  "title": "Get ready and take the elevator up to Fontaine's lair.",
+  "detail": "Get ready and take the elevator up to Fontaine's lair."
+ },
+ "warn-P13-proving": {
+  "title": "Point of no return",
+  "detail": "[PROBABLE] There is no going back from the final elevator."
+ },
+ "milestone-P13-proving": {
+  "title": "Complete: Proving Grounds",
+  "detail": "Check this off when you finish this stage of the game (Proving Grounds)."
+ },
+ "obj-P14-lair-1": {
+  "title": "Drain Fontaine's ADAM in three phases.",
+  "detail": "Drain Fontaine's ADAM in three phases."
+ },
+ "warn-P14-lair": {
+  "title": "Point of no return",
+  "detail": "End of the game."
+ },
+ "milestone-P14-lair": {
+  "title": "Complete: Fontaine's Lair (final fight)",
+  "detail": "Check this off when you finish this stage of the game (Fontaine's Lair (final fight)).",
+  "reveals.0.text": "New information about this event.",
+  "reveals.1.text": "New information about this event."
+ },
+ "scene-r-fontaine-final": {
+  "title": "Fontaine before the fight: Jack was the closest thing to a son he ever had",
+  "detail": "Radio message: Fontaine before the fight: Jack was the closest thing to a son he ever had",
+  "reveals.0.text": "Fontaine before the fight: Jack was the closest thing to a son he ever had"
+ },
+ "milestone-P15-epilogo": {
+  "title": "Complete: Epilogue: endings",
+  "detail": "Check this off when you finish this stage of the game (Epilogue: endings).",
+  "reveals.0.text": "The consequences of each choice with the Little Sisters",
+  "reveals.1.text": "The consequences of each choice with the Little Sisters"
+ },
+ "scene-c-final": {
+  "title": "Good or bad ending (narrated by Tenenbaum)",
+  "detail": "Cutscene: Good or bad ending (narrated by Tenenbaum)",
+  "reveals.0.text": "Good or bad ending (narrated by Tenenbaum)",
+  "reveals.1.text": "Good or bad ending (narrated by Tenenbaum)"
+ }
+}

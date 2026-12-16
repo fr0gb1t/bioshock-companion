@@ -1,5 +1,6 @@
 import { lazy, useEffect } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { tr } from './i18n';
 import { useGame } from './store/useGame';
 import { Shell } from './ui/Shell';
 const Home = lazy(() => import('./views/Home').then((m) => ({ default: m.Home })));
@@ -17,20 +18,22 @@ const Setup = lazy(() => import('./views/Setup').then((m) => ({ default: m.Setup
 
 function Ready({ children }: { children: React.ReactNode }) {
   const ready = useGame((s) => s.ready);
-  return ready ? <>{children}</> : <p className="dim" style={{ padding: '2rem' }} role="status">Descendiendo a Rapture…</p>;
+  return ready ? <>{children}</> : <p className="dim" style={{ padding: '2rem' }} role="status">{tr('Descendiendo a Rapture…', 'Descending to Rapture…')}</p>;
 }
 
 function Gate({ children }: { children: React.ReactNode }) {
   const save = useGame((s) => s.activeId); const ready = useGame((s) => s.ready);
-  if (!ready) return <p className="dim" style={{ padding: '2rem' }} role="status">Descendiendo a Rapture…</p>;
+  if (!ready) return <p className="dim" style={{ padding: '2rem' }} role="status">{tr('Descendiendo a Rapture…', 'Descending to Rapture…')}</p>;
   if (!save) return <Setup />;
   return <>{children}</>;
 }
 
 export default function App() {
   useEffect(() => { void useGame.getState().init(); }, []);
+  // Cambiar de idioma vuelve a montar la interfaz: así cada texto se lee de nuevo.
+  const lang = useGame((s) => s.lang);
   return (
-    <BrowserRouter>
+    <BrowserRouter key={lang}>
       <Routes>
         <Route element={<Shell />}>
           <Route index element={<Gate><Home /></Gate>} />

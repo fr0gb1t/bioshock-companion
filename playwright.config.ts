@@ -6,7 +6,7 @@ export default defineConfig({
   timeout: 30_000,
   fullyParallel: true,
   reporter: 'list',
-  use: { baseURL: 'http://localhost:4180', trace: 'retain-on-failure' },
+  use: { baseURL: 'http://localhost:4180', trace: 'retain-on-failure', locale: 'es-ES' },
   webServer: { command: 'pnpm build && pnpm exec vite preview --port 4180 --strictPort', url: 'http://localhost:4180', reuseExistingServer: false, timeout: 120_000 },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },

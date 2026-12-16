@@ -1,3 +1,4 @@
+import { tr } from '../i18n';
 import { AnimatePresence, motion } from 'motion/react';
 import { useEffect, useRef, useState } from 'react';
 import { useGame } from '../store/useGame';
@@ -52,9 +53,9 @@ export function SealLayer() {
             <motion.div initial={{ rotateY: 90 }} animate={{ rotateY: 0 }} transition={{ delay: 0.15, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}>
               {a.iconUnlocked && shown ? <img src={a.iconUnlocked} alt="" width={96} height={96} referrerPolicy="no-referrer" /> : <div className="ach-ico ph" style={{ width: 96, height: 96 }}>✦</div>}
             </motion.div>
-            <span data-seq className="eyebrow">{head.kind === 'confirmed' ? 'Logro confirmado' : 'Requisitos cumplidos'}</span>
-            <h2 data-seq>{shown ? a.nameEn : 'Logro secreto'}</h2>
-            {head.kind === 'met' && <span data-seq className="dim">Confírmalo en Steam y márcalo como obtenido.</span>}
+            <span data-seq className="eyebrow">{head.kind === 'confirmed' ? tr('Logro confirmado', 'Achievement confirmed') : tr('Requisitos cumplidos', 'Requirements met')}</span>
+            <h2 data-seq>{shown ? a.nameEs : tr('Logro secreto', 'Secret achievement')}</h2>
+            {head.kind === 'met' && <span data-seq className="dim">{tr('Confírmalo en Steam y márcalo como obtenido.', 'Confirm it on Steam and mark it as earned.')}</span>}
           </motion.div>
         )}
       </AnimatePresence>

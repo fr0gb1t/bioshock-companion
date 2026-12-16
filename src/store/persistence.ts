@@ -1,6 +1,7 @@
 import { del, get, keys, set } from 'idb-keyval';
 import { z } from 'zod';
 import type { Save } from '../domain/types';
+import { tr } from '../i18n';
 
 export const SCHEMA_VERSION = 1;
 const PREFIX = 'save:';
@@ -43,10 +44,10 @@ const migrations: Record<number, (s: Record<string, unknown>) => Record<string, 
 export function migrate(raw: unknown): Save {
   let cur = raw as Record<string, unknown>;
   let v = typeof cur?.schemaVersion === 'number' ? cur.schemaVersion : 1;
-  if (v > SCHEMA_VERSION) throw new Error(`La partida es de una versión más nueva (${v}). Actualiza la app.`);
+  if (v > SCHEMA_VERSION) throw new Error(tr(`La partida es de una versión más nueva (${v}). Actualiza la app.`, `This save comes from a newer version (${v}). Update the app.`));
   while (v < SCHEMA_VERSION) {
     const step = migrations[v];
-    if (!step) throw new Error(`Falta migración ${v} → ${v + 1}`);
+    if (!step) throw new Error(tr(`Falta migración ${v} → ${v + 1}`, `Missing migration ${v} → ${v + 1}`));
     cur = { ...step(cur), schemaVersion: v + 1 };
     v += 1;
   }
@@ -106,12 +107,12 @@ export function exportSave(save: Save): string {
 }
 
 export function importSave(json: string, existingIds: ReadonlySet<string>): Save {
-  if (json.length > MAX_IMPORT_BYTES) throw new Error('Archivo demasiado grande');
+  if (json.length > MAX_IMPORT_BYTES) throw new Error(tr('Archivo demasiado grande', 'File is too large'));
   let data: { app?: string; exportVersion?: number; save?: unknown };
-  try { data = JSON.parse(json); } catch { throw new Error('Archivo no válido: no es JSON'); }
-  if (data.app !== 'bioshock-companion' || data.exportVersion !== 1 || !data.save) throw new Error('Archivo no válido');
+  try { data = JSON.parse(json); } catch { throw new Error(tr('Archivo no válido: no es JSON', 'Invalid file: it is not JSON')); }
+  if (data.app !== 'bioshock-companion' || data.exportVersion !== 1 || !data.save) throw new Error(tr('Archivo no válido', 'Invalid file'));
   const s = migrate(data.save);
   // Nunca pisar una partida existente: se duplica con id nuevo.
   const id = existingIds.has(s.id) ? crypto.randomUUID() : s.id;
-  return { ...s, id, name: existingIds.has(s.id) ? `${s.name} (importada)` : s.name };
+  return { ...s, id, name: existingIds.has(s.id) ? tr(`${s.name} (importada)`, `${s.name} (imported)`) : s.name };
 }

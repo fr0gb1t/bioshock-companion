@@ -320,10 +320,6 @@ const restrictionsFor = (a) => {
   return r;
 };
 const catMap = { 'historia automática': 'story', acumulativo: 'cumulative', coleccionable: 'collection', dificultad: 'difficulty', 'investigación': 'research', hackeo: 'cumulative', 'combate/azar': 'combat', 'restricción mantenida': 'restriction', 'decisión (Little Sisters)': 'decision', 'secreto/historia (oculto)': 'secret' };
-// Incompatibilidad por dificultad (una partida tiene una sola). NO VERIFICADO: si Survivor sin Vita también otorga Brass Balls.
-const HARD_ONLY = ['ACHIEVEMENT_141'];
-const SURVIVOR = ['ACHIEVEMENT_142', 'ACHIEVEMENT_200'];
-const INCOMPAT = Object.fromEntries([...HARD_ONLY.map((h) => [h, SURVIVOR]), ...SURVIVOR.map((x) => [x, [...HARD_ONLY, ...SURVIVOR.filter((y) => y !== x)]])]);
 const achievements = ach.map((a) => {
   const isLegacy = /Legacy/.test(a.group);
   return {
@@ -331,7 +327,7 @@ const achievements = ach.map((a) => {
     category: isLegacy ? 'edition-exclusive' : (catMap[a.category] ?? (/Challenge/.test(a.category) ? 'cumulative' : 'story')),
     editions: isLegacy ? ['legacy'] : ['remastered', 'legacy'],
     iconLocked: a.icon_verificado ? a.icon_locked_url : undefined, iconUnlocked: a.icon_verificado ? a.icon_unlocked_url : undefined,
-    howTo: a.description_en, requirements: reqFor(a), restrictions: restrictionsFor(a), incompatibleWith: INCOMPAT[a.api_name] ?? [],
+    howTo: a.description_en, requirements: reqFor(a), restrictions: restrictionsFor(a), incompatibleWith: [],
     missable: !!a.missable && !/^no|se repite/i.test(String(a.missable)), bestMoment: a.recommended_timing ?? '', spoilerLevel: a.hidden || /Atlas|Ryan|Fontaine|Mind Control|Cohen/.test(a.name_en + a.description_en) ? 2 : 0,
     globalPercent: a.percent_global ?? undefined, sources: srcIds(a.sources), verification: a.icon_verificado ? 'verified' : 'probable',
     note: a.name_es_nota,

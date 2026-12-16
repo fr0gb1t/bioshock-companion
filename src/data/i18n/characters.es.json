@@ -1,0 +1,30 @@
+{
+ "CH-fontaine": {
+  "note": "Puede mencionarse antes en alguna entrada de diario. [NO VERIFICADO]"
+ },
+ "CH-steve-barker": {
+  "facts.0.text": "Autor de una entrada de diario en Bienvenido a Rapture."
+ },
+ "CH-peach-wilkins": {
+  "facts.0.text": "Antiguo contrabandista de Fontaine; controla Pescaderías Fontaine."
+ },
+ "CH-langford": {
+  "facts.0.text": "Botánica de Arcadia; creadora del Vector Lázaro."
+ },
+ "CH-sonnekalb": {
+  "facts.0.text": "Autor de una entrada de diario en Arcadia."
+ },
+ "CH-tashu-denu": {
+  "facts.0.text": "Apicultora de Feria agrícola.",
+  "nameEs": "Tasha Denu"
+ },
+ "CH-pierre-gobbi": {
+  "facts.0.text": "Bodeguero de Feria agrícola."
+ },
+ "CH-milonakis": {
+  "facts.0.text": "Autor de una entrada de diario en Fort Frolic."
+ },
+ "CH-big-daddies": {
+  "nameEs": "Big Daddies (Rosie, Gorila, Élite)"
+ }
+}

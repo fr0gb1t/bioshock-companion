@@ -1,3 +1,4 @@
+import { tr } from '../i18n';
 import { AnimatePresence, motion } from 'motion/react';
 import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
@@ -9,7 +10,7 @@ import { useView } from '../ui/useView';
 /** Red de relaciones: disposición determinista en anillo (orden de fase) con nodos que aparecen al descubrirse. */
 export function Network() {
   const v = useView(); const nav = useNavigate(); const calm = typeof document !== 'undefined' && (document.documentElement.dataset.fx === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches); const [hover, setHover] = useState<string | null>(null);
-  const touch = useMedia(NARROW) || useMedia(NO_HOVER); const [open, setOpen] = useState<string | null>(null);
+  const narrow = useMedia(NARROW); const noHover = useMedia(NO_HOVER); const touch = narrow || noHover; const [open, setOpen] = useState<string | null>(null);
   const chars = useMemo(() => (v ? visibleCharacters(v.cat.characters, v.ctx) : []), [v]);
   const rels = useMemo(() => (v ? visibleRelations(v.cat.relations, new Set(chars.map((c) => c.id)), v.ctx) : []), [v, chars]);
   if (!v) return null;
@@ -17,21 +18,21 @@ export function Network() {
     const byId = new Map(chars.map((c) => [c.id, c]));
     return (
       <>
-        <h1>Red de relaciones</h1>
-        <p className="lede">Toca un personaje para ver con quién se relaciona. La red se construye con tu partida y respeta el modo de spoilers.</p>
+        <h1>{tr('Red de relaciones', 'Relationship web')}</h1>
+        <p className="lede">{tr('Toca un personaje para ver con quién se relaciona. La red se construye con tu partida y respeta el modo de spoilers.', 'Tap a character to see who they are linked to. The web is built from your playthrough and respects the spoiler mode.')}</p>
         <ul className="net-list" style={{ padding: 0, margin: 0, listStyle: 'none' }}>
           {[...chars].sort((a, b) => a.safePhase - b.safePhase).map((c) => {
             const mine = rels.filter((r) => r.from === c.id || r.to === c.id); const isOpen = open === c.id;
             return (
               <li key={c.id} className="net-item">
                 <button type="button" className="net-head" aria-expanded={isOpen} aria-controls={`net-${c.id}`} onClick={() => setOpen(isOpen ? null : c.id)}>
-                  <span>{c.nameEs}</span><Chip>{mine.length} {mine.length === 1 ? 'vínculo' : 'vínculos'}</Chip>
+                  <span>{c.nameEs}</span><Chip>{mine.length} {mine.length === 1 ? tr('vínculo', 'link') : tr('vínculos', 'links')}</Chip>
                 </button>
                 {isOpen && (
                   <div id={`net-${c.id}`} className="net-body stack">
-                    {mine.length === 0 ? <p className="dim" style={{ margin: 0 }}>Aún no se conocen vínculos.</p> : (
+                    {mine.length === 0 ? <p className="dim" style={{ margin: 0 }}>{tr('Aún no se conocen vínculos.', 'No known links yet.')}</p> : (
                       <ul style={{ margin: 0, paddingLeft: '1.1rem' }}>{mine.map((r) => { const other = byId.get(r.from === c.id ? r.to : r.from); return <li key={r.id}>{r.label}{other ? <> — <b>{other.nameEs}</b></> : null}</li>; })}</ul>)}
-                    <Link className="btn" to={`/personajes?c=${c.id}`}>Ver ficha</Link>
+                    <Link className="btn" to={`/personajes?c=${c.id}`}>{tr('Ver ficha', 'View profile')}</Link>
                   </div>)}
               </li>);
           })}
@@ -44,11 +45,11 @@ export function Network() {
   const pos = new Map(sorted.map((c, i) => { const ring = i % 2 === 0 ? 1 : 0.68; const ang = (i / Math.max(sorted.length, 1)) * Math.PI * 2 - Math.PI / 2; return [c.id, { x: cx + Math.cos(ang) * 400 * ring, y: cy + Math.sin(ang) * 250 * ring }]; }));
   return (
     <>
-      <h1>Red de relaciones</h1>
-      <p className="lede">Personajes y vínculos descubiertos hasta ahora. La red se construye con tu partida y respeta el modo de spoilers.</p>
-      {chars.length === 0 ? <Plate><p className="voice">La red está vacía. Descubre personajes para que aparezcan.</p></Plate> : (
+      <h1>{tr('Red de relaciones', 'Relationship web')}</h1>
+      <p className="lede">{tr('Personajes y vínculos descubiertos hasta ahora. La red se construye con tu partida y respeta el modo de spoilers.', 'Characters and links discovered so far. The web is built from your playthrough and respects the spoiler mode.')}</p>
+      {chars.length === 0 ? <Plate><p className="voice">{tr('La red está vacía. Descubre personajes para que aparezcan.', 'The web is empty. Discover characters to make them appear.')}</p></Plate> : (
         <Plate flat className="cover">
-          <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label="Red de relaciones entre personajes" style={{ width: '100%', height: 'auto', maxHeight: '70vh' }}>
+          <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label={tr('Red de relaciones entre personajes', 'Web of relationships between characters')} style={{ width: '100%', height: 'auto', maxHeight: '70vh' }}>
             <AnimatePresence>
               {rels.map((r) => { const a = pos.get(r.from)!, b = pos.get(r.to)!; const on = hover === r.from || hover === r.to; return (
                 <motion.g key={r.id} initial={{ opacity: 0 }} animate={{ opacity: hover && !on ? 0.12 : 0.9 }} exit={{ opacity: 0 }}>
