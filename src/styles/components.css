@@ -94,3 +94,5 @@ input:focus, select:focus { border-color: var(--brass-hi); outline: none; box-sh
 .stop-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
 .stop-list li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.6rem; align-items: start; overflow-wrap: anywhere; }
 .stop-list li.done b { text-decoration: line-through; }
+.brake { position: fixed; inset: 0; margin: auto; width: min(100% - 2rem, 560px); height: fit-content; max-height: 80dvh; overflow-y: auto; background: var(--abyss-1); color: var(--paper); z-index: 45; }
+.brake::backdrop { background: rgb(2 8 12 / 0.82); }

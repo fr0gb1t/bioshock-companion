@@ -1,17 +1,17 @@
 import { LayoutGroup, motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { eventTitle } from '../engine/select';
-import { useGame } from '../store/useGame';
 import { Chip, Meter, Plate } from '../ui/kit';
 import { atRiskItems, exitRisk, lostNow, currentLevel, levelObjectives, levelProgress, nextObjectives, overall, recent } from '../ui/stats';
 import { useView } from '../ui/useView';
 import { collectibleVisibility, maskedName } from '../engine/select';
 import { evaluatePlan } from '../engine/plan';
 import { habitsFor } from './Habits';
+import { useBrake } from '../ui/useBrake';
 import { StopAlerts } from '../ui/StopAlerts';
 
 export function Home() {
-  const v = useView(); const { setCurrentLevel, toggle } = useGame.getState();
+  const v = useView(); const { mark, goTo, brake } = useBrake(v);
   if (!v) return null;
   const lvl = currentLevel(v); const prog = levelProgress(v, lvl.id); const o = overall(v);
   const next = nextObjectives(v, 4); const risk = atRiskItems(v); const habits = habitsFor(v).filter((x) => !x.p.complete).slice(0, 4); const leaving = exitRisk(v); const lost = lostNow(v); const rec = recent(v, 5);
@@ -28,7 +28,7 @@ export function Home() {
           <span className="eyebrow">¿Dónde estoy?</span>
           <h2>{lvl.nameEs}</h2>
           <label className="row" style={{ marginTop: '0.6rem' }}><span className="dim">Cambiar nivel</span>
-            <select value={lvl.id} onChange={(e) => setCurrentLevel(e.target.value)} aria-label="Nivel actual">
+            <select value={lvl.id} onChange={(e) => goTo(e.target.value)} aria-label="Nivel actual">
               {v.cat.levels.filter((l) => v.ctx.mode === 'unrestricted' || l.order <= Math.max(v.ctx.phase, 1) + 1 || l.id === lvl.id).map((l) => <option key={l.id} value={l.id}>{l.order}. {l.nameEs}</option>)}
             </select></label>
           <p className="dim" style={{ marginTop: '0.6rem' }}>{lvl.returnable === 'no' ? 'No se puede volver tras completarlo.' : 'Se puede volver más adelante.'}</p>
@@ -38,7 +38,7 @@ export function Home() {
           {next.length === 0 ? <p className="dim">No hay objetivos principales pendientes aquí. Revisa la <Link to="/guia">guía</Link>.</p> :
             <div className="stack" style={{ marginTop: '0.5rem' }}>{next.map((x) => (
               <motion.div layout key={x.id} className="row" style={{ alignItems: 'flex-start' }}>
-                <button className="btn" onClick={() => toggle('objective', x.id, true)}>Hecho</button><span style={{ flex: 1 }}>{x.title}</span></motion.div>))}</div>}
+                <button className="btn" onClick={() => mark(x.id, true)}>Hecho</button><span style={{ flex: 1 }}>{x.title}</span></motion.div>))}</div>}
         </Plate>
         <Plate>
           <span className="eyebrow">¿Qué me falta en esta zona?</span>
@@ -80,6 +80,7 @@ export function Home() {
             <ul style={{ paddingLeft: '1.1rem' }}>{rec.map((r) => { const e = v.cat.events.find((x) => x.id === r.eventId)!; return <motion.li layout key={r.eventId}><Link to={`/cronologia?e=${e.id}`}>{eventTitle(e, v.ctx)}</Link></motion.li>; })}</ul>}
         </Plate>
       </div>
+      {brake}
     </LayoutGroup>
   );
 }

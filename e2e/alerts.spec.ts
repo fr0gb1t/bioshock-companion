@@ -31,3 +31,29 @@ for (const [w, h] of [[390, 844], [1920, 1080]] as const) {
     if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/stop-${w}-${info.project.name}.png` });
   });
 }
+
+test('la guía frena en el móvil antes de dejar cosas atrás', async ({ page }, info) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  await page.getByRole('button', { name: /comenzar partida/i }).click();
+  await expect.poll(() => stored(page, 'welcome-to-rapture')).toBe(true);
+  await page.goto('/guia');
+  const gate = page.getByTestId('gate-kashmir-stairs');
+  await expect(gate).toContainText(/cuidado/i);
+  await gate.scrollIntoViewIfNeeded();
+  if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/gate-${info.project.name}.png` });
+  await page.getByRole('checkbox', { name: /neptune's bounty para ayudar/i }).click();
+  const dialog = page.getByRole('alertdialog');
+  await expect(dialog).toBeVisible();
+  await dialog.getByRole('button', { name: /ver cuáles/i }).click();
+  await expect(dialog).toContainText(/atril de la anfitriona/i);
+  const res = await new AxeBuilder({ page }).include('.brake').withRules(['color-contrast']).analyze();
+  expect(res.violations.flatMap((v) => v.nodes.map((n) => n.target.join(' ')))).toEqual([]);
+  const box = (await page.locator('.brake').boundingBox())!;
+  expect(box.x).toBeGreaterThanOrEqual(0);
+  expect(box.x + box.width).toBeLessThanOrEqual(390);
+  if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/brake-${info.project.name}.png` });
+  await dialog.getByRole('button', { name: /volver a buscarlos/i }).click();
+  await expect(dialog).toBeHidden();
+  await expect(page.getByRole('checkbox', { name: /neptune's bounty para ayudar/i })).toHaveAttribute('aria-checked', 'false');
+});

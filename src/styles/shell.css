@@ -69,3 +69,17 @@ html[data-fx='off'] .ambient::after, html[data-fx='low'] .ambient::after { anima
 .sheet-link svg { width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 1.4; }
 .sheet-link[aria-current='page'] { color: var(--ink); background: var(--brass); border-color: var(--brass-hi); }
 @media (hover: hover) { .sheet-link:hover { color: var(--brass-hi); border-color: var(--brass); } }
+
+/* Pantalla completa (notch, hora y barra de inicio del teléfono): env() vale 0 en un navegador normal. */
+.app { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); box-sizing: border-box; }
+.topbar { padding-top: calc(0.6rem + env(safe-area-inset-top)); }
+.rail { padding-top: calc(0.75rem + env(safe-area-inset-top)); }
+@media (max-width: 720px) {
+  .topbar { padding-top: calc(0.4rem + env(safe-area-inset-top)); }
+  .rail { padding-top: 0; }
+}
+/* En iOS instalado, 100dvh puede dejar una franja abajo; 100vh cubre toda la pantalla. */
+@media (display-mode: standalone) { .app { height: 100vh; } }
+@media (display-mode: standalone) and (min-width: 721px) { .main { height: 100vh; } }
+/* Sin barra superior (modo compacto) la página es lo primero: necesita el margen de la hora y el notch. */
+.main > .page:first-child { padding-top: calc(var(--pad) + env(safe-area-inset-top)); }

@@ -118,3 +118,5 @@ Alcance: axe y las pruebas de hover cubren texto en reposo y hover de botones. N
 - Puntos definidos en `src/data/checkpoints.ts`: Kashmir Restaurant (Welcome to Rapture) y dos en Rapture Central Control.
 - Fuentes: resúmenes de búsqueda de las guías enlazadas; las páginas no se pudieron abrir (403/402/429). Kashmir además por el reporte de un jugador. Marcados como «probable», sin contrastar en el juego.
 - En el resto de niveles no hay puntos intermedios documentados: la tarjeta lo dice en lugar de inventarlos.
+- Freno: la Guía avisa justo antes del objetivo que cruza el punto (sin nombres si las alertas están apagadas), y marcar avance o cambiar de nivel con cosas pendientes pide confirmación.
+- Pantalla completa en iOS: manifiesto, iconos, metadatos y márgenes de área segura. No probado en un iPhone real ni en WebKit.

@@ -1,10 +1,12 @@
-import { StopAlerts } from '../ui/StopAlerts';
+import { Fragment } from 'react';
+import { checkpointsFor } from '../engine/checkpoints';
+import { AlertSwitch, InlineGate, StopAlerts } from '../ui/StopAlerts';
+import { useBrake } from '../ui/useBrake';
 import { LayoutGroup, motion } from 'motion/react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import type { Objective } from '../domain/types';
 import { collectibleVisibility, eventTitle, maskedName } from '../engine/select';
-import { useGame } from '../store/useGame';
 import { ItemRow, categoryLabel } from '../ui/ItemRow';
 import { Check, Chip, Meter, Plate, Reveal } from '../ui/kit';
 import { currentLevel, levelItems, levelObjectives, levelProgress, lostIds } from '../ui/stats';
@@ -12,11 +14,10 @@ import { useView } from '../ui/useView';
 
 const pad = (n: number) => String(n).padStart(2, '0');
 
-function ObjRow({ o, done, hideSideDetail }: { o: Objective; done: boolean; hideSideDetail: boolean }) {
-  const toggle = useGame((s) => s.toggle);
+function ObjRow({ o, done, hideSideDetail, onMark }: { o: Objective; done: boolean; hideSideDetail: boolean; onMark: (id: string, on: boolean) => void }) {
   return (
     <motion.li layout className={`item ${done ? 'done' : ''}`} style={{ listStyle: 'none' }}>
-      <Check checked={done} onChange={(on) => toggle('objective', o.id, on)} label={o.title} />
+      <Check checked={done} onChange={(on) => onMark(o.id, on)} label={o.title} />
       <div><div className="t">{o.title}</div>{o.detail && o.detail !== o.title && (o.kind !== 'side' || !hideSideDetail) && <div className="m">{o.detail}</div>}</div>
       <Chip tone={o.kind === 'side' ? '' : o.kind === 'warning' ? 'warn' : 'good'}>{{ main: 'principal', side: 'secundario', warning: 'aviso', decision: 'decisión' }[o.kind]}</Chip>
     </motion.li>
@@ -24,8 +25,9 @@ function ObjRow({ o, done, hideSideDetail }: { o: Objective; done: boolean; hide
 }
 
 export function Guide() {
-  const v = useView(); const setLevel = useGame((s) => s.setCurrentLevel); const toggle = useGame((s) => s.toggle);
+  const v = useView(); 
   const [sel, setSel] = useState<string | null>(null);
+  const { mark, goTo, brake } = useBrake(v);
   if (!v) return null;
   const reach = Math.max(v.ctx.phase, 1);
   const unrestricted = v.save.config.spoilers === 'unrestricted';
@@ -57,9 +59,9 @@ export function Guide() {
       <div className="stack" key={lvl.id}>
         <div className="row" style={{ justifyContent: 'space-between' }}>
           <div><span className="eyebrow">Nivel {lvl.order}</span><h1>{lvl.nameEs}</h1></div>
-          <button className="btn" disabled={v.save.currentLevelId === lvl.id} onClick={() => setLevel(lvl.id)}>{v.save.currentLevelId === lvl.id ? 'Estás aquí' : 'Estoy aquí'}</button>
+          <button className="btn" disabled={v.save.currentLevelId === lvl.id} onClick={() => goTo(lvl.id)}>{v.save.currentLevelId === lvl.id ? 'Estás aquí' : 'Estoy aquí'}</button>
         </div>
-        {v.save.currentLevelId === lvl.id && <StopAlerts />}
+        {checkpointsFor(lvl.id).length > 0 ? <AlertSwitch on={v.save.config.alerts === true} /> : v.save.currentLevelId === lvl.id && <StopAlerts />}
         <Plate fan>
           <h2>Antes de comenzar</h2>
           <p className="dim">{lvl.returnable === 'no' ? '⚠ ' + (lvl.noReturnNote ?? 'No se puede volver tras completarlo.') : 'Podrás volver a este nivel más adelante.'}</p>
@@ -69,7 +71,13 @@ export function Guide() {
         </Plate>
         <Plate flat>
           <h2>Durante el nivel</h2>
-          <LayoutGroup><ul style={{ padding: 0, margin: 0 }}>{mains.map((o) => <ObjRow hideSideDetail={v.ctx.mode === 'discovery'} key={o.id} o={o} done={v.ctx.done.has(`objective:${o.id}`)} />)}</ul></LayoutGroup>
+          <LayoutGroup><ul style={{ padding: 0, margin: 0 }}>{mains.map((o) => (
+            <Fragment key={o.id}>
+              {checkpointsFor(lvl.id).filter((cp) => cp.beforeObjective === o.id).map((cp) => <li key={cp.id} style={{ listStyle: 'none', margin: '0.6rem 0' }}><InlineGate cp={cp} v={v} /></li>)}
+              <ObjRow onMark={mark} hideSideDetail={v.ctx.mode === 'discovery'} o={o} done={v.ctx.done.has(`objective:${o.id}`)} />
+            </Fragment>
+          ))}
+          {checkpointsFor(lvl.id).filter((cp) => !mains.some((o) => o.id === cp.beforeObjective)).map((cp) => <li key={cp.id} style={{ listStyle: 'none', margin: '0.6rem 0' }}><InlineGate cp={cp} v={v} /></li>)}</ul></LayoutGroup>
           {items.length > 0 && <><div className="eyebrow" style={{ marginTop: '1rem' }}>Coleccionables y acciones ({prog.picked}/{prog.total})</div>
             <LayoutGroup><ul style={{ padding: 0, margin: 0 }}>{items.map((c) => <ItemRow key={c.id} c={c} v={v} />)}</ul></LayoutGroup></>}
         </Plate>
@@ -84,7 +92,7 @@ export function Guide() {
         {milestone && (
           <Plate flat>
             <h2>Al completar el nivel</h2>
-            <div className="row"><Check checked={done} onChange={(on) => toggle('objective', milestone.id, on)} label="Nivel completado" /><span>{done ? 'Nivel completado' : 'Marcar nivel como completado'}</span></div>
+            <div className="row"><Check checked={done} onChange={(on) => mark(milestone.id, on)} label="Nivel completado" /><span>{done ? 'Nivel completado' : 'Marcar nivel como completado'}</span></div>
             <p className="dim" style={{ fontSize: '0.85rem' }}>Completar el nivel no marca sus coleccionables como obtenidos.</p>
             <Reveal open={done}>
               <div className="stack">
@@ -96,6 +104,7 @@ export function Guide() {
           </Plate>
         )}
       </div>
+      {brake}
     </div>
   );
 }

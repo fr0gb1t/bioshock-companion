@@ -34,12 +34,18 @@ describe('checkpoint logic', () => {
   });
   it('treats a later checkpoint as proof that the earlier one was passed', () => {
     const [vent, office] = checkpointsFor('rapture-central-control');
-    expect(isPassed(vent!, new Set([`checkpoint:${office!.id}`]))).toBe(true);
-    expect(isPassed(office!, new Set([`checkpoint:${vent!.id}`]))).toBe(false);
+    expect(isPassed(catalog, vent!, new Set([`checkpoint:${office!.id}`]))).toBe(true);
+    expect(isPassed(catalog, office!, new Set([`checkpoint:${vent!.id}`]))).toBe(false);
+  });
+  it('counts an objective from the other side as having passed', () => {
+    expect(isPassed(catalog, kashmir, new Set(['objective:obj-P01-welcome-4']))).toBe(true);
+    expect(isPassed(catalog, kashmir, new Set(['objective:obj-P01-welcome-3']))).toBe(false);
+    const office = checkpointsFor('rapture-central-control')[1]!;
+    expect(isPassed(catalog, office, new Set(['objective:obj-P09-rcc-2']))).toBe(false);
   });
   it('reports the unpicked items once passed', () => {
     const done = new Set([`checkpoint:${kashmir.id}`]);
-    expect(isPassed(kashmir, done)).toBe(true);
+    expect(isPassed(catalog, kashmir, done)).toBe(true);
     const picked = (c: { id: string }) => c.id === 'newspaper-rapture-seeks-residents';
     const missed = missedAtCheckpoints(catalog, done, picked, 'legacy').map((c) => c.id);
     expect(missed).toContain('diary-hole-in-bathroom-wall');

@@ -7,6 +7,8 @@ export interface Checkpoint {
   levelId: string;
   /** Acción tras la cual ya no se puede volver; se lee como «STOP antes de …». */
   before: string;
+  /** Objetivo de la guía que ya queda al otro lado: el aviso va justo antes y marcarlo pide confirmación. */
+  beforeObjective: string;
   itemIds: readonly string[];
   /** Ubicación en español cuando la del catálogo está en inglés. */
   where?: Readonly<Record<string, string>>;
@@ -18,6 +20,7 @@ export interface Checkpoint {
 export const CHECKPOINTS: readonly Checkpoint[] = [
   {
     id: 'kashmir-stairs',
+    beforeObjective: 'obj-P01-welcome-4',
     levelId: 'welcome-to-rapture',
     before: 'bajar las escaleras del Kashmir Restaurant hacia el teatro',
     itemIds: ['newspaper-rapture-seeks-residents', 'journal-winston-hoffner', 'diary-new-year-s-eve-alone', 'diary-hole-in-bathroom-wall'],
@@ -31,6 +34,7 @@ export const CHECKPOINTS: readonly Checkpoint[] = [
   },
   {
     id: 'rcc-vent',
+    beforeObjective: 'obj-P09-rcc-2',
     levelId: 'rapture-central-control',
     before: 'meterte por el conducto de ventilación',
     itemIds: ['diary-the-vita-chamber'],
@@ -41,8 +45,9 @@ export const CHECKPOINTS: readonly Checkpoint[] = [
   },
   {
     id: 'rcc-office',
+    beforeObjective: 'obj-P09-rcc-3',
     levelId: 'rapture-central-control',
-    before: 'entrar en la oficina de Ryan',
+    before: 'enfrentarte a Ryan',
     itemIds: ['diary-mind-control-test', 'diary-baby-status'],
     where: {
       'diary-mind-control-test': 'Tras salir del conducto y dejarte caer, en una mesa bajo el mural de Ryan.',
@@ -50,6 +55,6 @@ export const CHECKPOINTS: readonly Checkpoint[] = [
     },
     sources: ['S-PST-DIARIES', 'S-BRW-BEGINNER'],
     verification: 'probable',
-    note: 'Al entrar, la puerta se cierra detrás de ti.',
+    note: 'Recoge ambos en la sala del tablón, antes de ir a por Ryan.',
   },
 ];
