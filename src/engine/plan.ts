@@ -23,11 +23,13 @@ export function evaluatePlan(achievements: readonly Achievement[], cfg: GameConf
         if (!difficultyAtLeast(cfg.difficulty, r.value) && r.value !== 'survivor') {
           return { id: a.id, reach: 'excluded', reason: `Requiere dificultad ${r.value}; elegiste ${cfg.difficulty}.` };
         }
-        if (r.value === 'survivor') {
+        if (r.value === 'survivor' && cfg.difficulty !== 'survivor') {
           return { id: a.id, reach: 'needs-action', reason: 'Requiere Survivor: no cabe en una partida en Hard (verificado: no se puede subir al final).' };
         }
         if (cfg.difficulty !== r.value && r.value === 'hard') {
-          return { id: a.id, reach: 'excluded', reason: 'Brass Balls pide Hard; tu partida usa otra dificultad.' };
+          return { id: a.id, reach: 'excluded', reason: cfg.difficulty === 'survivor'
+            ? 'Pide Hard. NO VERIFICADO: no se sabe si completarlo en Survivor también lo otorga; hasta confirmarlo, cuenta como partida aparte en Hard.'
+            : 'Brass Balls pide Hard; tu partida usa otra dificultad.' };
         }
       }
       if (r.kind === 'vita' && !cfg.disableVitaChambers) return { id: a.id, reach: 'needs-action', reason: 'Desactiva las Vita-Cámaras para esta partida.' };

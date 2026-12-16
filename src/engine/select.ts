@@ -69,6 +69,6 @@ export const maskedName = (c: Collectible): string =>
   c.category === 'audio-diary' ? `Diario de audio${c.order ? ` n.º ${c.order}` : ''}` : 'Elemento sin descubrir';
 
 export function configSummary(cfg: GameConfig): string {
-  const d = { easy: 'Fácil', medium: 'Medio', hard: 'Difícil' }[cfg.difficulty];
+  const d = { easy: 'Fácil', medium: 'Medio', hard: 'Difícil', survivor: 'Survivor' }[cfg.difficulty];
   return `${d} · ${cfg.disableVitaChambers ? 'sin Vita-Cámaras' : 'con Vita-Cámaras'}${cfg.wrenchOnly ? ' · solo llave' : ''}`;
 }

@@ -69,3 +69,30 @@ describe('plan evaluator', () => {
     expect(plan.items.find((i) => i.id === savior.id)?.reach).toBe('excluded');
   });
 });
+
+describe('Survivor difficulty', () => {
+  const survivor = { ...base, config: { ...base.config, difficulty: 'survivor' as const, disableVitaChambers: true } };
+  const byName = (n: string) => catalog.achievements.find((a) => a.nameEn === n)!;
+  const state = (save: Save, n: string) => deriveAll(save, catalog).achievements.get(byName(n).id)?.state;
+
+  it('Survivor achievements are reachable in a Survivor run and compromised in a Hard run', () => {
+    const plan = evaluatePlan(catalog.achievements, survivor.config);
+    expect(plan.items.find((i) => i.id === byName('I Chose the Impossible').id)?.reach).toBe('reachable');
+    expect(plan.items.find((i) => i.id === byName('A Man Chooses').id)?.reach).toBe('reachable');
+    expect(state(base, 'A Man Chooses')).toBe('compromised');
+    expect(state(survivor, 'A Man Chooses')).not.toBe('compromised');
+  });
+
+  it('Brass Balls under Survivor is flagged as unverified, never silently reachable', () => {
+    const plan = evaluatePlan(catalog.achievements, survivor.config);
+    const item = plan.items.find((i) => i.id === byName('Brass Balls').id)!;
+    expect(item.reach).not.toBe('reachable');
+    expect(item.reason).toMatch(/NO VERIFICADO/);
+    expect(state(survivor, 'Brass Balls')).toBe('at-risk');
+  });
+
+  it('Survivor is not available in the original edition (no achievement for it there)', () => {
+    const original = evaluatePlan(catalog.achievements, { ...survivor.config, edition: 'original' });
+    expect(original.items.some((i) => i.id === byName('A Man Chooses').id)).toBe(false);
+  });
+});

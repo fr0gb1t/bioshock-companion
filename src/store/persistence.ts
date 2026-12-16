@@ -18,7 +18,7 @@ const logEntry = z.object({
 
 const config = z.object({
   edition: z.enum(['original', 'remastered', 'legacy']),
-  difficulty: z.enum(['easy', 'medium', 'hard']),
+  difficulty: z.enum(['easy', 'medium', 'hard', 'survivor']),
   goal: z.enum(['max-efficiency', 'completionist', 'story', 'custom']),
   disableVitaChambers: z.boolean(), wrenchOnly: z.boolean(), noPlasmids: z.boolean(),
   littleSisters: z.enum(['rescue', 'harvest', 'mixed']),

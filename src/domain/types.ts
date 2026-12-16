@@ -1,7 +1,7 @@
 /** Entidades tipadas del dominio. Los datos viven en src/data/*.json; el progreso del jugador, en IndexedDB. */
 
 export type EditionId = 'original' | 'remastered' | 'legacy';
-export type Difficulty = 'easy' | 'medium' | 'hard';
+export type Difficulty = 'easy' | 'medium' | 'hard' | 'survivor';
 export type SpoilerMode = 'discovery' | 'completionist' | 'unrestricted';
 export type Certainty = 'exact' | 'approximate' | 'interval' | 'relative' | 'unknown';
 export type Verification = 'verified' | 'probable' | 'unverified';

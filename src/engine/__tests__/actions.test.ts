@@ -35,6 +35,8 @@ describe('actions (undo/redo)', () => {
     expect(difficultyAtLeast('hard', 'medium')).toBe(true);
     expect(difficultyAtLeast('easy', 'hard')).toBe(false);
     expect(difficultyAtLeast('hard', 'survivor')).toBe(false);
+    expect(difficultyAtLeast('survivor', 'survivor')).toBe(true);
+    expect(difficultyAtLeast('survivor', 'medium')).toBe(true);
   });
 
   it('empty catalog derives cleanly', () => {

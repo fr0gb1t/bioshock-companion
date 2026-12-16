@@ -56,6 +56,28 @@ describe('Setup form', () => {
   });
 });
 
+describe('Setup: Survivor difficulty', () => {
+  beforeEach(() => useGame.setState({ catalog, saves: [], activeId: null, ready: true, error: null, unlockQueue: [] }));
+
+  it('can be chosen from the start in Legacy and is saved', async () => {
+    wrap(<Setup />);
+    fireEvent.click(screen.getByRole('button', { name: /^legacy 2026$/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^survivor$/i }));
+    fireEvent.click(screen.getByRole('button', { name: /comenzar partida/i }));
+    await waitFor(() => expect(useGame.getState().saves.length).toBe(1));
+    expect(useGame.getState().saves[0]!.config.difficulty).toBe('survivor');
+  });
+
+  it('is not offered in the original edition and falls back to Hard when switching to it', () => {
+    wrap(<Setup />);
+    fireEvent.click(screen.getByRole('button', { name: /^legacy 2026$/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^survivor$/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^original 2007$/i }));
+    expect(screen.queryByRole('button', { name: /^survivor$/i })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /^difícil$/i })).toHaveAttribute('aria-pressed', 'true');
+  });
+});
+
 describe('Achievements view', () => {
   it('expands a revealed achievement and filters', () => {
     load(fresh({ spoilers: 'unrestricted' }));

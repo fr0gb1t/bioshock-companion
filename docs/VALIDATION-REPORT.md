@@ -103,3 +103,10 @@ Alcance: axe y las pruebas de hover cubren texto en reposo y hover de botones. N
 - **Pruebas** (`e2e/mobile.spec.ts`, 360 y 390 px): sin elementos fuera del viewport en las 11 rutas y en el asistente, barra inferior sin desplazamiento, zonas táctiles ≥ 44 px, hoja «Más», lista de la Red. Con el CSS anterior fallan 6 de 10.
 - **No cubierto:** dispositivos reales (iOS/Safari) y orientación horizontal; las pruebas usan emulación táctil de Chromium.
 - Totales: 184 unitarias y 88 end-to-end (44 por navegador).
+
+## Dificultad Survivor (diciembre 2026)
+
+- `Difficulty` ahora es `easy | medium | hard | survivor` (esquema de guardado incluido; las partidas anteriores siguen siendo válidas). Se puede elegir al crear la partida en Remastered y Legacy; en la edición original no se ofrece (sus logros de Survivor solo existen en las otras dos) y, si cambias a ella, la dificultad vuelve a Difícil.
+- En una partida Survivor, *I Chose the Impossible* y *A Man Chooses* pasan a alcanzables; en Hard siguen comprometidos.
+- **Sin verificar:** si completar en Survivor también otorga *Brass Balls* (que pide Hard). Se marca «en riesgo» con el aviso «NO VERIFICADO» en lugar de darlo por alcanzable (ver `docs/UNCERTAINTIES.md`).
+- **Sin verificar:** si Survivor está disponible desde el primer momento en el juego. El asistente lo permite al crear la partida porque lo indica el propio jugador; no encontré una fuente en el catálogo que lo confirme.
