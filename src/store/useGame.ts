@@ -151,6 +151,7 @@ export const useGame = create<GameState>((set, get) => {
     async importJson(json) {
       const imported = importSave(json, new Set(get().saves.map((x) => x.id)));
       await saveStore.put(imported);
+      localStorage.setItem('bioshock:active', imported.id);
       set((st) => ({ saves: [imported, ...st.saves], activeId: imported.id }));
     },
     shiftUnlock() { set((st) => ({ unlockQueue: st.unlockQueue.slice(1) })); },

@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import type { GameConfig } from '../domain/types';
 import { evaluatePlan, PROFILES } from '../engine/plan';
 import { useGame, DEFAULT_CONFIG } from '../store/useGame';
+import { ImportSave } from '../ui/ImportSave';
 import { Chip, Plate, Seg, Toggle } from '../ui/kit';
 
 export function PlanPanel({ cfg }: { cfg: GameConfig }) {
@@ -47,6 +48,10 @@ export function Setup({ onDone }: { onDone?: () => void }) {
     <div style={{ maxWidth: '100%' }}>
       <h1>Nueva partida</h1>
       <p className="lede">Elige cómo quieres jugar. Verás al instante qué logros siguen alcanzables. Puedes cambiarlo después sin perder progreso.</p>
+      <div className="row" style={{ marginBottom: '1rem' }}>
+        <span className="dim">¿Ya tienes una partida guardada?</span>
+        <ImportSave label="Importar partida" onImported={() => { onDone?.(); nav('/'); }} />
+      </div>
       <div className="split">
         <div className="stack">
           <Plate flat><label className="stack"><span className="eyebrow">Nombre</span><input type="text" value={name} onChange={(e) => setName(e.target.value)} maxLength={60} /></label></Plate>

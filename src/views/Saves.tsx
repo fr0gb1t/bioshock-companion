@@ -1,6 +1,7 @@
-import { useRef, useState } from 'react';
+import { useState } from 'react';
 import { exportSave, saveStore } from '../store/persistence';
 import { useGame } from '../store/useGame';
+import { ImportSave } from '../ui/ImportSave';
 import { Chip, Plate, Reveal } from '../ui/kit';
 import { useView } from '../ui/useView';
 import { ConfigForm, PlanPanel, Setup } from './Setup';
@@ -9,10 +10,9 @@ import type { Save } from '../domain/types';
 const download = (name: string, text: string) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
 
 export function Saves() {
-  const g = useGame(); const v = useView(); const file = useRef<HTMLInputElement>(null);
+  const g = useGame(); const v = useView();
   const [creating, setCreating] = useState(false); const [msg, setMsg] = useState(''); const [confirmReset, setConfirmReset] = useState(false);
   const [backups, setBackups] = useState<{ key: string; save: Save }[]>([]);
-  const imp = async (f: File | undefined) => { if (!f) return; try { await g.importJson(await f.text()); setMsg('Partida importada.'); } catch (e) { setMsg(`No se pudo importar: ${(e as Error).message}`); } };
   if (creating || g.saves.length === 0) return <Setup onDone={() => setCreating(false)} />;
   const s = v?.save;
   return (
@@ -21,8 +21,7 @@ export function Saves() {
       <p className="lede">Todo se guarda en tu navegador. Exporta un archivo para llevarlo a otro dispositivo o dominio.</p>
       <div className="row" style={{ marginBottom: '1rem' }}>
         <button className="btn" onClick={() => setCreating(true)}>Nueva partida</button>
-        <button className="btn ghost" onClick={() => file.current?.click()}>Importar JSON</button>
-        <input ref={file} type="file" accept="application/json,.json" hidden onChange={(e) => { void imp(e.target.files?.[0]); e.target.value = ''; }} />
+        <ImportSave label="Importar JSON" />
         {msg && <span role="status" className="dim">{msg}</span>}
       </div>
       <div className="grid">
