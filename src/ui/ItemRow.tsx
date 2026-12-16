@@ -33,7 +33,7 @@ export function ItemRow({ c, v }: { c: Collectible; v: View }) {
         <div className="t">{name}{vis === 'full' && c.nameEn !== c.nameEs && <span className="dim" style={{ fontSize: '0.8rem' }}> · {c.nameEn}</span>}</div>
         <div className="row" style={{ gap: '0.35rem', margin: '0.2rem 0' }}>
           <Chip>{categoryLabel(c.category)}</Chip>{lvl && !future && <Chip>{lvl.nameEs}</Chip>}
-          {lostSet.has(c.id) && <Chip tone="bad">perdido: ya saliste del nivel</Chip>}{c.missable && !lostSet.has(c.id) && <Chip tone="warn">perdible</Chip>}{!c.recoverable && <Chip tone="bad">no recuperable</Chip>}
+          {lostSet.has(c.id) && <Chip tone="bad">perdido: ya no puedes volver</Chip>}{c.missable && !lostSet.has(c.id) && <Chip tone="warn">perdible</Chip>}{!c.recoverable && <Chip tone="bad">no recuperable</Chip>}
           {c.editions.length === 1 && c.editions[0] === 'legacy' && <Chip tone="good">solo Legacy</Chip>}
           {c.verification !== 'verified' && <Chip>{c.verification === 'probable' ? 'sin contrastar' : 'no verificado'}</Chip>}
         </div>

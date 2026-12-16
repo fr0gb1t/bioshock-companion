@@ -1,3 +1,4 @@
+import { StopAlerts } from '../ui/StopAlerts';
 import { LayoutGroup, motion } from 'motion/react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -6,7 +7,7 @@ import { collectibleVisibility, eventTitle, maskedName } from '../engine/select'
 import { useGame } from '../store/useGame';
 import { ItemRow, categoryLabel } from '../ui/ItemRow';
 import { Check, Chip, Meter, Plate, Reveal } from '../ui/kit';
-import { currentLevel, levelItems, levelObjectives, levelProgress } from '../ui/stats';
+import { currentLevel, levelItems, levelObjectives, levelProgress, lostIds } from '../ui/stats';
 import { useView } from '../ui/useView';
 
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -35,7 +36,7 @@ export function Guide() {
   const warnings = objs.filter((o) => o.kind === 'warning');
   const mains = objs.filter((o) => o.kind !== 'warning' && !o.id.startsWith('milestone-'));
   const prog = levelProgress(v, lvl.id); const items = levelItems(v, lvl.id);
-  const pending = prog.pending; const missable = pending.filter((c) => c.missable);
+  const pending = prog.pending; const lost = lostIds(v); const missable = pending.filter((c) => c.missable && !lost.has(c.id));
   const done = milestone ? v.ctx.done.has(`objective:${milestone.id}`) : false;
   const known = v.cat.events.filter((e) => v.derived.knowledge.has(e.id) && e.safePhase < lvl.order).slice(-4);
   const newHere = v.cat.events.filter((e) => v.derived.knowledge.has(e.id) && e.safePhase === lvl.order);
@@ -58,6 +59,7 @@ export function Guide() {
           <div><span className="eyebrow">Nivel {lvl.order}</span><h1>{lvl.nameEs}</h1></div>
           <button className="btn" disabled={v.save.currentLevelId === lvl.id} onClick={() => setLevel(lvl.id)}>{v.save.currentLevelId === lvl.id ? 'Estás aquí' : 'Estoy aquí'}</button>
         </div>
+        {v.save.currentLevelId === lvl.id && <StopAlerts />}
         <Plate fan>
           <h2>Antes de comenzar</h2>
           <p className="dim">{lvl.returnable === 'no' ? '⚠ ' + (lvl.noReturnNote ?? 'No se puede volver tras completarlo.') : 'Podrás volver a este nivel más adelante.'}</p>

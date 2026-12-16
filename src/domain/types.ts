@@ -245,9 +245,11 @@ export interface GameConfig {
   littleSisters: 'rescue' | 'harvest' | 'mixed';
   spoilers: SpoilerMode;
   startedFresh: boolean;
+  /** Alertas de puntos sin retorno (contienen spoilers). Ausente = desactivadas. */
+  alerts?: boolean;
 }
 
-export type ActionKind = 'objective' | 'collectible' | 'diary-heard' | 'photo' | 'achievement-confirmed' | 'phase' | 'violation' | 'habit';
+export type ActionKind = 'objective' | 'collectible' | 'diary-heard' | 'photo' | 'achievement-confirmed' | 'phase' | 'violation' | 'habit' | 'checkpoint';
 
 export interface LogEntry {
   seq: number;

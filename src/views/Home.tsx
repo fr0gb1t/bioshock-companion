@@ -8,6 +8,7 @@ import { useView } from '../ui/useView';
 import { collectibleVisibility, maskedName } from '../engine/select';
 import { evaluatePlan } from '../engine/plan';
 import { habitsFor } from './Habits';
+import { StopAlerts } from '../ui/StopAlerts';
 
 export function Home() {
   const v = useView(); const { setCurrentLevel, toggle } = useGame.getState();
@@ -21,6 +22,7 @@ export function Home() {
     <LayoutGroup>
       <h1>Centro de operaciones</h1>
       <p className="lede">Todo lo que necesitas saber ahora mismo, sin adelantarte a lo que Rapture todavía no te ha mostrado.</p>
+      <StopAlerts />
       <div className="grid">
         <Plate fan>
           <span className="eyebrow">¿Dónde estoy?</span>
@@ -54,7 +56,7 @@ export function Home() {
           <ul style={{ margin: 0 }}>{leaving.map((c) => <li key={c.id}>{collectibleVisibility(c, v.ctx, false) === 'masked' ? maskedName(c) : c.nameEs}</li>)}</ul>
         </div>}
         {lost.length > 0 && <div className="stack" style={{ marginTop: '0.8rem' }}>
-          <p style={{ margin: 0 }}><Chip tone="bad">ya perdidos</Chip> {lost.length} elemento(s) de niveles que dejaste atrás{v.save.config.edition === 'original' ? '' : ' (podrías recuperarlos en Nueva Partida+)'}. <Link to="/coleccionables?st=lost">Verlos</Link></p>
+          <p style={{ margin: 0 }}><Chip tone="bad">ya perdidos</Chip> {lost.length} elemento(s) que dejaste atrás{v.save.config.edition === 'original' ? '' : ' (podrías recuperarlos en Nueva Partida+)'}. <Link to="/coleccionables?st=lost">Verlos</Link></p>
         </div>}
         </Plate>
         <Plate>

@@ -83,3 +83,14 @@ input:focus, select:focus { border-color: var(--brass-hi); outline: none; box-sh
 .net-head { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; min-height: 52px; padding: 0.6rem 0.2rem; background: none; border: 0; color: var(--paper); font: inherit; font-size: 1.05rem; text-align: left; }
 .net-head[aria-expanded='true'] { color: var(--brass-hi); }
 .net-body { padding: 0.2rem 0.2rem 1rem; }
+
+.stop-alerts { display: grid; gap: 0.8rem; margin-bottom: 1rem; }
+.stop-card { border: 2px solid var(--oxblood); padding: 0.8rem 0.9rem; display: grid; gap: 0.5rem; min-width: 0; justify-items: start; }
+.stop-card h3 { margin: 0; color: #f2b4ae; }
+.stop-card p { margin: 0; }
+.stop-card.clear { border-color: var(--verdigris); }
+.stop-card.clear h3 { color: var(--verdigris); }
+.stop-card .note { font-size: 0.8rem; }
+.stop-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.stop-list li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.6rem; align-items: start; overflow-wrap: anywhere; }
+.stop-list li.done b { text-decoration: line-through; }

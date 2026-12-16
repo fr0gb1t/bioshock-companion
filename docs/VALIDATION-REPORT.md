@@ -110,3 +110,11 @@ Alcance: axe y las pruebas de hover cubren texto en reposo y hover de botones. N
 - En una partida Survivor, *I Chose the Impossible* y *A Man Chooses* pasan a alcanzables; en Hard siguen comprometidos.
 - **Sin verificar:** si completar en Survivor también otorga *Brass Balls* (que pide Hard). Se marca «en riesgo» con el aviso «NO VERIFICADO» en lugar de darlo por alcanzable (ver `docs/UNCERTAINTIES.md`).
 - **Sin verificar:** si Survivor está disponible desde el primer momento en el juego. El asistente lo permite al crear la partida porque lo indica el propio jugador; no encontré una fuente en el catálogo que lo confirme.
+
+## Alertas STOP (puntos sin retorno dentro de un nivel)
+
+- Opcionales y desactivadas por defecto: muestran nombres y ubicaciones exactas. Están en Centro, Guía (nivel actual) y Compacto.
+- La app no lee el juego: el jugador consulta la tarjeta antes de la acción y marca «Ya pasé este punto».
+- Puntos definidos en `src/data/checkpoints.ts`: Kashmir Restaurant (Welcome to Rapture) y dos en Rapture Central Control.
+- Fuentes: resúmenes de búsqueda de las guías enlazadas; las páginas no se pudieron abrir (403/402/429). Kashmir además por el reporte de un jugador. Marcados como «probable», sin contrastar en el juego.
+- En el resto de niveles no hay puntos intermedios documentados: la tarjeta lo dice en lugar de inventarlos.

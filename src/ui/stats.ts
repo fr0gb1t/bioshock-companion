@@ -1,6 +1,7 @@
 import type { Collectible, Objective } from '../domain/types';
 import { sourceKeyOf, discoveryOrder } from '../engine/derive';
 import { collectibleVisibility } from '../engine/select';
+import { missedAtCheckpoints } from '../engine/checkpoints';
 import { atExitRisk, byAppearance, lostItems, progressOf } from '../engine/lost';
 import type { View } from './useView';
 
@@ -30,20 +31,25 @@ export function nextObjectives(v: View, n = 3): Objective[] {
 }
 export function atRiskItems(v: View) {
   const lvl = currentLevel(v);
-  return levelProgress(v, lvl.id).pending.filter((c) => c.missable && collectibleVisibility(c, v.ctx, false) !== 'hidden');
+  const lost = lostIds(v);
+  return levelProgress(v, lvl.id).pending.filter((c) => c.missable && !lost.has(c.id) && visible(v, c));
 }
 const visible = (v: View, c: Collectible) => collectibleVisibility(c, v.ctx, false) !== 'hidden';
 
-/** Pendientes de niveles que ya quedaron atrás y a los que no se puede volver (o no son recuperables). */
+/** Pendientes que ya no se pueden recoger: niveles que quedaron atrás o puntos sin retorno superados. */
 export function lostNow(v: View): Collectible[] {
   const p = progressOf(v.cat, v.ctx.done, v.save.currentLevelId);
-  return lostItems(v.cat, (c) => isPicked(v, c), p, v.save.config.edition).filter((c) => visible(v, c)).sort(byAppearance(v.cat));
+  const picked = (c: Collectible) => isPicked(v, c);
+  const behind = lostItems(v.cat, picked, p, v.save.config.edition).filter((c) => visible(v, c));
+  const missed = missedAtCheckpoints(v.cat, v.ctx.done, picked, v.save.config.edition).filter((c) => visible(v, c));
+  return [...new Set([...behind, ...missed])].sort(byAppearance(v.cat));
 }
 export const lostIds = (v: View): ReadonlySet<string> => new Set(lostNow(v).map((c) => c.id));
 
 /** Lo que se perdería saliendo ahora del nivel actual (sin retorno o no recuperable). */
 export function exitRisk(v: View): Collectible[] {
-  return atExitRisk(v.cat, currentLevel(v).id, (c) => isPicked(v, c), v.save.config.edition).filter((c) => visible(v, c)).sort(byAppearance(v.cat));
+  const lost = lostIds(v);
+  return atExitRisk(v.cat, currentLevel(v).id, (c) => isPicked(v, c), v.save.config.edition).filter((c) => !lost.has(c.id) && visible(v, c)).sort(byAppearance(v.cat));
 }
 
 export function overall(v: View) {

@@ -12,7 +12,7 @@ const MAX_LOG = 100_000;
 
 const logEntry = z.object({
   seq: z.number().int().positive(), at: z.number().finite(),
-  kind: z.enum(['objective', 'collectible', 'diary-heard', 'photo', 'achievement-confirmed', 'phase', 'violation', 'habit']),
+  kind: z.enum(['objective', 'collectible', 'diary-heard', 'photo', 'achievement-confirmed', 'phase', 'violation', 'habit', 'checkpoint']),
   targetId: z.string().min(1).max(200), op: z.enum(['set', 'unset']),
 });
 
@@ -23,7 +23,7 @@ const config = z.object({
   disableVitaChambers: z.boolean(), wrenchOnly: z.boolean(), noPlasmids: z.boolean(),
   littleSisters: z.enum(['rescue', 'harvest', 'mixed']),
   spoilers: z.enum(['discovery', 'completionist', 'unrestricted']),
-  startedFresh: z.boolean(),
+  startedFresh: z.boolean(), alerts: z.boolean().optional(),
 });
 
 export const saveSchema = z.object({

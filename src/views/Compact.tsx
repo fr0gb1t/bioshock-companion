@@ -2,6 +2,7 @@ import { LayoutGroup } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { ItemRow } from '../ui/ItemRow';
 import { Chip, Meter } from '../ui/kit';
+import { StopAlerts } from '../ui/StopAlerts';
 import { atRiskItems, currentLevel, levelProgress, nextObjectives, overall } from '../ui/stats';
 import { useGame } from '../store/useGame';
 import { useView } from '../ui/useView';
@@ -14,6 +15,7 @@ export function Compact() {
   return (
     <div className="stack compact">
       <div className="row" style={{ justifyContent: 'space-between' }}><div><span className="eyebrow">Nivel actual</span><h1 style={{ fontSize: "1.6rem" }}>{lvl.nameEs}</h1></div><Link className="btn ghost" to="/guia">Guía</Link></div>
+      <StopAlerts />
       <Meter value={prog.picked} max={prog.total} label="Progreso del nivel" /><span className="dim">{prog.picked}/{prog.total} · logros {o.ach.done}/{o.ach.total}</span>
       {nextObjectives(v, 2).map((x) => <div key={x.id} className="row"><button className="btn" onClick={() => toggle('objective', x.id, true)}>✓</button><span style={{ flex: 1 }}>{x.title}</span></div>)}
       {risk.length > 0 && <div className="row">{risk.slice(0, 4).map((c) => <Chip key={c.id} tone="warn">⚠ {c.category === 'audio-diary' ? `Diario ${c.order ?? ''}` : c.nameEs}</Chip>)}</div>}
