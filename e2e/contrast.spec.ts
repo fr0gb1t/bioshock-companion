@@ -34,6 +34,11 @@ async function startGame(page: Page) {
   await page.goto('/');
   await page.getByRole('button', { name: /comenzar partida/i }).click();
   await expect(page.locator('main.page h1').first()).toBeVisible();
+  await expect.poll(() => page.evaluate(async () => {
+    const db = await new Promise<IDBDatabase>((res, rej) => { const r = indexedDB.open('keyval-store'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+    const all = await new Promise<unknown[]>((res) => { const r = db.transaction('keyval').objectStore('keyval').getAll(); r.onsuccess = () => res(r.result); });
+    return all.length > 0;
+  })).toBe(true); // la partida se guarda con retraso
 }
 
 test.describe('contraste WCAG en hover de botones', () => {

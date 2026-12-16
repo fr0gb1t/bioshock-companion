@@ -8,6 +8,7 @@ import { Ambient } from '../../ui/Ambient';
 import { Achievements } from '../Achievements';
 import { Habits } from '../Habits';
 import { Home } from '../Home';
+import { Network } from '../Network';
 import { Saves } from '../Saves';
 import { Setup } from '../Setup';
 
@@ -149,5 +150,33 @@ describe('Habits view', () => {
     load(fresh({ edition: 'legacy' }));
     wrap(<Home />);
     expect(screen.getByRole('link', { name: /abrir rutinas/i })).toHaveAttribute('href', '/rutinas');
+  });
+});
+
+describe('Network on touch screens', () => {
+  const narrow = (on: boolean) => vi.stubGlobal('matchMedia', (q: string) => ({ matches: on, media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {}, dispatchEvent: () => false, onchange: null }));
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('renders an expandable list instead of the hover graph and opens a character on tap', () => {
+    narrow(true);
+    load(fresh({ spoilers: 'unrestricted' }));
+    const { container } = wrap(<Network />);
+    expect(container.querySelector('svg[aria-label*="Red de relaciones"]')).toBeNull();
+    const heads = container.querySelectorAll<HTMLButtonElement>('.net-head');
+    expect(heads.length).toBeGreaterThan(5);
+    expect(heads[0]!.getAttribute('aria-expanded')).toBe('false');
+    fireEvent.click(heads[0]!);
+    expect(heads[0]!.getAttribute('aria-expanded')).toBe('true');
+    expect(within(container.querySelector<HTMLElement>('.net-body')!).getByRole('link', { name: /ver ficha/i })).toHaveAttribute('href', expect.stringContaining('/personajes?c='));
+    fireEvent.click(heads[0]!);
+    expect(container.querySelector('.net-body')).toBeNull();
+  });
+
+  it('keeps the graph on screens with a cursor', () => {
+    narrow(false);
+    load(fresh({ spoilers: 'unrestricted' }));
+    const { container } = wrap(<Network />);
+    expect(container.querySelector('svg[aria-label*="Red de relaciones"]')).not.toBeNull();
+    expect(container.querySelector('.net-head')).toBeNull();
   });
 });

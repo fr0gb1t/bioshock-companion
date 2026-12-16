@@ -77,3 +77,9 @@ input:focus, select:focus { border-color: var(--brass-hi); outline: none; box-sh
 .seal .ray { position: absolute; left: -1px; top: 58px; width: 2px; height: 64px; opacity: 0; background: linear-gradient(var(--brass-hi), transparent); transform-origin: 50% 0; }
 @media (prefers-reduced-motion: reduce) { .seal .rays { display: none; } }
 :root:not([data-fx='full']) .seal .rays { display: none; }
+
+/* Red de relaciones en táctil: lista desplegable */
+.net-item { border-bottom: 1px solid rgb(201 162 75 / 0.25); }
+.net-head { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; min-height: 52px; padding: 0.6rem 0.2rem; background: none; border: 0; color: var(--paper); font: inherit; font-size: 1.05rem; text-align: left; }
+.net-head[aria-expanded='true'] { color: var(--brass-hi); }
+.net-body { padding: 0.2rem 0.2rem 1rem; }

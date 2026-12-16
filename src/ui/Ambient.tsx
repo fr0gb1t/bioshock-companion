@@ -26,5 +26,5 @@ export function Ambient({ fx }: { fx: 'full' | 'low' | 'off' }) {
     addEventListener('resize', resize); addEventListener('pointermove', onMove, { passive: true }); document.addEventListener('visibilitychange', vis);
     return () => { cancelAnimationFrame(raf); removeEventListener('resize', resize); removeEventListener('pointermove', onMove); document.removeEventListener('visibilitychange', vis); };
   }, [fx]);
-  return <div className="ambient" aria-hidden="true"><canvas ref={ref} /></div>;
+  return <div className="ambient" aria-hidden="true"><div className="shafts" /><canvas ref={ref} /></div>;
 }

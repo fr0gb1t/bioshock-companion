@@ -93,3 +93,13 @@ Alcance: axe y las pruebas de hover cubren texto en reposo y hover de botones. N
 - **Rutinas** (`src/data/habits.ts`, vista `/rutinas`, panel en Inicio): hackeos (contador hasta 50), un hackeo de cada tipo, fotos de investigación (derivadas del archivo), foto de máximo grado por sujeto, munición inventada, mejora de armas y Little Sisters. El avance se guarda como acciones `habit` en el registro, por lo que se puede deshacer y exportar. Los logros enlazados se validan contra el catálogo en las pruebas; los objetivos (50 hackeos) salen de la descripción oficial del logro.
 - **Perdibles** (`src/engine/lost.ts`): orden de aparición, aviso antes de salir de un nivel y lista de lo ya perdido. Solo cuentan como salida el cambio de nivel actual o el hito de nivel completado.
 - Pruebas: 182 unitarias y 68 end-to-end (34 por navegador).
+
+## Móvil y fondo (diciembre 2026)
+
+- **Causa del scroll lateral:** la barra inferior tenía 11 pestañas de 56 px (no caben en 390 px) y el asistente de nueva partida medía 458 px. `.page` tiene `overflow-x: hidden`, así que lo que se salía se cortaba en lugar de desplazarse.
+- **Navegación móvil (≤ 720 px):** 4 pestañas fijas (Centro, Guía, Archivo, Rutinas) y «Más», una hoja inferior con el resto de secciones, la protección contra spoilers y los efectos. Los botones tienen al menos 44 px de alto.
+- **Red de relaciones:** el grafo depende de hover y a 390 px su texto queda en ~5 px. En pantallas estrechas o sin hover se muestra una lista que se despliega al tocar, con enlace a la ficha. En escritorio se mantiene el grafo.
+- **Fondo:** composición art déco (patrón de abanicos en latón que se desvanece, haces de luz, neón ámbar, viñeta).
+- **Pruebas** (`e2e/mobile.spec.ts`, 360 y 390 px): sin elementos fuera del viewport en las 11 rutas y en el asistente, barra inferior sin desplazamiento, zonas táctiles ≥ 44 px, hoja «Más», lista de la Red. Con el CSS anterior fallan 6 de 10.
+- **No cubierto:** dispositivos reales (iOS/Safari) y orientación horizontal; las pruebas usan emulación táctil de Chromium.
+- Totales: 184 unitarias y 88 end-to-end (44 por navegador).
